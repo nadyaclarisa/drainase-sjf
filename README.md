@@ -31,9 +31,14 @@ pip install -r requirements.txt
 python scripts/generate_dataset.py   # (opsional) buat ulang dataset skenario
 python main.py                       # jalankan semua skenario
 python main.py --skenario ekstrem    # jalankan satu skenario
+python eksperimen.py                 # eksperimen 30 seed + uji statistik
+python eksperimen.py --seed 50       # jumlah seed bisa diubah
 ```
 
 Keluaran ada di folder `hasil/`: `perbandingan.csv` dan grafik `.png` per metrik.
+`eksperimen.py` menghasilkan `eksperimen_mentah.csv`, `eksperimen_ringkasan.csv`,
+`eksperimen_uji.csv` (uji Wilcoxon dan t berpasangan, koreksi Holm), dan grafik
+`eks_*.png` dengan error bar.
 
 ## Menjalankan tes
 
@@ -54,6 +59,7 @@ isinya identik dengan sebelumnya.
 | `simulator.py` | Simulator event-driven |
 | `metrics.py` | Waiting, turnaround, utilisasi, fragmentasi, kapasitas cadangan |
 | `main.py` | Menjalankan semua skenario, menyimpan CSV dan grafik |
+| `eksperimen.py` | Banyak seed, ringkasan, uji statistik berpasangan, grafik error bar |
 | `scripts/generate_dataset.py` | Pembuat dataset skenario (seed tetap) |
 | `data/` | Dataset contoh dan skenario |
 | `docs/` | Asumsi dataset dan hitung manual |
