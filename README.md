@@ -4,7 +4,10 @@ Simulasi berbasis algoritma sistem operasi untuk pembersihan drainase kota:
 
 - **Penjadwalan titik drainase:** SJF (Shortest Job First), dibandingkan dengan FCFS.
 - **Alokasi armada:** Worst-Fit, dibandingkan dengan First-Fit.
-- **Pembanding:** SJF + Worst-Fit vs FCFS + First-Fit pada 8 skenario.
+- **Anti-starvation:** SJF dengan aging (`prioritas = burst - k * lama_menunggu`) dan
+  opsi prioritas job darurat.
+- **Konfigurasi yang dibandingkan** (9 skenario): FCFS + First-Fit, SJF + Worst-Fit,
+  SJF + Aging + Worst-Fit, SJF + Aging + Darurat + Worst-Fit.
 
 Data bersifat **simulasi sintetis**, bukan data lapangan (lihat `docs/asumsi_dataset.md`).
 
@@ -46,7 +49,7 @@ isinya identik dengan sebelumnya.
 | File / folder | Fungsi |
 |---|---|
 | `models.py` | Struktur data (Job, Armada, hasil) dan pembaca CSV |
-| `scheduler.py` | `pilih_sjf`, `pilih_fcfs` |
+| `scheduler.py` | `pilih_sjf`, `pilih_fcfs`, `buat_sjf_prioritas` (aging, darurat) |
 | `allocator.py` | `worst_fit`, `first_fit` |
 | `simulator.py` | Simulator event-driven |
 | `metrics.py` | Waiting, turnaround, utilisasi, fragmentasi, kapasitas cadangan |

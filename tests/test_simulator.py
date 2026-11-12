@@ -6,7 +6,7 @@ from pathlib import Path
 
 from allocator import first_fit, worst_fit
 from models import Armada, Job, load_armada, load_jobs
-from scheduler import pilih_fcfs, pilih_sjf
+from scheduler import buat_sjf_prioritas, pilih_fcfs, pilih_sjf
 from simulator import simulasikan
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
@@ -142,6 +142,25 @@ class TestSimulator(unittest.TestCase):
                 pilih_sjf,
                 lambda job, sisa, urutan: None,
             )
+
+    def test_aging_mengurangi_waiting_job_besar(self) -> None:
+        """Dengan aging, job besar tidak menunggu sampai semua job kecil habis."""
+        armada_list = [Armada("A1", "truk", 1)]
+        jobs = [
+            Job("F", "Jl. A", 0, 3, 1),
+            Job("BIG", "Jl. B", 0, 10, 1),
+        ] + [Job(f"S{i}", "Jl. C", 2, 2, 1) for i in range(1, 6)]
+
+        murni = simulasikan(jobs, armada_list, pilih_sjf, worst_fit)
+        aging = simulasikan(
+            jobs, armada_list, buat_sjf_prioritas(k=5.0), worst_fit
+        )
+
+        tunggu_murni = {h.job_id: h.waiting_time for h in murni.hasil_job}
+        tunggu_aging = {h.job_id: h.waiting_time for h in aging.hasil_job}
+        self.assertEqual(tunggu_murni["BIG"], 13)
+        self.assertEqual(tunggu_aging["BIG"], 3)
+        self.assertEqual(len(aging.hasil_job), len(jobs))
 
 
 if __name__ == "__main__":

@@ -85,6 +85,11 @@ class TestDatasetGenerator(unittest.TestCase):
             for job in load_jobs(path):
                 self.assertGreaterEqual(job.burst, 1)
 
+    def test_darurat_padat_memiliki_job_darurat(self) -> None:
+        jobs = load_jobs(DATA_DIR / "jobs_darurat_padat.csv")
+        jumlah_darurat = sum(1 for j in jobs if j.darurat)
+        self.assertEqual(jumlah_darurat, 5)
+
     def test_semua_skenario_tergenerate(self) -> None:
         expected = [
             "ringan",
@@ -92,6 +97,7 @@ class TestDatasetGenerator(unittest.TestCase):
             "kapasitas_terbatas",
             "darurat",
             "ekstrem",
+            "darurat_padat",
             "sensitivitias_1",
             "sensitivitias_2",
             "sensitivitias_3",

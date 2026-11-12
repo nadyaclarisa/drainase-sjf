@@ -24,6 +24,8 @@ def hitung_metrik(
                       0 jika log kosong
         kapasitas_cadangan = rata-rata sisa terbesar di seluruh log_alokasi
                              (0 jika log kosong)
+        avg_waiting_darurat = rata-rata waiting_time job darurat yang terlayani
+                              (NaN jika tidak ada job darurat terlayani)
         jumlah_tidak_terlayani = jumlah id dalam hasil.tidak_terlayani
     """
     served = hasil.hasil_job
@@ -38,6 +40,15 @@ def hitung_metrik(
         avg_waiting = 0.0
         avg_turnaround = 0.0
         max_waiting = 0.0
+
+    id_darurat = {job.id for job in jobs if job.darurat}
+    waiting_darurat = [
+        item.waiting_time for item in served if item.job_id in id_darurat
+    ]
+    if waiting_darurat:
+        avg_waiting_darurat = sum(waiting_darurat) / len(waiting_darurat)
+    else:
+        avg_waiting_darurat = float("nan")
 
     total_kapasitas = sum(armada.kapasitas for armada in armada_list)
     total_kerja = sum(item.kebutuhan * item.burst for item in served)
@@ -69,6 +80,7 @@ def hitung_metrik(
         "avg_waiting": avg_waiting,
         "avg_turnaround": avg_turnaround,
         "max_waiting": max_waiting,
+        "avg_waiting_darurat": avg_waiting_darurat,
         "utilisasi": utilisasi,
         "fragmentasi": fragmentasi,
         "kapasitas_cadangan": kapasitas_cadangan,

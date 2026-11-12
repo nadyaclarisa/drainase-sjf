@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 from models import Armada, HasilJob, HasilSimulasi, Job, LogAlokasi
 
-FungsiJadwal = Callable[[list[Job]], Job]
+FungsiJadwal = Callable[..., Job]
 FungsiAlokasi = Callable[[Job, dict[str, int], list[str]], str | None]
 
 
@@ -26,7 +26,8 @@ def simulasikan(
 ) -> HasilSimulasi:
     """Jalankan simulasi event-driven.
 
-    ``fungsi_jadwal`` menerima antrean dan mengembalikan satu job.
+    ``fungsi_jadwal`` menerima antrean dan waktu simulasi saat ini, lalu
+    mengembalikan satu job.
     ``fungsi_alokasi`` menerima job, sisa kapasitas per armada, dan urutan id
     armada; ia mengembalikan id armada atau None.
     """
@@ -84,7 +85,7 @@ def simulasikan(
         # 3. Alokasikan selama fungsi jadwal memilih job yang muat.
         while antrean:
             kandidat = list(antrean)
-            job_terpilih = fungsi_jadwal(kandidat)
+            job_terpilih = fungsi_jadwal(kandidat, waktu)
             if job_terpilih is None:
                 raise ValueError(
                     "Fungsi jadwal mengembalikan None padahal antrean tidak kosong."

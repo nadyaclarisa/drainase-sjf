@@ -202,6 +202,32 @@ def buat_darurat(rng: random.Random) -> tuple[list[list], list[list]]:
     return jobs, armada
 
 
+def buat_darurat_padat(rng: random.Random) -> tuple[list[list], list[list]]:
+    """Beban padat (armada sedikit) + 5 job darurat di tengah antrean."""
+    jobs = [
+        _baris_job(
+            rng, f"J{i+1}", rng.randint(0, 20), PROFIL_NORMAL, rng.randint(1, 6)
+        )
+        for i in range(60)
+    ]
+    for i in range(5):
+        jobs.append(
+            _baris_job(
+                rng,
+                f"D{i+1}",
+                rng.randint(10, 15),
+                PROFIL_DARURAT,
+                rng.randint(1, 5),
+                darurat="True",
+            )
+        )
+    armada = [
+        [f"A{i+1}", rng.choice(JENIS_ARMADA), rng.randint(6, 8)]
+        for i in range(2)
+    ]
+    return jobs, armada
+
+
 def buat_ekstrem(rng: random.Random) -> tuple[list[list], list[list]]:
     """Banyak burst besar + sedikit burst kecil (worst-case SJF)."""
     n_job = 60
@@ -256,6 +282,7 @@ SCENARIOS = {
     "kapasitas_terbatas": (3, lambda rng: buat_kapasitas_terbatas(rng)),
     "darurat": (4, lambda rng: buat_darurat(rng)),
     "ekstrem": (5, lambda rng: buat_ekstrem(rng)),
+    "darurat_padat": (9, lambda rng: buat_darurat_padat(rng)),
     "sensitivitias_1": (6, lambda rng: buat_sensitivitias(rng, 1)),
     "sensitivitias_2": (7, lambda rng: buat_sensitivitias(rng, 2)),
     "sensitivitias_3": (8, lambda rng: buat_sensitivitias(rng, 3)),

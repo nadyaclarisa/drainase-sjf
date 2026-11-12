@@ -1,5 +1,6 @@
 """Tes unit untuk metrics."""
 
+import math
 import unittest
 from dataclasses import replace
 from pathlib import Path
@@ -128,12 +129,48 @@ class TestMetrics(unittest.TestCase):
                 "avg_waiting",
                 "avg_turnaround",
                 "max_waiting",
+                "avg_waiting_darurat",
                 "utilisasi",
                 "fragmentasi",
                 "kapasitas_cadangan",
                 "jumlah_tidak_terlayani",
             },
         )
+
+    def test_avg_waiting_darurat(self) -> None:
+        armada_list = [Armada("A1", "truk", 5)]
+        jobs = [
+            Job("J1", "Jl. A", 0, 3, 2),
+            Job("D1", "Jl. B", 1, 2, 3, darurat=True),
+            Job("D2", "Jl. C", 2, 2, 1, darurat=True),
+        ]
+        hasil = HasilSimulasi(
+            hasil_job=[
+                HasilJob("J1", "A1", 0, 3, 2, 0, 3),
+                HasilJob("D1", "A1", 1, 2, 3, 3, 5),
+                HasilJob("D2", "A1", 2, 2, 1, 7, 9),
+            ],
+            total_waktu=9,
+            log_alokasi=[],
+        )
+
+        metrik = hitung_metrik(hasil, jobs, armada_list)
+
+        # waiting D1 = 3 - 1 = 2, waiting D2 = 7 - 2 = 5 -> rata-rata 3,5
+        self.assertAlmostEqual(metrik["avg_waiting_darurat"], 3.5)
+
+    def test_avg_waiting_darurat_nan_jika_tidak_ada_darurat(self) -> None:
+        armada_list = [Armada("A1", "truk", 5)]
+        jobs = [Job("J1", "Jl. A", 0, 3, 2)]
+        hasil = HasilSimulasi(
+            hasil_job=[HasilJob("J1", "A1", 0, 3, 2, 0, 3)],
+            total_waktu=3,
+            log_alokasi=[],
+        )
+
+        metrik = hitung_metrik(hasil, jobs, armada_list)
+
+        self.assertTrue(math.isnan(metrik["avg_waiting_darurat"]))
 
 
 if __name__ == "__main__":

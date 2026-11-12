@@ -19,21 +19,30 @@ import pandas as pd
 from allocator import first_fit, worst_fit
 from metrics import hitung_metrik
 from models import Armada, Job, load_armada, load_jobs
-from scheduler import pilih_fcfs, pilih_sjf
+from scheduler import buat_sjf_prioritas, pilih_fcfs, pilih_sjf
 from simulator import simulasikan
 
 DATA_DIR = Path(__file__).resolve().parent / "data" / "skenario"
 HASIL_DIR = Path(__file__).resolve().parent / "hasil"
 
+# Koefisien aging (menit prioritas per menit menunggu). Asumsi model.
+K_AGING = 0.5
+
 KONFIGURASI: list[
     tuple[
         str,
-        Callable[[list[Job]], Job],
+        Callable[..., Job],
         Callable[[Job, dict[str, int], list[str]], str | None],
     ]
 ] = [
-    ("SJF + Worst-Fit", pilih_sjf, worst_fit),
     ("FCFS + First-Fit", pilih_fcfs, first_fit),
+    ("SJF + Worst-Fit", pilih_sjf, worst_fit),
+    ("SJF + Aging + Worst-Fit", buat_sjf_prioritas(k=K_AGING), worst_fit),
+    (
+        "SJF + Aging + Darurat + Worst-Fit",
+        buat_sjf_prioritas(k=K_AGING, utamakan_darurat=True),
+        worst_fit,
+    ),
 ]
 
 METRIK_GRAFIK = [
@@ -43,6 +52,7 @@ METRIK_GRAFIK = [
     "fragmentasi",
     "kapasitas_cadangan",
     "max_waiting",
+    "avg_waiting_darurat",
 ]
 
 JUDUL_GRAFIK = {
@@ -52,6 +62,7 @@ JUDUL_GRAFIK = {
     "fragmentasi": "Fragmentasi Kapasitas per Skenario",
     "kapasitas_cadangan": "Kapasitas Cadangan per Skenario",
     "max_waiting": "Waiting Time Maksimum per Skenario",
+    "avg_waiting_darurat": "Rata-rata Waiting Time Job Darurat per Skenario",
 }
 
 LABEL_Y = {
@@ -61,6 +72,7 @@ LABEL_Y = {
     "fragmentasi": "Fragmentasi",
     "kapasitas_cadangan": "Kapasitas Cadangan",
     "max_waiting": "Waiting Time Maksimum (menit)",
+    "avg_waiting_darurat": "Waiting Time Job Darurat (menit)",
 }
 
 NAMA_FILE_GRAFIK = {
@@ -70,6 +82,7 @@ NAMA_FILE_GRAFIK = {
     "fragmentasi": "fragmentasi.png",
     "kapasitas_cadangan": "kapasitas_cadangan.png",
     "max_waiting": "max_waiting.png",
+    "avg_waiting_darurat": "avg_waiting_darurat.png",
 }
 
 
@@ -102,9 +115,9 @@ def buat_grafik(df: pd.DataFrame) -> None:
     """Buat dan simpan satu grafik batang per metrik ke hasil/."""
     HASIL_DIR.mkdir(parents=True, exist_ok=True)
     skenario = sorted(df["skenario"].unique())
-    konfigurasi_list = sorted(df["konfigurasi"].unique())
+    konfigurasi_list = list(dict.fromkeys(df["konfigurasi"]))  # urutan KONFIGURASI
     posisi = range(len(skenario))
-    lebar = 0.35
+    lebar = 0.8 / len(konfigurasi_list)
 
     for metrik in METRIK_GRAFIK:
         fig, ax = plt.subplots()
@@ -118,7 +131,7 @@ def buat_grafik(df: pd.DataFrame) -> None:
                     nilai.append(float("nan"))
                 else:
                     nilai.append(float(baris.iloc[0][metrik]))
-            geser = (i - 0.5) * lebar
+            geser = (i - (len(konfigurasi_list) - 1) / 2) * lebar
             ax.bar(
                 [p + geser for p in posisi],
                 nilai,
