@@ -1,0 +1,101 @@
+id,lokasi,arrival,volume,panjang,akses,burst,kebutuhan,darurat
+J1,Jl. Merdeka,13,8,57,2,8,3,False
+J2,Jl. Sudirman,17,7,78,3,10,4,False
+J3,Jl. Thamrin,12,10,97,1,10,5,False
+J4,Jl. Sudirman,25,5,66,3,8,7,False
+J5,Jl. Gajah Mada,42,1,85,1,6,4,False
+J6,Jl. Merdeka,36,11,99,3,12,4,False
+J7,Jl. Pintu Besar,38,10,25,1,6,6,False
+J8,Jl. Ahmad Yani,43,5,49,3,7,2,False
+J9,Jl. Ahmad Yani,24,12,76,1,9,3,False
+J10,Jl. Veteran,43,11,89,3,12,6,False
+J11,Jl. Diponegoro,22,11,72,1,9,6,False
+J12,Jl. Kali Besar,28,8,41,1,6,6,False
+J13,Jl. Thamrin,48,7,19,3,6,8,False
+J14,Jl. Hayam Wuruk,28,4,97,2,9,8,False
+J15,Jl. Kali Besar,34,9,25,2,6,2,False
+J16,Jl. Thamrin,20,9,42,2,7,7,False
+J17,Jl. Thamrin,39,8,28,3,7,9,False
+J18,Jl. Thamrin,29,11,30,3,8,7,False
+J19,Jl. Pintu Besar,46,8,30,2,6,6,False
+J20,Jl. Gajah Mada,1,10,82,1,9,1,False
+J21,Jl. Veteran,27,1,34,1,3,9,False
+J22,Jl. Gajah Mada,31,4,22,2,5,7,False
+J23,Jl. Sudirman,10,3,14,3,5,4,False
+J24,Jl. Pintu Besar,38,2,90,1,7,8,False
+J25,Jl. Hayam Wuruk,8,11,43,3,9,2,False
+J26,Jl. Hayam Wuruk,33,4,66,2,7,3,False
+J27,Jl. Veteran,29,2,47,2,5,9,False
+J28,Jl. Hayam Wuruk,27,5,45,2,6,2,False
+J29,Jl. Ahmad Yani,26,2,41,3,6,5,False
+J30,Jl. Ahmad Yani,37,1,16,3,4,3,False
+J31,Jl. Pintu Besar,43,11,24,2,7,2,False
+J32,Jl. Pintu Besar,8,3,19,2,4,8,False
+J33,Jl. Kali Besar,1,12,29,3,9,3,False
+J34,Jl. Diponegoro,27,12,26,2,7,4,False
+J35,Jl. Ahmad Yani,44,1,82,2,7,4,False
+J36,Jl. Pintu Besar,45,1,60,3,7,7,False
+J37,Jl. Diponegoro,36,12,57,2,9,4,False
+J38,Jl. Hayam Wuruk,8,1,11,1,2,3,False
+J39,Jl. Pintu Besar,40,10,14,1,5,2,False
+J40,Jl. Hayam Wuruk,16,12,47,1,8,4,False
+J41,Jl. Sudirman,4,11,66,1,8,1,False
+J42,Jl. Thamrin,53,1,96,3,9,1,False
+J43,Jl. Ahmad Yani,44,4,93,3,10,5,False
+J44,Jl. Gajah Mada,18,12,100,3,13,5,False
+J45,Jl. Merdeka,49,12,24,1,6,1,False
+J46,Jl. Merdeka,27,1,54,1,4,6,False
+J47,Jl. Kali Besar,1,5,21,3,6,6,False
+J48,Jl. Thamrin,35,9,33,1,6,3,False
+J49,Jl. Merdeka,37,5,27,2,5,9,False
+J50,Jl. Pintu Besar,13,10,23,1,6,2,False
+J51,Jl. Hayam Wuruk,8,9,98,3,12,7,False
+J52,Jl. Thamrin,15,8,11,2,5,6,False
+J53,Jl. Merdeka,15,11,56,1,8,5,False
+J54,Jl. Sudirman,45,10,39,3,9,2,False
+J55,Jl. Pintu Besar,11,3,76,1,6,3,False
+J56,Jl. Veteran,37,6,85,2,9,9,False
+J57,Jl. Kali Besar,44,1,24,3,5,2,False
+J58,Jl. Sudirman,42,9,24,3,7,3,False
+J59,Jl. Ahmad Yani,6,6,30,3,7,2,False
+J60,Jl. Sudirman,13,8,68,3,10,4,False
+J61,Jl. Diponegoro,48,4,83,2,8,10,False
+J62,Jl. Merdeka,22,1,17,3,4,2,False
+J63,Jl. Sudirman,36,1,45,3,6,7,False
+J64,Jl. Gajah Mada,28,6,28,1,5,5,False
+J65,Jl. Hayam Wuruk,46,9,29,1,6,8,False
+J66,Jl. Hayam Wuruk,19,8,43,1,6,3,False
+J67,Jl. Veteran,7,3,66,2,7,4,False
+J68,Jl. Merdeka,38,5,67,3,8,5,False
+J69,Jl. Veteran,35,8,81,3,10,1,False
+J70,Jl. Ahmad Yani,11,4,83,2,8,5,False
+J71,Jl. Diponegoro,8,12,57,1,8,5,False
+J72,Jl. Ahmad Yani,30,6,33,2,6,6,False
+J73,Jl. Merdeka,29,12,21,2,7,5,False
+J74,Jl. Merdeka,43,5,38,3,7,4,False
+J75,Jl. Thamrin,32,11,56,2,9,5,False
+J76,Jl. Pintu Besar,45,3,45,1,5,8,False
+J77,Jl. Thamrin,23,2,17,2,4,1,False
+J78,Jl. Veteran,28,2,44,3,6,5,False
+J79,Jl. Veteran,21,5,73,2,8,2,False
+J80,Jl. Diponegoro,17,9,79,2,9,1,False
+J81,Jl. Merdeka,16,3,81,1,7,1,False
+J82,Jl. Diponegoro,23,5,32,1,4,3,False
+J83,Jl. Kali Besar,7,7,98,2,10,4,False
+J84,Jl. Pintu Besar,36,8,34,1,6,7,False
+J85,Jl. Kali Besar,6,10,55,2,8,3,False
+J86,Jl. Ahmad Yani,52,4,13,2,4,4,False
+J87,Jl. Hayam Wuruk,30,1,50,2,5,2,False
+J88,Jl. Kali Besar,37,6,77,3,9,7,False
+J89,Jl. Veteran,24,10,33,2,7,1,False
+J90,Jl. Kali Besar,39,10,30,2,7,3,False
+J91,Jl. Hayam Wuruk,29,2,68,2,6,9,False
+J92,Jl. Merdeka,1,8,65,3,9,2,False
+J93,Jl. Pintu Besar,32,3,32,2,5,7,False
+J94,Jl. Pintu Besar,4,11,39,3,9,2,False
+J95,Jl. Merdeka,18,7,56,3,8,6,False
+J96,Jl. Pintu Besar,37,6,14,1,4,4,False
+J97,Jl. Pintu Besar,10,8,92,1,9,1,False
+J98,Jl. Ahmad Yani,26,6,28,1,5,7,False
+J99,Jl. Diponegoro,4,6,70,2,8,5,False
+J100,Jl. Pintu Besar,25,12,81,1,10,6,False

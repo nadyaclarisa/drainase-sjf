@@ -1,0 +1,61 @@
+id,lokasi,arrival,volume,panjang,akses,burst,kebutuhan,darurat
+J6,Jl. Diponegoro,4,1,13,1,2,1,False
+J53,Jl. Thamrin,19,46,234,2,28,1,False
+J25,Jl. Merdeka,3,48,197,2,26,2,False
+J52,Jl. Diponegoro,19,53,211,2,28,4,False
+J27,Jl. Veteran,14,45,211,3,27,4,False
+J28,Jl. Pintu Besar,15,39,164,3,23,4,False
+J26,Jl. Pintu Besar,13,39,208,2,24,3,False
+J29,Jl. Sudirman,5,50,193,2,27,6,False
+J40,Jl. Veteran,19,51,235,3,30,5,False
+J11,Jl. Diponegoro,9,2,17,1,2,3,False
+J48,Jl. Pintu Besar,3,52,197,2,27,6,False
+J57,Jl. Hayam Wuruk,5,54,183,3,28,5,False
+J14,Jl. Diponegoro,12,1,17,1,2,5,False
+J13,Jl. Gajah Mada,11,1,18,1,2,4,False
+J17,Jl. Thamrin,18,46,187,2,25,6,False
+J23,Jl. Hayam Wuruk,20,39,157,2,22,4,False
+J7,Jl. Diponegoro,5,2,13,1,2,3,False
+J21,Jl. Merdeka,15,36,160,3,22,2,False
+J4,Jl. Diponegoro,7,1,16,1,2,1,False
+J42,Jl. Ahmad Yani,5,49,229,2,28,5,False
+J49,Jl. Kali Besar,19,38,187,3,24,3,False
+J37,Jl. Pintu Besar,5,49,196,3,28,6,False
+J60,Jl. Thamrin,14,44,155,2,23,2,False
+J44,Jl. Hayam Wuruk,1,38,190,2,23,2,False
+J5,Jl. Diponegoro,12,1,12,1,2,2,False
+J33,Jl. Hayam Wuruk,10,40,224,2,25,6,False
+J24,Jl. Thamrin,10,39,243,2,26,2,False
+J41,Jl. Ahmad Yani,19,55,184,2,28,5,False
+J30,Jl. Sudirman,15,51,250,3,31,3,False
+J12,Jl. Merdeka,15,1,10,1,2,4,False
+J15,Jl. Gajah Mada,19,1,13,1,2,2,False
+J38,Jl. Hayam Wuruk,4,40,175,3,24,5,False
+J58,Jl. Hayam Wuruk,8,35,190,3,23,4,False
+J22,Jl. Hayam Wuruk,7,54,194,3,29,6,False
+J45,Jl. Gajah Mada,6,36,203,3,24,5,False
+J20,Jl. Veteran,9,37,230,2,25,2,False
+J9,Jl. Veteran,5,2,11,1,2,2,False
+J2,Jl. Gajah Mada,7,1,12,1,2,6,False
+J8,Jl. Thamrin,6,2,10,1,2,4,False
+J43,Jl. Diponegoro,5,36,210,2,23,6,False
+J34,Jl. Hayam Wuruk,17,45,235,3,28,3,False
+J54,Jl. Gajah Mada,3,53,228,2,29,3,False
+J39,Jl. Diponegoro,9,37,242,3,26,6,False
+J50,Jl. Kali Besar,9,39,203,3,25,3,False
+J46,Jl. Ahmad Yani,12,54,159,2,26,6,False
+J19,Jl. Gajah Mada,10,52,161,3,27,3,False
+J47,Jl. Thamrin,11,46,201,3,27,1,False
+J10,Jl. Sudirman,19,1,19,1,2,5,False
+J56,Jl. Thamrin,15,50,240,3,30,3,False
+J32,Jl. Veteran,11,43,212,3,26,5,False
+J55,Jl. Ahmad Yani,20,47,204,3,27,5,False
+J3,Jl. Kali Besar,15,2,18,1,2,2,False
+J51,Jl. Diponegoro,20,46,209,2,26,5,False
+J59,Jl. Kali Besar,9,50,153,2,25,2,False
+J16,Jl. Sudirman,16,51,182,3,27,3,False
+J18,Jl. Diponegoro,2,45,215,3,27,2,False
+J36,Jl. Gajah Mada,8,46,244,3,29,6,False
+J35,Jl. Gajah Mada,9,55,236,3,31,5,False
+J31,Jl. Veteran,11,53,234,2,30,6,False
+J1,Jl. Hayam Wuruk,19,2,20,1,3,3,False

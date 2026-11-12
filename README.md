@@ -1,0 +1,57 @@
+# Simulasi Penjadwalan dan Alokasi Armada Pembersihan Drainase
+
+Simulasi berbasis algoritma sistem operasi untuk pembersihan drainase kota:
+
+- **Penjadwalan titik drainase:** SJF (Shortest Job First), dibandingkan dengan FCFS.
+- **Alokasi armada:** Worst-Fit, dibandingkan dengan First-Fit.
+- **Pembanding:** SJF + Worst-Fit vs FCFS + First-Fit pada 8 skenario.
+
+Data bersifat **simulasi sintetis**, bukan data lapangan (lihat `docs/asumsi_dataset.md`).
+
+## Kebutuhan
+
+- Python 3.10 atau lebih baru
+- Library: pandas, matplotlib (`requirements.txt`)
+
+## Instalasi
+
+```bash
+python -m venv .venv
+# Windows:  .venv\Scripts\activate
+# Mac/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Cara menjalankan
+
+```bash
+python scripts/generate_dataset.py   # (opsional) buat ulang dataset skenario
+python main.py                       # jalankan semua skenario
+python main.py --skenario ekstrem    # jalankan satu skenario
+```
+
+Keluaran ada di folder `hasil/`: `perbandingan.csv` dan grafik `.png` per metrik.
+
+## Menjalankan tes
+
+```bash
+python -m unittest discover -s tests
+```
+
+Catatan: tes generator dataset menulis ulang `data/skenario/*.csv`. Karena seed tetap,
+isinya identik dengan sebelumnya.
+
+## Struktur proyek
+
+| File / folder | Fungsi |
+|---|---|
+| `models.py` | Struktur data (Job, Armada, hasil) dan pembaca CSV |
+| `scheduler.py` | `pilih_sjf`, `pilih_fcfs` |
+| `allocator.py` | `worst_fit`, `first_fit` |
+| `simulator.py` | Simulator event-driven |
+| `metrics.py` | Waiting, turnaround, utilisasi, fragmentasi, kapasitas cadangan |
+| `main.py` | Menjalankan semua skenario, menyimpan CSV dan grafik |
+| `scripts/generate_dataset.py` | Pembuat dataset skenario (seed tetap) |
+| `data/` | Dataset contoh dan skenario |
+| `docs/` | Asumsi dataset dan hitung manual |
+| `tests/` | Tes unit |

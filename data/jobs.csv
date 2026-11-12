@@ -1,0 +1,6 @@
+id,lokasi,arrival,burst,kebutuhan,darurat
+J1,Jl. Merdeka,0,8,4,False
+J2,Jl. Sudirman,0,3,5,False
+J3,Jl. Diponegoro,1,2,4,False
+J4,Jl. Ahmad Yani,2,5,6,False
+J5,Jl. Veteran,3,1,10,False
