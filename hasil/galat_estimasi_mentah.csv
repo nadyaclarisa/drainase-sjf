@@ -1,0 +1,1621 @@
+galat,skenario,seed,konfigurasi,avg_waiting,max_waiting
+0.0,ringan,1000,FCFS + First-Fit,0.0,0
+0.0,ringan,1000,SJF + Worst-Fit,0.0,0
+0.0,ringan,1000,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1001,FCFS + First-Fit,0.0,0
+0.0,ringan,1001,SJF + Worst-Fit,0.3,2
+0.0,ringan,1001,SJF + Aging + Worst-Fit,0.3,2
+0.0,ringan,1002,FCFS + First-Fit,0.0,0
+0.0,ringan,1002,SJF + Worst-Fit,0.0,0
+0.0,ringan,1002,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1003,FCFS + First-Fit,0.0,0
+0.0,ringan,1003,SJF + Worst-Fit,0.0,0
+0.0,ringan,1003,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1004,FCFS + First-Fit,0.0,0
+0.0,ringan,1004,SJF + Worst-Fit,0.3,1
+0.0,ringan,1004,SJF + Aging + Worst-Fit,0.3,1
+0.0,ringan,1005,FCFS + First-Fit,0.0,0
+0.0,ringan,1005,SJF + Worst-Fit,0.0,0
+0.0,ringan,1005,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1006,FCFS + First-Fit,0.1,1
+0.0,ringan,1006,SJF + Worst-Fit,0.1,1
+0.0,ringan,1006,SJF + Aging + Worst-Fit,0.1,1
+0.0,ringan,1007,FCFS + First-Fit,0.0,0
+0.0,ringan,1007,SJF + Worst-Fit,0.0,0
+0.0,ringan,1007,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1008,FCFS + First-Fit,0.2,2
+0.0,ringan,1008,SJF + Worst-Fit,0.3,2
+0.0,ringan,1008,SJF + Aging + Worst-Fit,0.3,2
+0.0,ringan,1009,FCFS + First-Fit,0.0,0
+0.0,ringan,1009,SJF + Worst-Fit,0.0,0
+0.0,ringan,1009,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1010,FCFS + First-Fit,0.0,0
+0.0,ringan,1010,SJF + Worst-Fit,0.0,0
+0.0,ringan,1010,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1011,FCFS + First-Fit,0.2,2
+0.0,ringan,1011,SJF + Worst-Fit,0.3,2
+0.0,ringan,1011,SJF + Aging + Worst-Fit,0.3,2
+0.0,ringan,1012,FCFS + First-Fit,0.0,0
+0.0,ringan,1012,SJF + Worst-Fit,0.0,0
+0.0,ringan,1012,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1013,FCFS + First-Fit,0.0,0
+0.0,ringan,1013,SJF + Worst-Fit,0.0,0
+0.0,ringan,1013,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1014,FCFS + First-Fit,0.0,0
+0.0,ringan,1014,SJF + Worst-Fit,0.0,0
+0.0,ringan,1014,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1015,FCFS + First-Fit,0.0,0
+0.0,ringan,1015,SJF + Worst-Fit,0.0,0
+0.0,ringan,1015,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1016,FCFS + First-Fit,0.6,2
+0.0,ringan,1016,SJF + Worst-Fit,0.6,2
+0.0,ringan,1016,SJF + Aging + Worst-Fit,0.6,2
+0.0,ringan,1017,FCFS + First-Fit,0.0,0
+0.0,ringan,1017,SJF + Worst-Fit,0.4,1
+0.0,ringan,1017,SJF + Aging + Worst-Fit,0.4,1
+0.0,ringan,1018,FCFS + First-Fit,0.0,0
+0.0,ringan,1018,SJF + Worst-Fit,0.0,0
+0.0,ringan,1018,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1019,FCFS + First-Fit,0.0,0
+0.0,ringan,1019,SJF + Worst-Fit,0.0,0
+0.0,ringan,1019,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1020,FCFS + First-Fit,0.0,0
+0.0,ringan,1020,SJF + Worst-Fit,0.0,0
+0.0,ringan,1020,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1021,FCFS + First-Fit,0.0,0
+0.0,ringan,1021,SJF + Worst-Fit,0.0,0
+0.0,ringan,1021,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1022,FCFS + First-Fit,0.0,0
+0.0,ringan,1022,SJF + Worst-Fit,0.0,0
+0.0,ringan,1022,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1023,FCFS + First-Fit,0.4,2
+0.0,ringan,1023,SJF + Worst-Fit,0.9,4
+0.0,ringan,1023,SJF + Aging + Worst-Fit,0.9,4
+0.0,ringan,1024,FCFS + First-Fit,0.0,0
+0.0,ringan,1024,SJF + Worst-Fit,0.0,0
+0.0,ringan,1024,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1025,FCFS + First-Fit,0.0,0
+0.0,ringan,1025,SJF + Worst-Fit,0.4,2
+0.0,ringan,1025,SJF + Aging + Worst-Fit,0.4,2
+0.0,ringan,1026,FCFS + First-Fit,0.0,0
+0.0,ringan,1026,SJF + Worst-Fit,0.0,0
+0.0,ringan,1026,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1027,FCFS + First-Fit,0.0,0
+0.0,ringan,1027,SJF + Worst-Fit,0.0,0
+0.0,ringan,1027,SJF + Aging + Worst-Fit,0.0,0
+0.0,ringan,1028,FCFS + First-Fit,0.1,1
+0.0,ringan,1028,SJF + Worst-Fit,0.2,2
+0.0,ringan,1028,SJF + Aging + Worst-Fit,0.2,2
+0.0,ringan,1029,FCFS + First-Fit,0.0,0
+0.0,ringan,1029,SJF + Worst-Fit,0.0,0
+0.0,ringan,1029,SJF + Aging + Worst-Fit,0.0,0
+0.0,berat,1000,FCFS + First-Fit,10.38,19
+0.0,berat,1000,SJF + Worst-Fit,10.59,62
+0.0,berat,1000,SJF + Aging + Worst-Fit,12.33,25
+0.0,berat,1001,FCFS + First-Fit,0.0,0
+0.0,berat,1001,SJF + Worst-Fit,0.05,2
+0.0,berat,1001,SJF + Aging + Worst-Fit,0.05,2
+0.0,berat,1002,FCFS + First-Fit,0.2,3
+0.0,berat,1002,SJF + Worst-Fit,0.17,4
+0.0,berat,1002,SJF + Aging + Worst-Fit,0.17,4
+0.0,berat,1003,FCFS + First-Fit,0.13,2
+0.0,berat,1003,SJF + Worst-Fit,0.41,5
+0.0,berat,1003,SJF + Aging + Worst-Fit,0.37,3
+0.0,berat,1004,FCFS + First-Fit,0.7,4
+0.0,berat,1004,SJF + Worst-Fit,1.17,9
+0.0,berat,1004,SJF + Aging + Worst-Fit,1.34,7
+0.0,berat,1005,FCFS + First-Fit,0.13,3
+0.0,berat,1005,SJF + Worst-Fit,0.26,5
+0.0,berat,1005,SJF + Aging + Worst-Fit,0.27,5
+0.0,berat,1006,FCFS + First-Fit,0.05,2
+0.0,berat,1006,SJF + Worst-Fit,0.31,3
+0.0,berat,1006,SJF + Aging + Worst-Fit,0.33,3
+0.0,berat,1007,FCFS + First-Fit,0.33,4
+0.0,berat,1007,SJF + Worst-Fit,0.83,7
+0.0,berat,1007,SJF + Aging + Worst-Fit,0.69,5
+0.0,berat,1008,FCFS + First-Fit,0.01,1
+0.0,berat,1008,SJF + Worst-Fit,0.06,2
+0.0,berat,1008,SJF + Aging + Worst-Fit,0.06,2
+0.0,berat,1009,FCFS + First-Fit,0.61,3
+0.0,berat,1009,SJF + Worst-Fit,0.87,11
+0.0,berat,1009,SJF + Aging + Worst-Fit,1.15,9
+0.0,berat,1010,FCFS + First-Fit,0.19,2
+0.0,berat,1010,SJF + Worst-Fit,0.26,2
+0.0,berat,1010,SJF + Aging + Worst-Fit,0.26,2
+0.0,berat,1011,FCFS + First-Fit,0.59,4
+0.0,berat,1011,SJF + Worst-Fit,1.26,17
+0.0,berat,1011,SJF + Aging + Worst-Fit,1.22,10
+0.0,berat,1012,FCFS + First-Fit,0.53,4
+0.0,berat,1012,SJF + Worst-Fit,0.56,6
+0.0,berat,1012,SJF + Aging + Worst-Fit,0.61,5
+0.0,berat,1013,FCFS + First-Fit,1.88,9
+0.0,berat,1013,SJF + Worst-Fit,2.06,22
+0.0,berat,1013,SJF + Aging + Worst-Fit,2.11,13
+0.0,berat,1014,FCFS + First-Fit,0.0,0
+0.0,berat,1014,SJF + Worst-Fit,0.15,4
+0.0,berat,1014,SJF + Aging + Worst-Fit,0.15,4
+0.0,berat,1015,FCFS + First-Fit,0.5,4
+0.0,berat,1015,SJF + Worst-Fit,0.84,6
+0.0,berat,1015,SJF + Aging + Worst-Fit,1.03,7
+0.0,berat,1016,FCFS + First-Fit,0.81,4
+0.0,berat,1016,SJF + Worst-Fit,1.32,10
+0.0,berat,1016,SJF + Aging + Worst-Fit,1.09,6
+0.0,berat,1017,FCFS + First-Fit,0.01,1
+0.0,berat,1017,SJF + Worst-Fit,0.18,4
+0.0,berat,1017,SJF + Aging + Worst-Fit,0.19,4
+0.0,berat,1018,FCFS + First-Fit,0.38,3
+0.0,berat,1018,SJF + Worst-Fit,0.83,9
+0.0,berat,1018,SJF + Aging + Worst-Fit,0.71,6
+0.0,berat,1019,FCFS + First-Fit,0.0,0
+0.0,berat,1019,SJF + Worst-Fit,0.21,4
+0.0,berat,1019,SJF + Aging + Worst-Fit,0.21,4
+0.0,berat,1020,FCFS + First-Fit,1.17,4
+0.0,berat,1020,SJF + Worst-Fit,1.55,34
+0.0,berat,1020,SJF + Aging + Worst-Fit,3.29,14
+0.0,berat,1021,FCFS + First-Fit,1.07,5
+0.0,berat,1021,SJF + Worst-Fit,1.81,26
+0.0,berat,1021,SJF + Aging + Worst-Fit,2.11,16
+0.0,berat,1022,FCFS + First-Fit,4.4,9
+0.0,berat,1022,SJF + Worst-Fit,4.58,33
+0.0,berat,1022,SJF + Aging + Worst-Fit,4.48,12
+0.0,berat,1023,FCFS + First-Fit,0.36,4
+0.0,berat,1023,SJF + Worst-Fit,0.4,5
+0.0,berat,1023,SJF + Aging + Worst-Fit,0.48,6
+0.0,berat,1024,FCFS + First-Fit,0.07,1
+0.0,berat,1024,SJF + Worst-Fit,0.49,6
+0.0,berat,1024,SJF + Aging + Worst-Fit,0.45,6
+0.0,berat,1025,FCFS + First-Fit,0.23,3
+0.0,berat,1025,SJF + Worst-Fit,0.28,5
+0.0,berat,1025,SJF + Aging + Worst-Fit,0.25,4
+0.0,berat,1026,FCFS + First-Fit,1.21,6
+0.0,berat,1026,SJF + Worst-Fit,0.94,12
+0.0,berat,1026,SJF + Aging + Worst-Fit,1.25,8
+0.0,berat,1027,FCFS + First-Fit,0.0,0
+0.0,berat,1027,SJF + Worst-Fit,0.13,2
+0.0,berat,1027,SJF + Aging + Worst-Fit,0.14,2
+0.0,berat,1028,FCFS + First-Fit,0.19,3
+0.0,berat,1028,SJF + Worst-Fit,0.6,7
+0.0,berat,1028,SJF + Aging + Worst-Fit,0.45,5
+0.0,berat,1029,FCFS + First-Fit,1.03,4
+0.0,berat,1029,SJF + Worst-Fit,2.07,22
+0.0,berat,1029,SJF + Aging + Worst-Fit,2.12,12
+0.0,kapasitas_terbatas,1000,FCFS + First-Fit,15.4,29
+0.0,kapasitas_terbatas,1000,SJF + Worst-Fit,12.833333333333334,47
+0.0,kapasitas_terbatas,1000,SJF + Aging + Worst-Fit,13.933333333333334,35
+0.0,kapasitas_terbatas,1001,FCFS + First-Fit,26.833333333333332,57
+0.0,kapasitas_terbatas,1001,SJF + Worst-Fit,25.5,89
+0.0,kapasitas_terbatas,1001,SJF + Aging + Worst-Fit,29.583333333333332,72
+0.0,kapasitas_terbatas,1002,FCFS + First-Fit,41.875,76
+0.0,kapasitas_terbatas,1002,SJF + Worst-Fit,31.833333333333332,87
+0.0,kapasitas_terbatas,1002,SJF + Aging + Worst-Fit,40.25,80
+0.0,kapasitas_terbatas,1003,FCFS + First-Fit,49.093023255813954,97
+0.0,kapasitas_terbatas,1003,SJF + Worst-Fit,42.81395348837209,103
+0.0,kapasitas_terbatas,1003,SJF + Aging + Worst-Fit,48.93023255813954,101
+0.0,kapasitas_terbatas,1004,FCFS + First-Fit,46.5625,107
+0.0,kapasitas_terbatas,1004,SJF + Worst-Fit,49.083333333333336,133
+0.0,kapasitas_terbatas,1004,SJF + Aging + Worst-Fit,42.333333333333336,108
+0.0,kapasitas_terbatas,1005,FCFS + First-Fit,53.875,92
+0.0,kapasitas_terbatas,1005,SJF + Worst-Fit,40.854166666666664,108
+0.0,kapasitas_terbatas,1005,SJF + Aging + Worst-Fit,44.4375,85
+0.0,kapasitas_terbatas,1006,FCFS + First-Fit,39.5,80
+0.0,kapasitas_terbatas,1006,SJF + Worst-Fit,35.395833333333336,98
+0.0,kapasitas_terbatas,1006,SJF + Aging + Worst-Fit,35.8125,84
+0.0,kapasitas_terbatas,1007,FCFS + First-Fit,24.270833333333332,50
+0.0,kapasitas_terbatas,1007,SJF + Worst-Fit,22.3125,77
+0.0,kapasitas_terbatas,1007,SJF + Aging + Worst-Fit,22.541666666666668,49
+0.0,kapasitas_terbatas,1008,FCFS + First-Fit,64.60416666666667,97
+0.0,kapasitas_terbatas,1008,SJF + Worst-Fit,45.3125,120
+0.0,kapasitas_terbatas,1008,SJF + Aging + Worst-Fit,64.10416666666667,111
+0.0,kapasitas_terbatas,1009,FCFS + First-Fit,23.75,60
+0.0,kapasitas_terbatas,1009,SJF + Worst-Fit,28.675,92
+0.0,kapasitas_terbatas,1009,SJF + Aging + Worst-Fit,25.625,65
+0.0,kapasitas_terbatas,1010,FCFS + First-Fit,74.87234042553192,141
+0.0,kapasitas_terbatas,1010,SJF + Worst-Fit,52.48936170212766,163
+0.0,kapasitas_terbatas,1010,SJF + Aging + Worst-Fit,68.23404255319149,134
+0.0,kapasitas_terbatas,1011,FCFS + First-Fit,36.525,70
+0.0,kapasitas_terbatas,1011,SJF + Worst-Fit,21.575,89
+0.0,kapasitas_terbatas,1011,SJF + Aging + Worst-Fit,27.075,62
+0.0,kapasitas_terbatas,1012,FCFS + First-Fit,35.479166666666664,73
+0.0,kapasitas_terbatas,1012,SJF + Worst-Fit,41.5,106
+0.0,kapasitas_terbatas,1012,SJF + Aging + Worst-Fit,30.166666666666668,75
+0.0,kapasitas_terbatas,1013,FCFS + First-Fit,12.666666666666666,23
+0.0,kapasitas_terbatas,1013,SJF + Worst-Fit,9.133333333333333,45
+0.0,kapasitas_terbatas,1013,SJF + Aging + Worst-Fit,11.466666666666667,23
+0.0,kapasitas_terbatas,1014,FCFS + First-Fit,15.523809523809524,33
+0.0,kapasitas_terbatas,1014,SJF + Worst-Fit,16.904761904761905,53
+0.0,kapasitas_terbatas,1014,SJF + Aging + Worst-Fit,16.214285714285715,40
+0.0,kapasitas_terbatas,1015,FCFS + First-Fit,38.36842105263158,80
+0.0,kapasitas_terbatas,1015,SJF + Worst-Fit,33.13157894736842,92
+0.0,kapasitas_terbatas,1015,SJF + Aging + Worst-Fit,36.55263157894737,83
+0.0,kapasitas_terbatas,1016,FCFS + First-Fit,40.4054054054054,80
+0.0,kapasitas_terbatas,1016,SJF + Worst-Fit,30.513513513513512,115
+0.0,kapasitas_terbatas,1016,SJF + Aging + Worst-Fit,37.027027027027025,84
+0.0,kapasitas_terbatas,1017,FCFS + First-Fit,47.4468085106383,87
+0.0,kapasitas_terbatas,1017,SJF + Worst-Fit,39.40425531914894,111
+0.0,kapasitas_terbatas,1017,SJF + Aging + Worst-Fit,42.638297872340424,79
+0.0,kapasitas_terbatas,1018,FCFS + First-Fit,15.829787234042554,39
+0.0,kapasitas_terbatas,1018,SJF + Worst-Fit,15.829787234042554,64
+0.0,kapasitas_terbatas,1018,SJF + Aging + Worst-Fit,16.48936170212766,45
+0.0,kapasitas_terbatas,1019,FCFS + First-Fit,16.214285714285715,31
+0.0,kapasitas_terbatas,1019,SJF + Worst-Fit,14.857142857142858,48
+0.0,kapasitas_terbatas,1019,SJF + Aging + Worst-Fit,17.166666666666668,36
+0.0,kapasitas_terbatas,1020,FCFS + First-Fit,54.25,99
+0.0,kapasitas_terbatas,1020,SJF + Worst-Fit,50.4375,118
+0.0,kapasitas_terbatas,1020,SJF + Aging + Worst-Fit,47.604166666666664,85
+0.0,kapasitas_terbatas,1021,FCFS + First-Fit,76.35416666666667,134
+0.0,kapasitas_terbatas,1021,SJF + Worst-Fit,51.333333333333336,151
+0.0,kapasitas_terbatas,1021,SJF + Aging + Worst-Fit,62.604166666666664,124
+0.0,kapasitas_terbatas,1022,FCFS + First-Fit,12.135135135135135,28
+0.0,kapasitas_terbatas,1022,SJF + Worst-Fit,8.945945945945946,34
+0.0,kapasitas_terbatas,1022,SJF + Aging + Worst-Fit,10.27027027027027,33
+0.0,kapasitas_terbatas,1023,FCFS + First-Fit,24.71875,52
+0.0,kapasitas_terbatas,1023,SJF + Worst-Fit,21.75,61
+0.0,kapasitas_terbatas,1023,SJF + Aging + Worst-Fit,24.28125,54
+0.0,kapasitas_terbatas,1024,FCFS + First-Fit,21.390243902439025,40
+0.0,kapasitas_terbatas,1024,SJF + Worst-Fit,19.146341463414632,66
+0.0,kapasitas_terbatas,1024,SJF + Aging + Worst-Fit,21.29268292682927,48
+0.0,kapasitas_terbatas,1025,FCFS + First-Fit,31.35,68
+0.0,kapasitas_terbatas,1025,SJF + Worst-Fit,36.525,90
+0.0,kapasitas_terbatas,1025,SJF + Aging + Worst-Fit,37.5,80
+0.0,kapasitas_terbatas,1026,FCFS + First-Fit,18.071428571428573,34
+0.0,kapasitas_terbatas,1026,SJF + Worst-Fit,16.666666666666668,52
+0.0,kapasitas_terbatas,1026,SJF + Aging + Worst-Fit,18.69047619047619,42
+0.0,kapasitas_terbatas,1027,FCFS + First-Fit,77.375,148
+0.0,kapasitas_terbatas,1027,SJF + Worst-Fit,56.083333333333336,164
+0.0,kapasitas_terbatas,1027,SJF + Aging + Worst-Fit,65.89583333333333,135
+0.0,kapasitas_terbatas,1028,FCFS + First-Fit,25.97872340425532,47
+0.0,kapasitas_terbatas,1028,SJF + Worst-Fit,26.25531914893617,84
+0.0,kapasitas_terbatas,1028,SJF + Aging + Worst-Fit,26.02127659574468,52
+0.0,kapasitas_terbatas,1029,FCFS + First-Fit,42.270833333333336,84
+0.0,kapasitas_terbatas,1029,SJF + Worst-Fit,34.645833333333336,99
+0.0,kapasitas_terbatas,1029,SJF + Aging + Worst-Fit,40.666666666666664,89
+0.0,darurat,1000,FCFS + First-Fit,1.4,4
+0.0,darurat,1000,SJF + Worst-Fit,1.2857142857142858,10
+0.0,darurat,1000,SJF + Aging + Worst-Fit,1.3428571428571427,6
+0.0,darurat,1001,FCFS + First-Fit,1.0909090909090908,4
+0.0,darurat,1001,SJF + Worst-Fit,1.5757575757575757,12
+0.0,darurat,1001,SJF + Aging + Worst-Fit,1.3333333333333333,5
+0.0,darurat,1002,FCFS + First-Fit,0.42857142857142855,2
+0.0,darurat,1002,SJF + Worst-Fit,0.5714285714285714,4
+0.0,darurat,1002,SJF + Aging + Worst-Fit,0.6571428571428571,3
+0.0,darurat,1003,FCFS + First-Fit,0.18181818181818182,1
+0.0,darurat,1003,SJF + Worst-Fit,0.3939393939393939,6
+0.0,darurat,1003,SJF + Aging + Worst-Fit,0.5151515151515151,3
+0.0,darurat,1004,FCFS + First-Fit,0.029411764705882353,1
+0.0,darurat,1004,SJF + Worst-Fit,0.08823529411764706,1
+0.0,darurat,1004,SJF + Aging + Worst-Fit,0.08823529411764706,1
+0.0,darurat,1005,FCFS + First-Fit,0.0,0
+0.0,darurat,1005,SJF + Worst-Fit,0.4411764705882353,5
+0.0,darurat,1005,SJF + Aging + Worst-Fit,0.4117647058823529,4
+0.0,darurat,1006,FCFS + First-Fit,0.0,0
+0.0,darurat,1006,SJF + Worst-Fit,0.0,0
+0.0,darurat,1006,SJF + Aging + Worst-Fit,0.0,0
+0.0,darurat,1007,FCFS + First-Fit,0.0,0
+0.0,darurat,1007,SJF + Worst-Fit,0.0,0
+0.0,darurat,1007,SJF + Aging + Worst-Fit,0.0,0
+0.0,darurat,1008,FCFS + First-Fit,1.2,3
+0.0,darurat,1008,SJF + Worst-Fit,1.2571428571428571,5
+0.0,darurat,1008,SJF + Aging + Worst-Fit,2.3714285714285714,7
+0.0,darurat,1009,FCFS + First-Fit,0.3142857142857143,2
+0.0,darurat,1009,SJF + Worst-Fit,0.6571428571428571,4
+0.0,darurat,1009,SJF + Aging + Worst-Fit,0.6571428571428571,4
+0.0,darurat,1010,FCFS + First-Fit,0.2727272727272727,3
+0.0,darurat,1010,SJF + Worst-Fit,0.48484848484848486,5
+0.0,darurat,1010,SJF + Aging + Worst-Fit,0.48484848484848486,4
+0.0,darurat,1011,FCFS + First-Fit,0.08823529411764706,2
+0.0,darurat,1011,SJF + Worst-Fit,0.20588235294117646,3
+0.0,darurat,1011,SJF + Aging + Worst-Fit,0.14705882352941177,2
+0.0,darurat,1012,FCFS + First-Fit,0.21212121212121213,1
+0.0,darurat,1012,SJF + Worst-Fit,0.42424242424242425,4
+0.0,darurat,1012,SJF + Aging + Worst-Fit,0.42424242424242425,2
+0.0,darurat,1013,FCFS + First-Fit,0.9117647058823529,4
+0.0,darurat,1013,SJF + Worst-Fit,1.9705882352941178,12
+0.0,darurat,1013,SJF + Aging + Worst-Fit,1.7941176470588236,5
+0.0,darurat,1014,FCFS + First-Fit,0.23529411764705882,2
+0.0,darurat,1014,SJF + Worst-Fit,0.29411764705882354,3
+0.0,darurat,1014,SJF + Aging + Worst-Fit,0.3235294117647059,3
+0.0,darurat,1015,FCFS + First-Fit,0.029411764705882353,1
+0.0,darurat,1015,SJF + Worst-Fit,0.058823529411764705,1
+0.0,darurat,1015,SJF + Aging + Worst-Fit,0.058823529411764705,1
+0.0,darurat,1016,FCFS + First-Fit,1.2424242424242424,3
+0.0,darurat,1016,SJF + Worst-Fit,0.36363636363636365,2
+0.0,darurat,1016,SJF + Aging + Worst-Fit,0.36363636363636365,2
+0.0,darurat,1017,FCFS + First-Fit,0.05714285714285714,1
+0.0,darurat,1017,SJF + Worst-Fit,0.17142857142857143,2
+0.0,darurat,1017,SJF + Aging + Worst-Fit,0.17142857142857143,2
+0.0,darurat,1018,FCFS + First-Fit,0.0,0
+0.0,darurat,1018,SJF + Worst-Fit,0.06060606060606061,2
+0.0,darurat,1018,SJF + Aging + Worst-Fit,0.06060606060606061,2
+0.0,darurat,1019,FCFS + First-Fit,0.23529411764705882,2
+0.0,darurat,1019,SJF + Worst-Fit,0.47058823529411764,4
+0.0,darurat,1019,SJF + Aging + Worst-Fit,0.5294117647058824,4
+0.0,darurat,1020,FCFS + First-Fit,0.22857142857142856,2
+0.0,darurat,1020,SJF + Worst-Fit,0.5428571428571428,5
+0.0,darurat,1020,SJF + Aging + Worst-Fit,0.6571428571428571,5
+0.0,darurat,1021,FCFS + First-Fit,1.1470588235294117,5
+0.0,darurat,1021,SJF + Worst-Fit,1.1176470588235294,9
+0.0,darurat,1021,SJF + Aging + Worst-Fit,1.2647058823529411,6
+0.0,darurat,1022,FCFS + First-Fit,0.09090909090909091,2
+0.0,darurat,1022,SJF + Worst-Fit,0.06060606060606061,2
+0.0,darurat,1022,SJF + Aging + Worst-Fit,0.09090909090909091,2
+0.0,darurat,1023,FCFS + First-Fit,0.47058823529411764,2
+0.0,darurat,1023,SJF + Worst-Fit,0.7941176470588235,6
+0.0,darurat,1023,SJF + Aging + Worst-Fit,0.7352941176470589,4
+0.0,darurat,1024,FCFS + First-Fit,0.29411764705882354,2
+0.0,darurat,1024,SJF + Worst-Fit,0.4411764705882353,4
+0.0,darurat,1024,SJF + Aging + Worst-Fit,0.5294117647058824,3
+0.0,darurat,1025,FCFS + First-Fit,0.7428571428571429,3
+0.0,darurat,1025,SJF + Worst-Fit,0.5142857142857142,4
+0.0,darurat,1025,SJF + Aging + Worst-Fit,0.5142857142857142,4
+0.0,darurat,1026,FCFS + First-Fit,0.06060606060606061,1
+0.0,darurat,1026,SJF + Worst-Fit,0.15151515151515152,1
+0.0,darurat,1026,SJF + Aging + Worst-Fit,0.15151515151515152,1
+0.0,darurat,1027,FCFS + First-Fit,0.6363636363636364,3
+0.0,darurat,1027,SJF + Worst-Fit,0.6060606060606061,4
+0.0,darurat,1027,SJF + Aging + Worst-Fit,0.5757575757575758,3
+0.0,darurat,1028,FCFS + First-Fit,0.08571428571428572,1
+0.0,darurat,1028,SJF + Worst-Fit,0.11428571428571428,2
+0.0,darurat,1028,SJF + Aging + Worst-Fit,0.11428571428571428,2
+0.0,darurat,1029,FCFS + First-Fit,0.0,0
+0.0,darurat,1029,SJF + Worst-Fit,0.030303030303030304,1
+0.0,darurat,1029,SJF + Aging + Worst-Fit,0.030303030303030304,1
+0.0,darurat_padat,1000,FCFS + First-Fit,51.246153846153845,102
+0.0,darurat_padat,1000,SJF + Worst-Fit,40.6,114
+0.0,darurat_padat,1000,SJF + Aging + Worst-Fit,50.96923076923077,114
+0.0,darurat_padat,1001,FCFS + First-Fit,48.6,95
+0.0,darurat_padat,1001,SJF + Worst-Fit,32.04615384615385,98
+0.0,darurat_padat,1001,SJF + Aging + Worst-Fit,38.4,88
+0.0,darurat_padat,1002,FCFS + First-Fit,52.353846153846156,92
+0.0,darurat_padat,1002,SJF + Worst-Fit,36.738461538461536,120
+0.0,darurat_padat,1002,SJF + Aging + Worst-Fit,44.215384615384615,93
+0.0,darurat_padat,1003,FCFS + First-Fit,48.15384615384615,95
+0.0,darurat_padat,1003,SJF + Worst-Fit,39.815384615384616,116
+0.0,darurat_padat,1003,SJF + Aging + Worst-Fit,43.09230769230769,97
+0.0,darurat_padat,1004,FCFS + First-Fit,57.30769230769231,118
+0.0,darurat_padat,1004,SJF + Worst-Fit,46.07692307692308,135
+0.0,darurat_padat,1004,SJF + Aging + Worst-Fit,48.92307692307692,122
+0.0,darurat_padat,1005,FCFS + First-Fit,64.53846153846153,123
+0.0,darurat_padat,1005,SJF + Worst-Fit,51.86153846153846,139
+0.0,darurat_padat,1005,SJF + Aging + Worst-Fit,60.01538461538462,128
+0.0,darurat_padat,1006,FCFS + First-Fit,46.61538461538461,97
+0.0,darurat_padat,1006,SJF + Worst-Fit,35.323076923076925,95
+0.0,darurat_padat,1006,SJF + Aging + Worst-Fit,44.07692307692308,100
+0.0,darurat_padat,1007,FCFS + First-Fit,49.50769230769231,98
+0.0,darurat_padat,1007,SJF + Worst-Fit,39.83076923076923,102
+0.0,darurat_padat,1007,SJF + Aging + Worst-Fit,48.03076923076923,102
+0.0,darurat_padat,1008,FCFS + First-Fit,53.61538461538461,99
+0.0,darurat_padat,1008,SJF + Worst-Fit,33.723076923076924,113
+0.0,darurat_padat,1008,SJF + Aging + Worst-Fit,44.43076923076923,101
+0.0,darurat_padat,1009,FCFS + First-Fit,50.723076923076924,96
+0.0,darurat_padat,1009,SJF + Worst-Fit,34.63076923076923,103
+0.0,darurat_padat,1009,SJF + Aging + Worst-Fit,44.0,96
+0.0,darurat_padat,1010,FCFS + First-Fit,49.43076923076923,96
+0.0,darurat_padat,1010,SJF + Worst-Fit,35.76923076923077,99
+0.0,darurat_padat,1010,SJF + Aging + Worst-Fit,42.03076923076923,94
+0.0,darurat_padat,1011,FCFS + First-Fit,45.46153846153846,89
+0.0,darurat_padat,1011,SJF + Worst-Fit,32.46153846153846,92
+0.0,darurat_padat,1011,SJF + Aging + Worst-Fit,39.723076923076924,91
+0.0,darurat_padat,1012,FCFS + First-Fit,48.246153846153845,92
+0.0,darurat_padat,1012,SJF + Worst-Fit,41.261538461538464,114
+0.0,darurat_padat,1012,SJF + Aging + Worst-Fit,45.215384615384615,99
+0.0,darurat_padat,1013,FCFS + First-Fit,43.09230769230769,88
+0.0,darurat_padat,1013,SJF + Worst-Fit,32.723076923076924,101
+0.0,darurat_padat,1013,SJF + Aging + Worst-Fit,39.323076923076925,91
+0.0,darurat_padat,1014,FCFS + First-Fit,40.2,73
+0.0,darurat_padat,1014,SJF + Worst-Fit,30.646153846153847,92
+0.0,darurat_padat,1014,SJF + Aging + Worst-Fit,35.95384615384615,75
+0.0,darurat_padat,1015,FCFS + First-Fit,49.90769230769231,108
+0.0,darurat_padat,1015,SJF + Worst-Fit,36.92307692307692,109
+0.0,darurat_padat,1015,SJF + Aging + Worst-Fit,42.87692307692308,105
+0.0,darurat_padat,1016,FCFS + First-Fit,48.07692307692308,104
+0.0,darurat_padat,1016,SJF + Worst-Fit,37.53846153846154,117
+0.0,darurat_padat,1016,SJF + Aging + Worst-Fit,44.89230769230769,107
+0.0,darurat_padat,1017,FCFS + First-Fit,59.323076923076925,117
+0.0,darurat_padat,1017,SJF + Worst-Fit,47.58461538461538,128
+0.0,darurat_padat,1017,SJF + Aging + Worst-Fit,57.89230769230769,124
+0.0,darurat_padat,1018,FCFS + First-Fit,52.55384615384615,99
+0.0,darurat_padat,1018,SJF + Worst-Fit,42.07692307692308,119
+0.0,darurat_padat,1018,SJF + Aging + Worst-Fit,47.13846153846154,100
+0.0,darurat_padat,1019,FCFS + First-Fit,56.38461538461539,114
+0.0,darurat_padat,1019,SJF + Worst-Fit,46.50769230769231,125
+0.0,darurat_padat,1019,SJF + Aging + Worst-Fit,51.92307692307692,122
+0.0,darurat_padat,1020,FCFS + First-Fit,61.98461538461538,124
+0.0,darurat_padat,1020,SJF + Worst-Fit,51.44615384615385,134
+0.0,darurat_padat,1020,SJF + Aging + Worst-Fit,56.03076923076923,123
+0.0,darurat_padat,1021,FCFS + First-Fit,48.61538461538461,99
+0.0,darurat_padat,1021,SJF + Worst-Fit,33.58461538461538,103
+0.0,darurat_padat,1021,SJF + Aging + Worst-Fit,42.38461538461539,103
+0.0,darurat_padat,1022,FCFS + First-Fit,36.8,84
+0.0,darurat_padat,1022,SJF + Worst-Fit,30.138461538461538,91
+0.0,darurat_padat,1022,SJF + Aging + Worst-Fit,36.246153846153845,91
+0.0,darurat_padat,1023,FCFS + First-Fit,65.1076923076923,136
+0.0,darurat_padat,1023,SJF + Worst-Fit,55.6,148
+0.0,darurat_padat,1023,SJF + Aging + Worst-Fit,59.90769230769231,134
+0.0,darurat_padat,1024,FCFS + First-Fit,45.323076923076925,107
+0.0,darurat_padat,1024,SJF + Worst-Fit,45.47692307692308,128
+0.0,darurat_padat,1024,SJF + Aging + Worst-Fit,43.83076923076923,110
+0.0,darurat_padat,1025,FCFS + First-Fit,49.47692307692308,111
+0.0,darurat_padat,1025,SJF + Worst-Fit,43.89230769230769,124
+0.0,darurat_padat,1025,SJF + Aging + Worst-Fit,46.63076923076923,108
+0.0,darurat_padat,1026,FCFS + First-Fit,47.92307692307692,107
+0.0,darurat_padat,1026,SJF + Worst-Fit,40.09230769230769,112
+0.0,darurat_padat,1026,SJF + Aging + Worst-Fit,40.87692307692308,104
+0.0,darurat_padat,1027,FCFS + First-Fit,53.815384615384616,109
+0.0,darurat_padat,1027,SJF + Worst-Fit,40.93846153846154,119
+0.0,darurat_padat,1027,SJF + Aging + Worst-Fit,50.93846153846154,113
+0.0,darurat_padat,1028,FCFS + First-Fit,51.8,106
+0.0,darurat_padat,1028,SJF + Worst-Fit,46.92307692307692,126
+0.0,darurat_padat,1028,SJF + Aging + Worst-Fit,49.2,109
+0.0,darurat_padat,1029,FCFS + First-Fit,55.323076923076925,110
+0.0,darurat_padat,1029,SJF + Worst-Fit,44.69230769230769,121
+0.0,darurat_padat,1029,SJF + Aging + Worst-Fit,53.6,117
+0.0,ekstrem,1000,FCFS + First-Fit,48.4,100
+0.0,ekstrem,1000,SJF + Worst-Fit,38.15,117
+0.0,ekstrem,1000,SJF + Aging + Worst-Fit,42.71666666666667,119
+0.0,ekstrem,1001,FCFS + First-Fit,70.25,140
+0.0,ekstrem,1001,SJF + Worst-Fit,49.416666666666664,151
+0.0,ekstrem,1001,SJF + Aging + Worst-Fit,51.8,143
+0.0,ekstrem,1002,FCFS + First-Fit,60.21666666666667,134
+0.0,ekstrem,1002,SJF + Worst-Fit,37.13333333333333,124
+0.0,ekstrem,1002,SJF + Aging + Worst-Fit,45.06666666666667,136
+0.0,ekstrem,1003,FCFS + First-Fit,70.55,144
+0.0,ekstrem,1003,SJF + Worst-Fit,49.05,147
+0.0,ekstrem,1003,SJF + Aging + Worst-Fit,48.583333333333336,143
+0.0,ekstrem,1004,FCFS + First-Fit,41.31666666666667,111
+0.0,ekstrem,1004,SJF + Worst-Fit,37.516666666666666,120
+0.0,ekstrem,1004,SJF + Aging + Worst-Fit,36.6,110
+0.0,ekstrem,1005,FCFS + First-Fit,59.0,142
+0.0,ekstrem,1005,SJF + Worst-Fit,50.4,152
+0.0,ekstrem,1005,SJF + Aging + Worst-Fit,48.43333333333333,146
+0.0,ekstrem,1006,FCFS + First-Fit,55.083333333333336,114
+0.0,ekstrem,1006,SJF + Worst-Fit,38.8,125
+0.0,ekstrem,1006,SJF + Aging + Worst-Fit,35.63333333333333,91
+0.0,ekstrem,1007,FCFS + First-Fit,71.01666666666667,146
+0.0,ekstrem,1007,SJF + Worst-Fit,51.833333333333336,159
+0.0,ekstrem,1007,SJF + Aging + Worst-Fit,60.03333333333333,160
+0.0,ekstrem,1008,FCFS + First-Fit,53.95,115
+0.0,ekstrem,1008,SJF + Worst-Fit,44.3,122
+0.0,ekstrem,1008,SJF + Aging + Worst-Fit,42.61666666666667,114
+0.0,ekstrem,1009,FCFS + First-Fit,57.43333333333333,118
+0.0,ekstrem,1009,SJF + Worst-Fit,49.95,128
+0.0,ekstrem,1009,SJF + Aging + Worst-Fit,53.416666666666664,127
+0.0,ekstrem,1010,FCFS + First-Fit,67.65,142
+0.0,ekstrem,1010,SJF + Worst-Fit,45.56666666666667,160
+0.0,ekstrem,1010,SJF + Aging + Worst-Fit,51.5,143
+0.0,ekstrem,1011,FCFS + First-Fit,55.483333333333334,144
+0.0,ekstrem,1011,SJF + Worst-Fit,54.71666666666667,151
+0.0,ekstrem,1011,SJF + Aging + Worst-Fit,54.8,143
+0.0,ekstrem,1012,FCFS + First-Fit,44.3,116
+0.0,ekstrem,1012,SJF + Worst-Fit,38.35,121
+0.0,ekstrem,1012,SJF + Aging + Worst-Fit,38.56666666666667,119
+0.0,ekstrem,1013,FCFS + First-Fit,65.48333333333333,157
+0.0,ekstrem,1013,SJF + Worst-Fit,53.53333333333333,184
+0.0,ekstrem,1013,SJF + Aging + Worst-Fit,54.2,169
+0.0,ekstrem,1014,FCFS + First-Fit,58.93333333333333,117
+0.0,ekstrem,1014,SJF + Worst-Fit,41.86666666666667,118
+0.0,ekstrem,1014,SJF + Aging + Worst-Fit,43.483333333333334,116
+0.0,ekstrem,1015,FCFS + First-Fit,43.78333333333333,115
+0.0,ekstrem,1015,SJF + Worst-Fit,41.5,144
+0.0,ekstrem,1015,SJF + Aging + Worst-Fit,39.53333333333333,121
+0.0,ekstrem,1016,FCFS + First-Fit,80.46666666666667,176
+0.0,ekstrem,1016,SJF + Worst-Fit,58.5,187
+0.0,ekstrem,1016,SJF + Aging + Worst-Fit,66.21666666666667,175
+0.0,ekstrem,1017,FCFS + First-Fit,47.416666666666664,106
+0.0,ekstrem,1017,SJF + Worst-Fit,40.4,132
+0.0,ekstrem,1017,SJF + Aging + Worst-Fit,39.86666666666667,109
+0.0,ekstrem,1018,FCFS + First-Fit,72.21666666666667,169
+0.0,ekstrem,1018,SJF + Worst-Fit,66.68333333333334,204
+0.0,ekstrem,1018,SJF + Aging + Worst-Fit,62.38333333333333,180
+0.0,ekstrem,1019,FCFS + First-Fit,63.46666666666667,148
+0.0,ekstrem,1019,SJF + Worst-Fit,50.4,150
+0.0,ekstrem,1019,SJF + Aging + Worst-Fit,49.85,143
+0.0,ekstrem,1020,FCFS + First-Fit,73.56666666666666,156
+0.0,ekstrem,1020,SJF + Worst-Fit,61.166666666666664,154
+0.0,ekstrem,1020,SJF + Aging + Worst-Fit,65.48333333333333,145
+0.0,ekstrem,1021,FCFS + First-Fit,64.51666666666667,122
+0.0,ekstrem,1021,SJF + Worst-Fit,42.0,133
+0.0,ekstrem,1021,SJF + Aging + Worst-Fit,45.483333333333334,117
+0.0,ekstrem,1022,FCFS + First-Fit,58.78333333333333,138
+0.0,ekstrem,1022,SJF + Worst-Fit,57.0,150
+0.0,ekstrem,1022,SJF + Aging + Worst-Fit,64.66666666666667,156
+0.0,ekstrem,1023,FCFS + First-Fit,84.03333333333333,171
+0.0,ekstrem,1023,SJF + Worst-Fit,59.78333333333333,170
+0.0,ekstrem,1023,SJF + Aging + Worst-Fit,62.13333333333333,166
+0.0,ekstrem,1024,FCFS + First-Fit,53.75,118
+0.0,ekstrem,1024,SJF + Worst-Fit,38.416666666666664,133
+0.0,ekstrem,1024,SJF + Aging + Worst-Fit,39.86666666666667,119
+0.0,ekstrem,1025,FCFS + First-Fit,39.21666666666667,100
+0.0,ekstrem,1025,SJF + Worst-Fit,29.583333333333332,100
+0.0,ekstrem,1025,SJF + Aging + Worst-Fit,30.25,98
+0.0,ekstrem,1026,FCFS + First-Fit,64.48333333333333,132
+0.0,ekstrem,1026,SJF + Worst-Fit,39.3,124
+0.0,ekstrem,1026,SJF + Aging + Worst-Fit,43.3,134
+0.0,ekstrem,1027,FCFS + First-Fit,60.38333333333333,127
+0.0,ekstrem,1027,SJF + Worst-Fit,43.016666666666666,141
+0.0,ekstrem,1027,SJF + Aging + Worst-Fit,49.1,139
+0.0,ekstrem,1028,FCFS + First-Fit,58.666666666666664,135
+0.0,ekstrem,1028,SJF + Worst-Fit,56.86666666666667,150
+0.0,ekstrem,1028,SJF + Aging + Worst-Fit,55.2,142
+0.0,ekstrem,1029,FCFS + First-Fit,50.86666666666667,138
+0.0,ekstrem,1029,SJF + Worst-Fit,53.483333333333334,166
+0.0,ekstrem,1029,SJF + Aging + Worst-Fit,43.85,143
+0.2,ringan,1000,FCFS + First-Fit,0.0,0
+0.2,ringan,1000,SJF + Worst-Fit,0.0,0
+0.2,ringan,1000,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1001,FCFS + First-Fit,0.0,0
+0.2,ringan,1001,SJF + Worst-Fit,0.2,1
+0.2,ringan,1001,SJF + Aging + Worst-Fit,0.2,1
+0.2,ringan,1002,FCFS + First-Fit,0.0,0
+0.2,ringan,1002,SJF + Worst-Fit,0.0,0
+0.2,ringan,1002,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1003,FCFS + First-Fit,0.0,0
+0.2,ringan,1003,SJF + Worst-Fit,0.0,0
+0.2,ringan,1003,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1004,FCFS + First-Fit,0.0,0
+0.2,ringan,1004,SJF + Worst-Fit,0.3,1
+0.2,ringan,1004,SJF + Aging + Worst-Fit,0.3,1
+0.2,ringan,1005,FCFS + First-Fit,0.0,0
+0.2,ringan,1005,SJF + Worst-Fit,0.0,0
+0.2,ringan,1005,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1006,FCFS + First-Fit,0.1,1
+0.2,ringan,1006,SJF + Worst-Fit,0.1,1
+0.2,ringan,1006,SJF + Aging + Worst-Fit,0.1,1
+0.2,ringan,1007,FCFS + First-Fit,0.0,0
+0.2,ringan,1007,SJF + Worst-Fit,0.0,0
+0.2,ringan,1007,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1008,FCFS + First-Fit,0.2,2
+0.2,ringan,1008,SJF + Worst-Fit,0.3,2
+0.2,ringan,1008,SJF + Aging + Worst-Fit,0.3,2
+0.2,ringan,1009,FCFS + First-Fit,0.0,0
+0.2,ringan,1009,SJF + Worst-Fit,0.0,0
+0.2,ringan,1009,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1010,FCFS + First-Fit,0.0,0
+0.2,ringan,1010,SJF + Worst-Fit,0.0,0
+0.2,ringan,1010,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1011,FCFS + First-Fit,0.2,2
+0.2,ringan,1011,SJF + Worst-Fit,0.3,2
+0.2,ringan,1011,SJF + Aging + Worst-Fit,0.3,2
+0.2,ringan,1012,FCFS + First-Fit,0.0,0
+0.2,ringan,1012,SJF + Worst-Fit,0.0,0
+0.2,ringan,1012,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1013,FCFS + First-Fit,0.0,0
+0.2,ringan,1013,SJF + Worst-Fit,0.0,0
+0.2,ringan,1013,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1014,FCFS + First-Fit,0.0,0
+0.2,ringan,1014,SJF + Worst-Fit,0.0,0
+0.2,ringan,1014,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1015,FCFS + First-Fit,0.0,0
+0.2,ringan,1015,SJF + Worst-Fit,0.0,0
+0.2,ringan,1015,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1016,FCFS + First-Fit,0.6,2
+0.2,ringan,1016,SJF + Worst-Fit,0.6,2
+0.2,ringan,1016,SJF + Aging + Worst-Fit,0.6,2
+0.2,ringan,1017,FCFS + First-Fit,0.0,0
+0.2,ringan,1017,SJF + Worst-Fit,0.4,1
+0.2,ringan,1017,SJF + Aging + Worst-Fit,0.4,1
+0.2,ringan,1018,FCFS + First-Fit,0.0,0
+0.2,ringan,1018,SJF + Worst-Fit,0.0,0
+0.2,ringan,1018,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1019,FCFS + First-Fit,0.0,0
+0.2,ringan,1019,SJF + Worst-Fit,0.0,0
+0.2,ringan,1019,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1020,FCFS + First-Fit,0.0,0
+0.2,ringan,1020,SJF + Worst-Fit,0.0,0
+0.2,ringan,1020,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1021,FCFS + First-Fit,0.0,0
+0.2,ringan,1021,SJF + Worst-Fit,0.0,0
+0.2,ringan,1021,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1022,FCFS + First-Fit,0.0,0
+0.2,ringan,1022,SJF + Worst-Fit,0.0,0
+0.2,ringan,1022,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1023,FCFS + First-Fit,0.4,2
+0.2,ringan,1023,SJF + Worst-Fit,0.4,2
+0.2,ringan,1023,SJF + Aging + Worst-Fit,0.4,2
+0.2,ringan,1024,FCFS + First-Fit,0.0,0
+0.2,ringan,1024,SJF + Worst-Fit,0.0,0
+0.2,ringan,1024,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1025,FCFS + First-Fit,0.0,0
+0.2,ringan,1025,SJF + Worst-Fit,0.2,2
+0.2,ringan,1025,SJF + Aging + Worst-Fit,0.2,2
+0.2,ringan,1026,FCFS + First-Fit,0.0,0
+0.2,ringan,1026,SJF + Worst-Fit,0.0,0
+0.2,ringan,1026,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1027,FCFS + First-Fit,0.0,0
+0.2,ringan,1027,SJF + Worst-Fit,0.0,0
+0.2,ringan,1027,SJF + Aging + Worst-Fit,0.0,0
+0.2,ringan,1028,FCFS + First-Fit,0.1,1
+0.2,ringan,1028,SJF + Worst-Fit,0.2,2
+0.2,ringan,1028,SJF + Aging + Worst-Fit,0.2,2
+0.2,ringan,1029,FCFS + First-Fit,0.0,0
+0.2,ringan,1029,SJF + Worst-Fit,0.1,1
+0.2,ringan,1029,SJF + Aging + Worst-Fit,0.1,1
+0.2,berat,1000,FCFS + First-Fit,10.38,19
+0.2,berat,1000,SJF + Worst-Fit,8.85,58
+0.2,berat,1000,SJF + Aging + Worst-Fit,10.16,22
+0.2,berat,1001,FCFS + First-Fit,0.0,0
+0.2,berat,1001,SJF + Worst-Fit,0.01,1
+0.2,berat,1001,SJF + Aging + Worst-Fit,0.01,1
+0.2,berat,1002,FCFS + First-Fit,0.2,3
+0.2,berat,1002,SJF + Worst-Fit,0.19,7
+0.2,berat,1002,SJF + Aging + Worst-Fit,0.22,7
+0.2,berat,1003,FCFS + First-Fit,0.13,2
+0.2,berat,1003,SJF + Worst-Fit,0.38,6
+0.2,berat,1003,SJF + Aging + Worst-Fit,0.41,5
+0.2,berat,1004,FCFS + First-Fit,0.7,4
+0.2,berat,1004,SJF + Worst-Fit,1.67,22
+0.2,berat,1004,SJF + Aging + Worst-Fit,1.46,8
+0.2,berat,1005,FCFS + First-Fit,0.13,3
+0.2,berat,1005,SJF + Worst-Fit,0.48,8
+0.2,berat,1005,SJF + Aging + Worst-Fit,0.38,5
+0.2,berat,1006,FCFS + First-Fit,0.05,2
+0.2,berat,1006,SJF + Worst-Fit,0.25,3
+0.2,berat,1006,SJF + Aging + Worst-Fit,0.25,3
+0.2,berat,1007,FCFS + First-Fit,0.33,4
+0.2,berat,1007,SJF + Worst-Fit,0.64,7
+0.2,berat,1007,SJF + Aging + Worst-Fit,0.65,7
+0.2,berat,1008,FCFS + First-Fit,0.01,1
+0.2,berat,1008,SJF + Worst-Fit,0.08,2
+0.2,berat,1008,SJF + Aging + Worst-Fit,0.08,2
+0.2,berat,1009,FCFS + First-Fit,0.61,3
+0.2,berat,1009,SJF + Worst-Fit,1.14,12
+0.2,berat,1009,SJF + Aging + Worst-Fit,1.0,10
+0.2,berat,1010,FCFS + First-Fit,0.19,2
+0.2,berat,1010,SJF + Worst-Fit,0.34,3
+0.2,berat,1010,SJF + Aging + Worst-Fit,0.26,3
+0.2,berat,1011,FCFS + First-Fit,0.59,4
+0.2,berat,1011,SJF + Worst-Fit,0.81,14
+0.2,berat,1011,SJF + Aging + Worst-Fit,0.8,11
+0.2,berat,1012,FCFS + First-Fit,0.53,4
+0.2,berat,1012,SJF + Worst-Fit,0.52,6
+0.2,berat,1012,SJF + Aging + Worst-Fit,0.56,6
+0.2,berat,1013,FCFS + First-Fit,1.88,9
+0.2,berat,1013,SJF + Worst-Fit,2.3,24
+0.2,berat,1013,SJF + Aging + Worst-Fit,2.63,14
+0.2,berat,1014,FCFS + First-Fit,0.0,0
+0.2,berat,1014,SJF + Worst-Fit,0.17,4
+0.2,berat,1014,SJF + Aging + Worst-Fit,0.17,4
+0.2,berat,1015,FCFS + First-Fit,0.5,4
+0.2,berat,1015,SJF + Worst-Fit,0.95,6
+0.2,berat,1015,SJF + Aging + Worst-Fit,0.97,7
+0.2,berat,1016,FCFS + First-Fit,0.81,4
+0.2,berat,1016,SJF + Worst-Fit,1.77,15
+0.2,berat,1016,SJF + Aging + Worst-Fit,1.33,8
+0.2,berat,1017,FCFS + First-Fit,0.01,1
+0.2,berat,1017,SJF + Worst-Fit,0.07,1
+0.2,berat,1017,SJF + Aging + Worst-Fit,0.07,1
+0.2,berat,1018,FCFS + First-Fit,0.38,3
+0.2,berat,1018,SJF + Worst-Fit,1.08,8
+0.2,berat,1018,SJF + Aging + Worst-Fit,0.87,8
+0.2,berat,1019,FCFS + First-Fit,0.0,0
+0.2,berat,1019,SJF + Worst-Fit,0.11,3
+0.2,berat,1019,SJF + Aging + Worst-Fit,0.11,3
+0.2,berat,1020,FCFS + First-Fit,1.17,4
+0.2,berat,1020,SJF + Worst-Fit,2.76,34
+0.2,berat,1020,SJF + Aging + Worst-Fit,3.82,16
+0.2,berat,1021,FCFS + First-Fit,1.07,5
+0.2,berat,1021,SJF + Worst-Fit,1.64,24
+0.2,berat,1021,SJF + Aging + Worst-Fit,1.64,15
+0.2,berat,1022,FCFS + First-Fit,4.4,9
+0.2,berat,1022,SJF + Worst-Fit,4.2,32
+0.2,berat,1022,SJF + Aging + Worst-Fit,3.58,14
+0.2,berat,1023,FCFS + First-Fit,0.36,4
+0.2,berat,1023,SJF + Worst-Fit,0.39,7
+0.2,berat,1023,SJF + Aging + Worst-Fit,0.32,5
+0.2,berat,1024,FCFS + First-Fit,0.07,1
+0.2,berat,1024,SJF + Worst-Fit,0.38,11
+0.2,berat,1024,SJF + Aging + Worst-Fit,0.33,3
+0.2,berat,1025,FCFS + First-Fit,0.23,3
+0.2,berat,1025,SJF + Worst-Fit,0.28,5
+0.2,berat,1025,SJF + Aging + Worst-Fit,0.27,4
+0.2,berat,1026,FCFS + First-Fit,1.21,6
+0.2,berat,1026,SJF + Worst-Fit,1.13,13
+0.2,berat,1026,SJF + Aging + Worst-Fit,1.4,9
+0.2,berat,1027,FCFS + First-Fit,0.0,0
+0.2,berat,1027,SJF + Worst-Fit,0.12,2
+0.2,berat,1027,SJF + Aging + Worst-Fit,0.11,2
+0.2,berat,1028,FCFS + First-Fit,0.19,3
+0.2,berat,1028,SJF + Worst-Fit,0.65,7
+0.2,berat,1028,SJF + Aging + Worst-Fit,1.01,10
+0.2,berat,1029,FCFS + First-Fit,1.03,4
+0.2,berat,1029,SJF + Worst-Fit,2.16,24
+0.2,berat,1029,SJF + Aging + Worst-Fit,2.23,12
+0.2,kapasitas_terbatas,1000,FCFS + First-Fit,15.4,29
+0.2,kapasitas_terbatas,1000,SJF + Worst-Fit,12.866666666666667,45
+0.2,kapasitas_terbatas,1000,SJF + Aging + Worst-Fit,13.133333333333333,32
+0.2,kapasitas_terbatas,1001,FCFS + First-Fit,26.833333333333332,57
+0.2,kapasitas_terbatas,1001,SJF + Worst-Fit,25.25,84
+0.2,kapasitas_terbatas,1001,SJF + Aging + Worst-Fit,25.020833333333332,68
+0.2,kapasitas_terbatas,1002,FCFS + First-Fit,41.875,76
+0.2,kapasitas_terbatas,1002,SJF + Worst-Fit,31.375,98
+0.2,kapasitas_terbatas,1002,SJF + Aging + Worst-Fit,37.166666666666664,78
+0.2,kapasitas_terbatas,1003,FCFS + First-Fit,49.093023255813954,97
+0.2,kapasitas_terbatas,1003,SJF + Worst-Fit,41.41860465116279,103
+0.2,kapasitas_terbatas,1003,SJF + Aging + Worst-Fit,50.83720930232558,103
+0.2,kapasitas_terbatas,1004,FCFS + First-Fit,46.5625,107
+0.2,kapasitas_terbatas,1004,SJF + Worst-Fit,49.6875,119
+0.2,kapasitas_terbatas,1004,SJF + Aging + Worst-Fit,47.083333333333336,109
+0.2,kapasitas_terbatas,1005,FCFS + First-Fit,53.875,92
+0.2,kapasitas_terbatas,1005,SJF + Worst-Fit,36.958333333333336,111
+0.2,kapasitas_terbatas,1005,SJF + Aging + Worst-Fit,46.4375,93
+0.2,kapasitas_terbatas,1006,FCFS + First-Fit,39.5,80
+0.2,kapasitas_terbatas,1006,SJF + Worst-Fit,38.104166666666664,112
+0.2,kapasitas_terbatas,1006,SJF + Aging + Worst-Fit,33.020833333333336,77
+0.2,kapasitas_terbatas,1007,FCFS + First-Fit,24.270833333333332,50
+0.2,kapasitas_terbatas,1007,SJF + Worst-Fit,21.854166666666668,72
+0.2,kapasitas_terbatas,1007,SJF + Aging + Worst-Fit,24.895833333333332,53
+0.2,kapasitas_terbatas,1008,FCFS + First-Fit,64.60416666666667,97
+0.2,kapasitas_terbatas,1008,SJF + Worst-Fit,41.375,131
+0.2,kapasitas_terbatas,1008,SJF + Aging + Worst-Fit,57.583333333333336,106
+0.2,kapasitas_terbatas,1009,FCFS + First-Fit,23.75,60
+0.2,kapasitas_terbatas,1009,SJF + Worst-Fit,28.6,92
+0.2,kapasitas_terbatas,1009,SJF + Aging + Worst-Fit,22.8,58
+0.2,kapasitas_terbatas,1010,FCFS + First-Fit,74.87234042553192,141
+0.2,kapasitas_terbatas,1010,SJF + Worst-Fit,52.04255319148936,149
+0.2,kapasitas_terbatas,1010,SJF + Aging + Worst-Fit,65.27659574468085,131
+0.2,kapasitas_terbatas,1011,FCFS + First-Fit,36.525,70
+0.2,kapasitas_terbatas,1011,SJF + Worst-Fit,18.0,72
+0.2,kapasitas_terbatas,1011,SJF + Aging + Worst-Fit,25.95,60
+0.2,kapasitas_terbatas,1012,FCFS + First-Fit,35.479166666666664,73
+0.2,kapasitas_terbatas,1012,SJF + Worst-Fit,34.916666666666664,98
+0.2,kapasitas_terbatas,1012,SJF + Aging + Worst-Fit,33.4375,75
+0.2,kapasitas_terbatas,1013,FCFS + First-Fit,12.666666666666666,23
+0.2,kapasitas_terbatas,1013,SJF + Worst-Fit,9.2,43
+0.2,kapasitas_terbatas,1013,SJF + Aging + Worst-Fit,10.533333333333333,22
+0.2,kapasitas_terbatas,1014,FCFS + First-Fit,15.523809523809524,33
+0.2,kapasitas_terbatas,1014,SJF + Worst-Fit,16.571428571428573,50
+0.2,kapasitas_terbatas,1014,SJF + Aging + Worst-Fit,17.404761904761905,41
+0.2,kapasitas_terbatas,1015,FCFS + First-Fit,38.36842105263158,80
+0.2,kapasitas_terbatas,1015,SJF + Worst-Fit,39.1578947368421,112
+0.2,kapasitas_terbatas,1015,SJF + Aging + Worst-Fit,39.55263157894737,87
+0.2,kapasitas_terbatas,1016,FCFS + First-Fit,40.4054054054054,80
+0.2,kapasitas_terbatas,1016,SJF + Worst-Fit,33.945945945945944,114
+0.2,kapasitas_terbatas,1016,SJF + Aging + Worst-Fit,36.4054054054054,78
+0.2,kapasitas_terbatas,1017,FCFS + First-Fit,47.4468085106383,87
+0.2,kapasitas_terbatas,1017,SJF + Worst-Fit,46.297872340425535,125
+0.2,kapasitas_terbatas,1017,SJF + Aging + Worst-Fit,48.170212765957444,93
+0.2,kapasitas_terbatas,1018,FCFS + First-Fit,15.829787234042554,39
+0.2,kapasitas_terbatas,1018,SJF + Worst-Fit,15.680851063829786,58
+0.2,kapasitas_terbatas,1018,SJF + Aging + Worst-Fit,15.553191489361701,43
+0.2,kapasitas_terbatas,1019,FCFS + First-Fit,16.214285714285715,31
+0.2,kapasitas_terbatas,1019,SJF + Worst-Fit,16.095238095238095,52
+0.2,kapasitas_terbatas,1019,SJF + Aging + Worst-Fit,18.047619047619047,38
+0.2,kapasitas_terbatas,1020,FCFS + First-Fit,54.25,99
+0.2,kapasitas_terbatas,1020,SJF + Worst-Fit,44.625,125
+0.2,kapasitas_terbatas,1020,SJF + Aging + Worst-Fit,54.916666666666664,105
+0.2,kapasitas_terbatas,1021,FCFS + First-Fit,76.35416666666667,134
+0.2,kapasitas_terbatas,1021,SJF + Worst-Fit,48.854166666666664,152
+0.2,kapasitas_terbatas,1021,SJF + Aging + Worst-Fit,64.33333333333333,129
+0.2,kapasitas_terbatas,1022,FCFS + First-Fit,12.135135135135135,28
+0.2,kapasitas_terbatas,1022,SJF + Worst-Fit,10.81081081081081,40
+0.2,kapasitas_terbatas,1022,SJF + Aging + Worst-Fit,11.405405405405405,32
+0.2,kapasitas_terbatas,1023,FCFS + First-Fit,24.71875,52
+0.2,kapasitas_terbatas,1023,SJF + Worst-Fit,21.8125,61
+0.2,kapasitas_terbatas,1023,SJF + Aging + Worst-Fit,22.25,54
+0.2,kapasitas_terbatas,1024,FCFS + First-Fit,21.390243902439025,40
+0.2,kapasitas_terbatas,1024,SJF + Worst-Fit,18.4390243902439,63
+0.2,kapasitas_terbatas,1024,SJF + Aging + Worst-Fit,26.536585365853657,57
+0.2,kapasitas_terbatas,1025,FCFS + First-Fit,31.35,68
+0.2,kapasitas_terbatas,1025,SJF + Worst-Fit,43.675,106
+0.2,kapasitas_terbatas,1025,SJF + Aging + Worst-Fit,36.35,82
+0.2,kapasitas_terbatas,1026,FCFS + First-Fit,18.071428571428573,34
+0.2,kapasitas_terbatas,1026,SJF + Worst-Fit,16.142857142857142,50
+0.2,kapasitas_terbatas,1026,SJF + Aging + Worst-Fit,18.071428571428573,42
+0.2,kapasitas_terbatas,1027,FCFS + First-Fit,77.375,148
+0.2,kapasitas_terbatas,1027,SJF + Worst-Fit,53.8125,146
+0.2,kapasitas_terbatas,1027,SJF + Aging + Worst-Fit,68.72916666666667,145
+0.2,kapasitas_terbatas,1028,FCFS + First-Fit,25.97872340425532,47
+0.2,kapasitas_terbatas,1028,SJF + Worst-Fit,22.659574468085108,70
+0.2,kapasitas_terbatas,1028,SJF + Aging + Worst-Fit,26.617021276595743,50
+0.2,kapasitas_terbatas,1029,FCFS + First-Fit,42.270833333333336,84
+0.2,kapasitas_terbatas,1029,SJF + Worst-Fit,36.916666666666664,108
+0.2,kapasitas_terbatas,1029,SJF + Aging + Worst-Fit,39.479166666666664,88
+0.2,darurat,1000,FCFS + First-Fit,1.4,4
+0.2,darurat,1000,SJF + Worst-Fit,1.2857142857142858,8
+0.2,darurat,1000,SJF + Aging + Worst-Fit,1.7428571428571429,7
+0.2,darurat,1001,FCFS + First-Fit,1.0909090909090908,4
+0.2,darurat,1001,SJF + Worst-Fit,1.4545454545454546,12
+0.2,darurat,1001,SJF + Aging + Worst-Fit,1.7575757575757576,5
+0.2,darurat,1002,FCFS + First-Fit,0.42857142857142855,2
+0.2,darurat,1002,SJF + Worst-Fit,0.42857142857142855,3
+0.2,darurat,1002,SJF + Aging + Worst-Fit,0.37142857142857144,2
+0.2,darurat,1003,FCFS + First-Fit,0.18181818181818182,1
+0.2,darurat,1003,SJF + Worst-Fit,0.5151515151515151,3
+0.2,darurat,1003,SJF + Aging + Worst-Fit,0.5454545454545454,3
+0.2,darurat,1004,FCFS + First-Fit,0.029411764705882353,1
+0.2,darurat,1004,SJF + Worst-Fit,0.029411764705882353,1
+0.2,darurat,1004,SJF + Aging + Worst-Fit,0.029411764705882353,1
+0.2,darurat,1005,FCFS + First-Fit,0.0,0
+0.2,darurat,1005,SJF + Worst-Fit,0.2647058823529412,5
+0.2,darurat,1005,SJF + Aging + Worst-Fit,0.20588235294117646,4
+0.2,darurat,1006,FCFS + First-Fit,0.0,0
+0.2,darurat,1006,SJF + Worst-Fit,0.09090909090909091,3
+0.2,darurat,1006,SJF + Aging + Worst-Fit,0.06060606060606061,2
+0.2,darurat,1007,FCFS + First-Fit,0.0,0
+0.2,darurat,1007,SJF + Worst-Fit,0.0,0
+0.2,darurat,1007,SJF + Aging + Worst-Fit,0.0,0
+0.2,darurat,1008,FCFS + First-Fit,1.2,3
+0.2,darurat,1008,SJF + Worst-Fit,1.3142857142857143,6
+0.2,darurat,1008,SJF + Aging + Worst-Fit,1.3714285714285714,6
+0.2,darurat,1009,FCFS + First-Fit,0.3142857142857143,2
+0.2,darurat,1009,SJF + Worst-Fit,0.4857142857142857,4
+0.2,darurat,1009,SJF + Aging + Worst-Fit,0.4857142857142857,4
+0.2,darurat,1010,FCFS + First-Fit,0.2727272727272727,3
+0.2,darurat,1010,SJF + Worst-Fit,0.21212121212121213,4
+0.2,darurat,1010,SJF + Aging + Worst-Fit,0.21212121212121213,4
+0.2,darurat,1011,FCFS + First-Fit,0.08823529411764706,2
+0.2,darurat,1011,SJF + Worst-Fit,0.058823529411764705,2
+0.2,darurat,1011,SJF + Aging + Worst-Fit,0.058823529411764705,2
+0.2,darurat,1012,FCFS + First-Fit,0.21212121212121213,1
+0.2,darurat,1012,SJF + Worst-Fit,0.12121212121212122,3
+0.2,darurat,1012,SJF + Aging + Worst-Fit,0.15151515151515152,3
+0.2,darurat,1013,FCFS + First-Fit,0.9117647058823529,4
+0.2,darurat,1013,SJF + Worst-Fit,1.0294117647058822,9
+0.2,darurat,1013,SJF + Aging + Worst-Fit,1.6470588235294117,8
+0.2,darurat,1014,FCFS + First-Fit,0.23529411764705882,2
+0.2,darurat,1014,SJF + Worst-Fit,0.29411764705882354,5
+0.2,darurat,1014,SJF + Aging + Worst-Fit,0.4411764705882353,5
+0.2,darurat,1015,FCFS + First-Fit,0.029411764705882353,1
+0.2,darurat,1015,SJF + Worst-Fit,0.058823529411764705,1
+0.2,darurat,1015,SJF + Aging + Worst-Fit,0.058823529411764705,1
+0.2,darurat,1016,FCFS + First-Fit,1.2424242424242424,3
+0.2,darurat,1016,SJF + Worst-Fit,0.42424242424242425,3
+0.2,darurat,1016,SJF + Aging + Worst-Fit,0.42424242424242425,3
+0.2,darurat,1017,FCFS + First-Fit,0.05714285714285714,1
+0.2,darurat,1017,SJF + Worst-Fit,0.17142857142857143,2
+0.2,darurat,1017,SJF + Aging + Worst-Fit,0.17142857142857143,2
+0.2,darurat,1018,FCFS + First-Fit,0.0,0
+0.2,darurat,1018,SJF + Worst-Fit,0.09090909090909091,2
+0.2,darurat,1018,SJF + Aging + Worst-Fit,0.09090909090909091,2
+0.2,darurat,1019,FCFS + First-Fit,0.23529411764705882,2
+0.2,darurat,1019,SJF + Worst-Fit,0.35294117647058826,5
+0.2,darurat,1019,SJF + Aging + Worst-Fit,0.35294117647058826,5
+0.2,darurat,1020,FCFS + First-Fit,0.22857142857142856,2
+0.2,darurat,1020,SJF + Worst-Fit,0.6571428571428571,5
+0.2,darurat,1020,SJF + Aging + Worst-Fit,0.7428571428571429,5
+0.2,darurat,1021,FCFS + First-Fit,1.1470588235294117,5
+0.2,darurat,1021,SJF + Worst-Fit,1.3529411764705883,10
+0.2,darurat,1021,SJF + Aging + Worst-Fit,1.4411764705882353,7
+0.2,darurat,1022,FCFS + First-Fit,0.09090909090909091,2
+0.2,darurat,1022,SJF + Worst-Fit,0.09090909090909091,2
+0.2,darurat,1022,SJF + Aging + Worst-Fit,0.09090909090909091,2
+0.2,darurat,1023,FCFS + First-Fit,0.47058823529411764,2
+0.2,darurat,1023,SJF + Worst-Fit,1.5,7
+0.2,darurat,1023,SJF + Aging + Worst-Fit,1.7352941176470589,7
+0.2,darurat,1024,FCFS + First-Fit,0.29411764705882354,2
+0.2,darurat,1024,SJF + Worst-Fit,0.4411764705882353,3
+0.2,darurat,1024,SJF + Aging + Worst-Fit,0.35294117647058826,3
+0.2,darurat,1025,FCFS + First-Fit,0.7428571428571429,3
+0.2,darurat,1025,SJF + Worst-Fit,0.5428571428571428,3
+0.2,darurat,1025,SJF + Aging + Worst-Fit,0.6571428571428571,4
+0.2,darurat,1026,FCFS + First-Fit,0.06060606060606061,1
+0.2,darurat,1026,SJF + Worst-Fit,0.06060606060606061,1
+0.2,darurat,1026,SJF + Aging + Worst-Fit,0.06060606060606061,1
+0.2,darurat,1027,FCFS + First-Fit,0.6363636363636364,3
+0.2,darurat,1027,SJF + Worst-Fit,0.6060606060606061,4
+0.2,darurat,1027,SJF + Aging + Worst-Fit,0.5757575757575758,3
+0.2,darurat,1028,FCFS + First-Fit,0.08571428571428572,1
+0.2,darurat,1028,SJF + Worst-Fit,0.17142857142857143,2
+0.2,darurat,1028,SJF + Aging + Worst-Fit,0.17142857142857143,2
+0.2,darurat,1029,FCFS + First-Fit,0.0,0
+0.2,darurat,1029,SJF + Worst-Fit,0.030303030303030304,1
+0.2,darurat,1029,SJF + Aging + Worst-Fit,0.030303030303030304,1
+0.2,darurat_padat,1000,FCFS + First-Fit,51.246153846153845,102
+0.2,darurat_padat,1000,SJF + Worst-Fit,38.707692307692305,113
+0.2,darurat_padat,1000,SJF + Aging + Worst-Fit,47.2,107
+0.2,darurat_padat,1001,FCFS + First-Fit,48.6,95
+0.2,darurat_padat,1001,SJF + Worst-Fit,34.292307692307695,95
+0.2,darurat_padat,1001,SJF + Aging + Worst-Fit,37.03076923076923,92
+0.2,darurat_padat,1002,FCFS + First-Fit,52.353846153846156,92
+0.2,darurat_padat,1002,SJF + Worst-Fit,36.76923076923077,106
+0.2,darurat_padat,1002,SJF + Aging + Worst-Fit,43.61538461538461,92
+0.2,darurat_padat,1003,FCFS + First-Fit,48.15384615384615,95
+0.2,darurat_padat,1003,SJF + Worst-Fit,38.95384615384615,108
+0.2,darurat_padat,1003,SJF + Aging + Worst-Fit,43.41538461538462,98
+0.2,darurat_padat,1004,FCFS + First-Fit,57.30769230769231,118
+0.2,darurat_padat,1004,SJF + Worst-Fit,46.44615384615385,132
+0.2,darurat_padat,1004,SJF + Aging + Worst-Fit,47.66153846153846,122
+0.2,darurat_padat,1005,FCFS + First-Fit,64.53846153846153,123
+0.2,darurat_padat,1005,SJF + Worst-Fit,52.86153846153846,140
+0.2,darurat_padat,1005,SJF + Aging + Worst-Fit,58.46153846153846,131
+0.2,darurat_padat,1006,FCFS + First-Fit,46.61538461538461,97
+0.2,darurat_padat,1006,SJF + Worst-Fit,38.13846153846154,108
+0.2,darurat_padat,1006,SJF + Aging + Worst-Fit,44.55384615384615,96
+0.2,darurat_padat,1007,FCFS + First-Fit,49.50769230769231,98
+0.2,darurat_padat,1007,SJF + Worst-Fit,39.30769230769231,95
+0.2,darurat_padat,1007,SJF + Aging + Worst-Fit,43.63076923076923,98
+0.2,darurat_padat,1008,FCFS + First-Fit,53.61538461538461,99
+0.2,darurat_padat,1008,SJF + Worst-Fit,35.03076923076923,117
+0.2,darurat_padat,1008,SJF + Aging + Worst-Fit,41.87692307692308,101
+0.2,darurat_padat,1009,FCFS + First-Fit,50.723076923076924,96
+0.2,darurat_padat,1009,SJF + Worst-Fit,35.03076923076923,109
+0.2,darurat_padat,1009,SJF + Aging + Worst-Fit,43.36923076923077,100
+0.2,darurat_padat,1010,FCFS + First-Fit,49.43076923076923,96
+0.2,darurat_padat,1010,SJF + Worst-Fit,37.8,107
+0.2,darurat_padat,1010,SJF + Aging + Worst-Fit,46.215384615384615,101
+0.2,darurat_padat,1011,FCFS + First-Fit,45.46153846153846,89
+0.2,darurat_padat,1011,SJF + Worst-Fit,32.07692307692308,93
+0.2,darurat_padat,1011,SJF + Aging + Worst-Fit,37.33846153846154,90
+0.2,darurat_padat,1012,FCFS + First-Fit,48.246153846153845,92
+0.2,darurat_padat,1012,SJF + Worst-Fit,37.86153846153846,103
+0.2,darurat_padat,1012,SJF + Aging + Worst-Fit,46.261538461538464,100
+0.2,darurat_padat,1013,FCFS + First-Fit,43.09230769230769,88
+0.2,darurat_padat,1013,SJF + Worst-Fit,36.676923076923075,105
+0.2,darurat_padat,1013,SJF + Aging + Worst-Fit,38.46153846153846,97
+0.2,darurat_padat,1014,FCFS + First-Fit,40.2,73
+0.2,darurat_padat,1014,SJF + Worst-Fit,32.92307692307692,93
+0.2,darurat_padat,1014,SJF + Aging + Worst-Fit,38.69230769230769,83
+0.2,darurat_padat,1015,FCFS + First-Fit,49.90769230769231,108
+0.2,darurat_padat,1015,SJF + Worst-Fit,35.07692307692308,101
+0.2,darurat_padat,1015,SJF + Aging + Worst-Fit,43.246153846153845,106
+0.2,darurat_padat,1016,FCFS + First-Fit,48.07692307692308,104
+0.2,darurat_padat,1016,SJF + Worst-Fit,34.0,112
+0.2,darurat_padat,1016,SJF + Aging + Worst-Fit,41.261538461538464,109
+0.2,darurat_padat,1017,FCFS + First-Fit,59.323076923076925,117
+0.2,darurat_padat,1017,SJF + Worst-Fit,46.93846153846154,124
+0.2,darurat_padat,1017,SJF + Aging + Worst-Fit,56.33846153846154,112
+0.2,darurat_padat,1018,FCFS + First-Fit,52.55384615384615,99
+0.2,darurat_padat,1018,SJF + Worst-Fit,38.47692307692308,107
+0.2,darurat_padat,1018,SJF + Aging + Worst-Fit,43.95384615384615,95
+0.2,darurat_padat,1019,FCFS + First-Fit,56.38461538461539,114
+0.2,darurat_padat,1019,SJF + Worst-Fit,48.86153846153846,133
+0.2,darurat_padat,1019,SJF + Aging + Worst-Fit,55.12307692307692,120
+0.2,darurat_padat,1020,FCFS + First-Fit,61.98461538461538,124
+0.2,darurat_padat,1020,SJF + Worst-Fit,49.184615384615384,131
+0.2,darurat_padat,1020,SJF + Aging + Worst-Fit,58.83076923076923,124
+0.2,darurat_padat,1021,FCFS + First-Fit,48.61538461538461,99
+0.2,darurat_padat,1021,SJF + Worst-Fit,34.63076923076923,100
+0.2,darurat_padat,1021,SJF + Aging + Worst-Fit,40.56923076923077,96
+0.2,darurat_padat,1022,FCFS + First-Fit,36.8,84
+0.2,darurat_padat,1022,SJF + Worst-Fit,31.046153846153846,84
+0.2,darurat_padat,1022,SJF + Aging + Worst-Fit,33.4,83
+0.2,darurat_padat,1023,FCFS + First-Fit,65.1076923076923,136
+0.2,darurat_padat,1023,SJF + Worst-Fit,57.2,148
+0.2,darurat_padat,1023,SJF + Aging + Worst-Fit,62.46153846153846,138
+0.2,darurat_padat,1024,FCFS + First-Fit,45.323076923076925,107
+0.2,darurat_padat,1024,SJF + Worst-Fit,42.4,115
+0.2,darurat_padat,1024,SJF + Aging + Worst-Fit,43.753846153846155,109
+0.2,darurat_padat,1025,FCFS + First-Fit,49.47692307692308,111
+0.2,darurat_padat,1025,SJF + Worst-Fit,42.292307692307695,115
+0.2,darurat_padat,1025,SJF + Aging + Worst-Fit,46.49230769230769,110
+0.2,darurat_padat,1026,FCFS + First-Fit,47.92307692307692,107
+0.2,darurat_padat,1026,SJF + Worst-Fit,39.246153846153845,119
+0.2,darurat_padat,1026,SJF + Aging + Worst-Fit,41.07692307692308,105
+0.2,darurat_padat,1027,FCFS + First-Fit,53.815384615384616,109
+0.2,darurat_padat,1027,SJF + Worst-Fit,45.43076923076923,128
+0.2,darurat_padat,1027,SJF + Aging + Worst-Fit,52.784615384615385,115
+0.2,darurat_padat,1028,FCFS + First-Fit,51.8,106
+0.2,darurat_padat,1028,SJF + Worst-Fit,48.01538461538462,120
+0.2,darurat_padat,1028,SJF + Aging + Worst-Fit,58.41538461538462,126
+0.2,darurat_padat,1029,FCFS + First-Fit,55.323076923076925,110
+0.2,darurat_padat,1029,SJF + Worst-Fit,49.06153846153846,123
+0.2,darurat_padat,1029,SJF + Aging + Worst-Fit,54.0,117
+0.2,ekstrem,1000,FCFS + First-Fit,48.4,100
+0.2,ekstrem,1000,SJF + Worst-Fit,41.5,115
+0.2,ekstrem,1000,SJF + Aging + Worst-Fit,42.43333333333333,118
+0.2,ekstrem,1001,FCFS + First-Fit,70.25,140
+0.2,ekstrem,1001,SJF + Worst-Fit,44.05,150
+0.2,ekstrem,1001,SJF + Aging + Worst-Fit,49.3,142
+0.2,ekstrem,1002,FCFS + First-Fit,60.21666666666667,134
+0.2,ekstrem,1002,SJF + Worst-Fit,41.75,141
+0.2,ekstrem,1002,SJF + Aging + Worst-Fit,45.88333333333333,144
+0.2,ekstrem,1003,FCFS + First-Fit,70.55,144
+0.2,ekstrem,1003,SJF + Worst-Fit,56.666666666666664,155
+0.2,ekstrem,1003,SJF + Aging + Worst-Fit,52.36666666666667,143
+0.2,ekstrem,1004,FCFS + First-Fit,41.31666666666667,111
+0.2,ekstrem,1004,SJF + Worst-Fit,32.9,108
+0.2,ekstrem,1004,SJF + Aging + Worst-Fit,33.3,98
+0.2,ekstrem,1005,FCFS + First-Fit,59.0,142
+0.2,ekstrem,1005,SJF + Worst-Fit,55.55,177
+0.2,ekstrem,1005,SJF + Aging + Worst-Fit,50.88333333333333,149
+0.2,ekstrem,1006,FCFS + First-Fit,55.083333333333336,114
+0.2,ekstrem,1006,SJF + Worst-Fit,38.6,122
+0.2,ekstrem,1006,SJF + Aging + Worst-Fit,39.5,111
+0.2,ekstrem,1007,FCFS + First-Fit,71.01666666666667,146
+0.2,ekstrem,1007,SJF + Worst-Fit,56.95,158
+0.2,ekstrem,1007,SJF + Aging + Worst-Fit,60.733333333333334,164
+0.2,ekstrem,1008,FCFS + First-Fit,53.95,115
+0.2,ekstrem,1008,SJF + Worst-Fit,44.53333333333333,131
+0.2,ekstrem,1008,SJF + Aging + Worst-Fit,43.18333333333333,120
+0.2,ekstrem,1009,FCFS + First-Fit,57.43333333333333,118
+0.2,ekstrem,1009,SJF + Worst-Fit,47.3,130
+0.2,ekstrem,1009,SJF + Aging + Worst-Fit,48.583333333333336,124
+0.2,ekstrem,1010,FCFS + First-Fit,67.65,142
+0.2,ekstrem,1010,SJF + Worst-Fit,46.81666666666667,146
+0.2,ekstrem,1010,SJF + Aging + Worst-Fit,49.86666666666667,140
+0.2,ekstrem,1011,FCFS + First-Fit,55.483333333333334,144
+0.2,ekstrem,1011,SJF + Worst-Fit,58.03333333333333,156
+0.2,ekstrem,1011,SJF + Aging + Worst-Fit,50.68333333333333,140
+0.2,ekstrem,1012,FCFS + First-Fit,44.3,116
+0.2,ekstrem,1012,SJF + Worst-Fit,39.083333333333336,119
+0.2,ekstrem,1012,SJF + Aging + Worst-Fit,38.833333333333336,118
+0.2,ekstrem,1013,FCFS + First-Fit,65.48333333333333,157
+0.2,ekstrem,1013,SJF + Worst-Fit,52.15,167
+0.2,ekstrem,1013,SJF + Aging + Worst-Fit,54.78333333333333,167
+0.2,ekstrem,1014,FCFS + First-Fit,58.93333333333333,117
+0.2,ekstrem,1014,SJF + Worst-Fit,47.38333333333333,128
+0.2,ekstrem,1014,SJF + Aging + Worst-Fit,46.416666666666664,119
+0.2,ekstrem,1015,FCFS + First-Fit,43.78333333333333,115
+0.2,ekstrem,1015,SJF + Worst-Fit,47.71666666666667,147
+0.2,ekstrem,1015,SJF + Aging + Worst-Fit,45.38333333333333,125
+0.2,ekstrem,1016,FCFS + First-Fit,80.46666666666667,176
+0.2,ekstrem,1016,SJF + Worst-Fit,59.733333333333334,182
+0.2,ekstrem,1016,SJF + Aging + Worst-Fit,68.96666666666667,191
+0.2,ekstrem,1017,FCFS + First-Fit,47.416666666666664,106
+0.2,ekstrem,1017,SJF + Worst-Fit,36.4,103
+0.2,ekstrem,1017,SJF + Aging + Worst-Fit,38.7,112
+0.2,ekstrem,1018,FCFS + First-Fit,72.21666666666667,169
+0.2,ekstrem,1018,SJF + Worst-Fit,63.85,175
+0.2,ekstrem,1018,SJF + Aging + Worst-Fit,61.5,169
+0.2,ekstrem,1019,FCFS + First-Fit,63.46666666666667,148
+0.2,ekstrem,1019,SJF + Worst-Fit,45.93333333333333,152
+0.2,ekstrem,1019,SJF + Aging + Worst-Fit,46.583333333333336,145
+0.2,ekstrem,1020,FCFS + First-Fit,73.56666666666666,156
+0.2,ekstrem,1020,SJF + Worst-Fit,60.11666666666667,150
+0.2,ekstrem,1020,SJF + Aging + Worst-Fit,58.833333333333336,144
+0.2,ekstrem,1021,FCFS + First-Fit,64.51666666666667,122
+0.2,ekstrem,1021,SJF + Worst-Fit,40.45,127
+0.2,ekstrem,1021,SJF + Aging + Worst-Fit,41.0,120
+0.2,ekstrem,1022,FCFS + First-Fit,58.78333333333333,138
+0.2,ekstrem,1022,SJF + Worst-Fit,59.7,153
+0.2,ekstrem,1022,SJF + Aging + Worst-Fit,63.55,170
+0.2,ekstrem,1023,FCFS + First-Fit,84.03333333333333,171
+0.2,ekstrem,1023,SJF + Worst-Fit,61.983333333333334,178
+0.2,ekstrem,1023,SJF + Aging + Worst-Fit,68.26666666666667,168
+0.2,ekstrem,1024,FCFS + First-Fit,53.75,118
+0.2,ekstrem,1024,SJF + Worst-Fit,37.4,132
+0.2,ekstrem,1024,SJF + Aging + Worst-Fit,41.03333333333333,117
+0.2,ekstrem,1025,FCFS + First-Fit,39.21666666666667,100
+0.2,ekstrem,1025,SJF + Worst-Fit,30.166666666666668,95
+0.2,ekstrem,1025,SJF + Aging + Worst-Fit,30.166666666666668,92
+0.2,ekstrem,1026,FCFS + First-Fit,64.48333333333333,132
+0.2,ekstrem,1026,SJF + Worst-Fit,42.55,150
+0.2,ekstrem,1026,SJF + Aging + Worst-Fit,43.166666666666664,141
+0.2,ekstrem,1027,FCFS + First-Fit,60.38333333333333,127
+0.2,ekstrem,1027,SJF + Worst-Fit,47.28333333333333,135
+0.2,ekstrem,1027,SJF + Aging + Worst-Fit,47.55,124
+0.2,ekstrem,1028,FCFS + First-Fit,58.666666666666664,135
+0.2,ekstrem,1028,SJF + Worst-Fit,47.583333333333336,136
+0.2,ekstrem,1028,SJF + Aging + Worst-Fit,48.06666666666667,134
+0.2,ekstrem,1029,FCFS + First-Fit,50.86666666666667,138
+0.2,ekstrem,1029,SJF + Worst-Fit,54.25,168
+0.2,ekstrem,1029,SJF + Aging + Worst-Fit,54.56666666666667,169
+0.4,ringan,1000,FCFS + First-Fit,0.0,0
+0.4,ringan,1000,SJF + Worst-Fit,0.0,0
+0.4,ringan,1000,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1001,FCFS + First-Fit,0.0,0
+0.4,ringan,1001,SJF + Worst-Fit,0.2,2
+0.4,ringan,1001,SJF + Aging + Worst-Fit,0.2,2
+0.4,ringan,1002,FCFS + First-Fit,0.0,0
+0.4,ringan,1002,SJF + Worst-Fit,0.0,0
+0.4,ringan,1002,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1003,FCFS + First-Fit,0.0,0
+0.4,ringan,1003,SJF + Worst-Fit,0.0,0
+0.4,ringan,1003,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1004,FCFS + First-Fit,0.0,0
+0.4,ringan,1004,SJF + Worst-Fit,0.1,1
+0.4,ringan,1004,SJF + Aging + Worst-Fit,0.1,1
+0.4,ringan,1005,FCFS + First-Fit,0.0,0
+0.4,ringan,1005,SJF + Worst-Fit,0.0,0
+0.4,ringan,1005,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1006,FCFS + First-Fit,0.1,1
+0.4,ringan,1006,SJF + Worst-Fit,0.1,1
+0.4,ringan,1006,SJF + Aging + Worst-Fit,0.1,1
+0.4,ringan,1007,FCFS + First-Fit,0.0,0
+0.4,ringan,1007,SJF + Worst-Fit,0.0,0
+0.4,ringan,1007,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1008,FCFS + First-Fit,0.2,2
+0.4,ringan,1008,SJF + Worst-Fit,0.3,2
+0.4,ringan,1008,SJF + Aging + Worst-Fit,0.3,2
+0.4,ringan,1009,FCFS + First-Fit,0.0,0
+0.4,ringan,1009,SJF + Worst-Fit,0.0,0
+0.4,ringan,1009,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1010,FCFS + First-Fit,0.0,0
+0.4,ringan,1010,SJF + Worst-Fit,0.0,0
+0.4,ringan,1010,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1011,FCFS + First-Fit,0.2,2
+0.4,ringan,1011,SJF + Worst-Fit,0.5,3
+0.4,ringan,1011,SJF + Aging + Worst-Fit,0.5,3
+0.4,ringan,1012,FCFS + First-Fit,0.0,0
+0.4,ringan,1012,SJF + Worst-Fit,0.0,0
+0.4,ringan,1012,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1013,FCFS + First-Fit,0.0,0
+0.4,ringan,1013,SJF + Worst-Fit,0.0,0
+0.4,ringan,1013,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1014,FCFS + First-Fit,0.0,0
+0.4,ringan,1014,SJF + Worst-Fit,0.0,0
+0.4,ringan,1014,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1015,FCFS + First-Fit,0.0,0
+0.4,ringan,1015,SJF + Worst-Fit,0.0,0
+0.4,ringan,1015,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1016,FCFS + First-Fit,0.6,2
+0.4,ringan,1016,SJF + Worst-Fit,1.0,3
+0.4,ringan,1016,SJF + Aging + Worst-Fit,1.0,3
+0.4,ringan,1017,FCFS + First-Fit,0.0,0
+0.4,ringan,1017,SJF + Worst-Fit,0.4,1
+0.4,ringan,1017,SJF + Aging + Worst-Fit,0.4,1
+0.4,ringan,1018,FCFS + First-Fit,0.0,0
+0.4,ringan,1018,SJF + Worst-Fit,0.0,0
+0.4,ringan,1018,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1019,FCFS + First-Fit,0.0,0
+0.4,ringan,1019,SJF + Worst-Fit,0.0,0
+0.4,ringan,1019,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1020,FCFS + First-Fit,0.0,0
+0.4,ringan,1020,SJF + Worst-Fit,0.0,0
+0.4,ringan,1020,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1021,FCFS + First-Fit,0.0,0
+0.4,ringan,1021,SJF + Worst-Fit,0.0,0
+0.4,ringan,1021,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1022,FCFS + First-Fit,0.0,0
+0.4,ringan,1022,SJF + Worst-Fit,0.0,0
+0.4,ringan,1022,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1023,FCFS + First-Fit,0.4,2
+0.4,ringan,1023,SJF + Worst-Fit,0.4,2
+0.4,ringan,1023,SJF + Aging + Worst-Fit,0.4,2
+0.4,ringan,1024,FCFS + First-Fit,0.0,0
+0.4,ringan,1024,SJF + Worst-Fit,0.0,0
+0.4,ringan,1024,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1025,FCFS + First-Fit,0.0,0
+0.4,ringan,1025,SJF + Worst-Fit,0.0,0
+0.4,ringan,1025,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1026,FCFS + First-Fit,0.0,0
+0.4,ringan,1026,SJF + Worst-Fit,0.0,0
+0.4,ringan,1026,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1027,FCFS + First-Fit,0.0,0
+0.4,ringan,1027,SJF + Worst-Fit,0.0,0
+0.4,ringan,1027,SJF + Aging + Worst-Fit,0.0,0
+0.4,ringan,1028,FCFS + First-Fit,0.1,1
+0.4,ringan,1028,SJF + Worst-Fit,0.3,2
+0.4,ringan,1028,SJF + Aging + Worst-Fit,0.3,2
+0.4,ringan,1029,FCFS + First-Fit,0.0,0
+0.4,ringan,1029,SJF + Worst-Fit,0.1,1
+0.4,ringan,1029,SJF + Aging + Worst-Fit,0.1,1
+0.4,berat,1000,FCFS + First-Fit,10.38,19
+0.4,berat,1000,SJF + Worst-Fit,10.58,56
+0.4,berat,1000,SJF + Aging + Worst-Fit,9.77,25
+0.4,berat,1001,FCFS + First-Fit,0.0,0
+0.4,berat,1001,SJF + Worst-Fit,0.02,1
+0.4,berat,1001,SJF + Aging + Worst-Fit,0.02,1
+0.4,berat,1002,FCFS + First-Fit,0.2,3
+0.4,berat,1002,SJF + Worst-Fit,0.16,6
+0.4,berat,1002,SJF + Aging + Worst-Fit,0.19,6
+0.4,berat,1003,FCFS + First-Fit,0.13,2
+0.4,berat,1003,SJF + Worst-Fit,0.34,8
+0.4,berat,1003,SJF + Aging + Worst-Fit,0.38,5
+0.4,berat,1004,FCFS + First-Fit,0.7,4
+0.4,berat,1004,SJF + Worst-Fit,1.36,22
+0.4,berat,1004,SJF + Aging + Worst-Fit,1.67,10
+0.4,berat,1005,FCFS + First-Fit,0.13,3
+0.4,berat,1005,SJF + Worst-Fit,0.63,9
+0.4,berat,1005,SJF + Aging + Worst-Fit,0.69,7
+0.4,berat,1006,FCFS + First-Fit,0.05,2
+0.4,berat,1006,SJF + Worst-Fit,0.34,4
+0.4,berat,1006,SJF + Aging + Worst-Fit,0.33,4
+0.4,berat,1007,FCFS + First-Fit,0.33,4
+0.4,berat,1007,SJF + Worst-Fit,0.52,6
+0.4,berat,1007,SJF + Aging + Worst-Fit,0.6,5
+0.4,berat,1008,FCFS + First-Fit,0.01,1
+0.4,berat,1008,SJF + Worst-Fit,0.14,4
+0.4,berat,1008,SJF + Aging + Worst-Fit,0.15,3
+0.4,berat,1009,FCFS + First-Fit,0.61,3
+0.4,berat,1009,SJF + Worst-Fit,0.77,10
+0.4,berat,1009,SJF + Aging + Worst-Fit,1.06,9
+0.4,berat,1010,FCFS + First-Fit,0.19,2
+0.4,berat,1010,SJF + Worst-Fit,0.27,3
+0.4,berat,1010,SJF + Aging + Worst-Fit,0.24,3
+0.4,berat,1011,FCFS + First-Fit,0.59,4
+0.4,berat,1011,SJF + Worst-Fit,1.08,17
+0.4,berat,1011,SJF + Aging + Worst-Fit,0.71,8
+0.4,berat,1012,FCFS + First-Fit,0.53,4
+0.4,berat,1012,SJF + Worst-Fit,0.47,7
+0.4,berat,1012,SJF + Aging + Worst-Fit,0.53,4
+0.4,berat,1013,FCFS + First-Fit,1.88,9
+0.4,berat,1013,SJF + Worst-Fit,2.58,17
+0.4,berat,1013,SJF + Aging + Worst-Fit,1.97,14
+0.4,berat,1014,FCFS + First-Fit,0.0,0
+0.4,berat,1014,SJF + Worst-Fit,0.24,3
+0.4,berat,1014,SJF + Aging + Worst-Fit,0.17,3
+0.4,berat,1015,FCFS + First-Fit,0.5,4
+0.4,berat,1015,SJF + Worst-Fit,0.47,7
+0.4,berat,1015,SJF + Aging + Worst-Fit,0.65,5
+0.4,berat,1016,FCFS + First-Fit,0.81,4
+0.4,berat,1016,SJF + Worst-Fit,2.1,27
+0.4,berat,1016,SJF + Aging + Worst-Fit,1.65,12
+0.4,berat,1017,FCFS + First-Fit,0.01,1
+0.4,berat,1017,SJF + Worst-Fit,0.09,2
+0.4,berat,1017,SJF + Aging + Worst-Fit,0.09,2
+0.4,berat,1018,FCFS + First-Fit,0.38,3
+0.4,berat,1018,SJF + Worst-Fit,0.78,8
+0.4,berat,1018,SJF + Aging + Worst-Fit,0.84,8
+0.4,berat,1019,FCFS + First-Fit,0.0,0
+0.4,berat,1019,SJF + Worst-Fit,0.06,3
+0.4,berat,1019,SJF + Aging + Worst-Fit,0.06,3
+0.4,berat,1020,FCFS + First-Fit,1.17,4
+0.4,berat,1020,SJF + Worst-Fit,1.57,32
+0.4,berat,1020,SJF + Aging + Worst-Fit,2.37,19
+0.4,berat,1021,FCFS + First-Fit,1.07,5
+0.4,berat,1021,SJF + Worst-Fit,2.07,43
+0.4,berat,1021,SJF + Aging + Worst-Fit,2.58,15
+0.4,berat,1022,FCFS + First-Fit,4.4,9
+0.4,berat,1022,SJF + Worst-Fit,4.81,35
+0.4,berat,1022,SJF + Aging + Worst-Fit,4.29,15
+0.4,berat,1023,FCFS + First-Fit,0.36,4
+0.4,berat,1023,SJF + Worst-Fit,0.34,7
+0.4,berat,1023,SJF + Aging + Worst-Fit,0.31,6
+0.4,berat,1024,FCFS + First-Fit,0.07,1
+0.4,berat,1024,SJF + Worst-Fit,0.41,8
+0.4,berat,1024,SJF + Aging + Worst-Fit,0.47,7
+0.4,berat,1025,FCFS + First-Fit,0.23,3
+0.4,berat,1025,SJF + Worst-Fit,0.19,4
+0.4,berat,1025,SJF + Aging + Worst-Fit,0.22,4
+0.4,berat,1026,FCFS + First-Fit,1.21,6
+0.4,berat,1026,SJF + Worst-Fit,1.29,18
+0.4,berat,1026,SJF + Aging + Worst-Fit,1.34,11
+0.4,berat,1027,FCFS + First-Fit,0.0,0
+0.4,berat,1027,SJF + Worst-Fit,0.11,2
+0.4,berat,1027,SJF + Aging + Worst-Fit,0.11,2
+0.4,berat,1028,FCFS + First-Fit,0.19,3
+0.4,berat,1028,SJF + Worst-Fit,0.45,6
+0.4,berat,1028,SJF + Aging + Worst-Fit,0.59,7
+0.4,berat,1029,FCFS + First-Fit,1.03,4
+0.4,berat,1029,SJF + Worst-Fit,2.13,23
+0.4,berat,1029,SJF + Aging + Worst-Fit,1.47,10
+0.4,kapasitas_terbatas,1000,FCFS + First-Fit,15.4,29
+0.4,kapasitas_terbatas,1000,SJF + Worst-Fit,11.233333333333333,46
+0.4,kapasitas_terbatas,1000,SJF + Aging + Worst-Fit,15.133333333333333,33
+0.4,kapasitas_terbatas,1001,FCFS + First-Fit,26.833333333333332,57
+0.4,kapasitas_terbatas,1001,SJF + Worst-Fit,31.5625,78
+0.4,kapasitas_terbatas,1001,SJF + Aging + Worst-Fit,29.145833333333332,71
+0.4,kapasitas_terbatas,1002,FCFS + First-Fit,41.875,76
+0.4,kapasitas_terbatas,1002,SJF + Worst-Fit,31.4375,96
+0.4,kapasitas_terbatas,1002,SJF + Aging + Worst-Fit,37.8125,79
+0.4,kapasitas_terbatas,1003,FCFS + First-Fit,49.093023255813954,97
+0.4,kapasitas_terbatas,1003,SJF + Worst-Fit,45.627906976744185,108
+0.4,kapasitas_terbatas,1003,SJF + Aging + Worst-Fit,48.02325581395349,104
+0.4,kapasitas_terbatas,1004,FCFS + First-Fit,46.5625,107
+0.4,kapasitas_terbatas,1004,SJF + Worst-Fit,44.208333333333336,120
+0.4,kapasitas_terbatas,1004,SJF + Aging + Worst-Fit,41.604166666666664,110
+0.4,kapasitas_terbatas,1005,FCFS + First-Fit,53.875,92
+0.4,kapasitas_terbatas,1005,SJF + Worst-Fit,40.375,98
+0.4,kapasitas_terbatas,1005,SJF + Aging + Worst-Fit,46.229166666666664,88
+0.4,kapasitas_terbatas,1006,FCFS + First-Fit,39.5,80
+0.4,kapasitas_terbatas,1006,SJF + Worst-Fit,36.75,101
+0.4,kapasitas_terbatas,1006,SJF + Aging + Worst-Fit,34.8125,79
+0.4,kapasitas_terbatas,1007,FCFS + First-Fit,24.270833333333332,50
+0.4,kapasitas_terbatas,1007,SJF + Worst-Fit,23.625,77
+0.4,kapasitas_terbatas,1007,SJF + Aging + Worst-Fit,26.125,53
+0.4,kapasitas_terbatas,1008,FCFS + First-Fit,64.60416666666667,97
+0.4,kapasitas_terbatas,1008,SJF + Worst-Fit,46.916666666666664,131
+0.4,kapasitas_terbatas,1008,SJF + Aging + Worst-Fit,57.041666666666664,110
+0.4,kapasitas_terbatas,1009,FCFS + First-Fit,23.75,60
+0.4,kapasitas_terbatas,1009,SJF + Worst-Fit,24.575,86
+0.4,kapasitas_terbatas,1009,SJF + Aging + Worst-Fit,23.45,60
+0.4,kapasitas_terbatas,1010,FCFS + First-Fit,74.87234042553192,141
+0.4,kapasitas_terbatas,1010,SJF + Worst-Fit,63.191489361702125,163
+0.4,kapasitas_terbatas,1010,SJF + Aging + Worst-Fit,73.17021276595744,146
+0.4,kapasitas_terbatas,1011,FCFS + First-Fit,36.525,70
+0.4,kapasitas_terbatas,1011,SJF + Worst-Fit,23.8,80
+0.4,kapasitas_terbatas,1011,SJF + Aging + Worst-Fit,30.4,66
+0.4,kapasitas_terbatas,1012,FCFS + First-Fit,35.479166666666664,73
+0.4,kapasitas_terbatas,1012,SJF + Worst-Fit,30.75,101
+0.4,kapasitas_terbatas,1012,SJF + Aging + Worst-Fit,34.541666666666664,84
+0.4,kapasitas_terbatas,1013,FCFS + First-Fit,12.666666666666666,23
+0.4,kapasitas_terbatas,1013,SJF + Worst-Fit,11.633333333333333,49
+0.4,kapasitas_terbatas,1013,SJF + Aging + Worst-Fit,13.066666666666666,26
+0.4,kapasitas_terbatas,1014,FCFS + First-Fit,15.523809523809524,33
+0.4,kapasitas_terbatas,1014,SJF + Worst-Fit,15.404761904761905,46
+0.4,kapasitas_terbatas,1014,SJF + Aging + Worst-Fit,18.523809523809526,47
+0.4,kapasitas_terbatas,1015,FCFS + First-Fit,38.36842105263158,80
+0.4,kapasitas_terbatas,1015,SJF + Worst-Fit,33.28947368421053,85
+0.4,kapasitas_terbatas,1015,SJF + Aging + Worst-Fit,38.68421052631579,83
+0.4,kapasitas_terbatas,1016,FCFS + First-Fit,40.4054054054054,80
+0.4,kapasitas_terbatas,1016,SJF + Worst-Fit,26.43243243243243,105
+0.4,kapasitas_terbatas,1016,SJF + Aging + Worst-Fit,35.91891891891892,85
+0.4,kapasitas_terbatas,1017,FCFS + First-Fit,47.4468085106383,87
+0.4,kapasitas_terbatas,1017,SJF + Worst-Fit,39.93617021276596,103
+0.4,kapasitas_terbatas,1017,SJF + Aging + Worst-Fit,42.04255319148936,85
+0.4,kapasitas_terbatas,1018,FCFS + First-Fit,15.829787234042554,39
+0.4,kapasitas_terbatas,1018,SJF + Worst-Fit,18.53191489361702,68
+0.4,kapasitas_terbatas,1018,SJF + Aging + Worst-Fit,15.042553191489361,41
+0.4,kapasitas_terbatas,1019,FCFS + First-Fit,16.214285714285715,31
+0.4,kapasitas_terbatas,1019,SJF + Worst-Fit,15.880952380952381,47
+0.4,kapasitas_terbatas,1019,SJF + Aging + Worst-Fit,17.142857142857142,40
+0.4,kapasitas_terbatas,1020,FCFS + First-Fit,54.25,99
+0.4,kapasitas_terbatas,1020,SJF + Worst-Fit,50.166666666666664,119
+0.4,kapasitas_terbatas,1020,SJF + Aging + Worst-Fit,50.916666666666664,96
+0.4,kapasitas_terbatas,1021,FCFS + First-Fit,76.35416666666667,134
+0.4,kapasitas_terbatas,1021,SJF + Worst-Fit,51.4375,140
+0.4,kapasitas_terbatas,1021,SJF + Aging + Worst-Fit,53.645833333333336,117
+0.4,kapasitas_terbatas,1022,FCFS + First-Fit,12.135135135135135,28
+0.4,kapasitas_terbatas,1022,SJF + Worst-Fit,9.513513513513514,36
+0.4,kapasitas_terbatas,1022,SJF + Aging + Worst-Fit,9.567567567567568,32
+0.4,kapasitas_terbatas,1023,FCFS + First-Fit,24.71875,52
+0.4,kapasitas_terbatas,1023,SJF + Worst-Fit,18.71875,59
+0.4,kapasitas_terbatas,1023,SJF + Aging + Worst-Fit,23.125,52
+0.4,kapasitas_terbatas,1024,FCFS + First-Fit,21.390243902439025,40
+0.4,kapasitas_terbatas,1024,SJF + Worst-Fit,20.414634146341463,60
+0.4,kapasitas_terbatas,1024,SJF + Aging + Worst-Fit,23.414634146341463,51
+0.4,kapasitas_terbatas,1025,FCFS + First-Fit,31.35,68
+0.4,kapasitas_terbatas,1025,SJF + Worst-Fit,36.6,93
+0.4,kapasitas_terbatas,1025,SJF + Aging + Worst-Fit,35.75,82
+0.4,kapasitas_terbatas,1026,FCFS + First-Fit,18.071428571428573,34
+0.4,kapasitas_terbatas,1026,SJF + Worst-Fit,17.11904761904762,50
+0.4,kapasitas_terbatas,1026,SJF + Aging + Worst-Fit,17.095238095238095,39
+0.4,kapasitas_terbatas,1027,FCFS + First-Fit,77.375,148
+0.4,kapasitas_terbatas,1027,SJF + Worst-Fit,53.604166666666664,160
+0.4,kapasitas_terbatas,1027,SJF + Aging + Worst-Fit,71.625,147
+0.4,kapasitas_terbatas,1028,FCFS + First-Fit,25.97872340425532,47
+0.4,kapasitas_terbatas,1028,SJF + Worst-Fit,21.425531914893618,58
+0.4,kapasitas_terbatas,1028,SJF + Aging + Worst-Fit,24.27659574468085,52
+0.4,kapasitas_terbatas,1029,FCFS + First-Fit,42.270833333333336,84
+0.4,kapasitas_terbatas,1029,SJF + Worst-Fit,39.729166666666664,108
+0.4,kapasitas_terbatas,1029,SJF + Aging + Worst-Fit,41.875,93
+0.4,darurat,1000,FCFS + First-Fit,1.4,4
+0.4,darurat,1000,SJF + Worst-Fit,2.4,11
+0.4,darurat,1000,SJF + Aging + Worst-Fit,2.0285714285714285,8
+0.4,darurat,1001,FCFS + First-Fit,1.0909090909090908,4
+0.4,darurat,1001,SJF + Worst-Fit,1.7878787878787878,11
+0.4,darurat,1001,SJF + Aging + Worst-Fit,1.6363636363636365,6
+0.4,darurat,1002,FCFS + First-Fit,0.42857142857142855,2
+0.4,darurat,1002,SJF + Worst-Fit,0.6857142857142857,3
+0.4,darurat,1002,SJF + Aging + Worst-Fit,0.6857142857142857,3
+0.4,darurat,1003,FCFS + First-Fit,0.18181818181818182,1
+0.4,darurat,1003,SJF + Worst-Fit,0.45454545454545453,4
+0.4,darurat,1003,SJF + Aging + Worst-Fit,0.45454545454545453,3
+0.4,darurat,1004,FCFS + First-Fit,0.029411764705882353,1
+0.4,darurat,1004,SJF + Worst-Fit,0.08823529411764706,3
+0.4,darurat,1004,SJF + Aging + Worst-Fit,0.08823529411764706,3
+0.4,darurat,1005,FCFS + First-Fit,0.0,0
+0.4,darurat,1005,SJF + Worst-Fit,0.2647058823529412,4
+0.4,darurat,1005,SJF + Aging + Worst-Fit,0.4117647058823529,3
+0.4,darurat,1006,FCFS + First-Fit,0.0,0
+0.4,darurat,1006,SJF + Worst-Fit,0.0,0
+0.4,darurat,1006,SJF + Aging + Worst-Fit,0.0,0
+0.4,darurat,1007,FCFS + First-Fit,0.0,0
+0.4,darurat,1007,SJF + Worst-Fit,0.0,0
+0.4,darurat,1007,SJF + Aging + Worst-Fit,0.0,0
+0.4,darurat,1008,FCFS + First-Fit,1.2,3
+0.4,darurat,1008,SJF + Worst-Fit,1.1142857142857143,6
+0.4,darurat,1008,SJF + Aging + Worst-Fit,1.1428571428571428,6
+0.4,darurat,1009,FCFS + First-Fit,0.3142857142857143,2
+0.4,darurat,1009,SJF + Worst-Fit,0.2857142857142857,2
+0.4,darurat,1009,SJF + Aging + Worst-Fit,0.2857142857142857,2
+0.4,darurat,1010,FCFS + First-Fit,0.2727272727272727,3
+0.4,darurat,1010,SJF + Worst-Fit,0.48484848484848486,5
+0.4,darurat,1010,SJF + Aging + Worst-Fit,0.48484848484848486,5
+0.4,darurat,1011,FCFS + First-Fit,0.08823529411764706,2
+0.4,darurat,1011,SJF + Worst-Fit,0.058823529411764705,2
+0.4,darurat,1011,SJF + Aging + Worst-Fit,0.058823529411764705,2
+0.4,darurat,1012,FCFS + First-Fit,0.21212121212121213,1
+0.4,darurat,1012,SJF + Worst-Fit,0.6363636363636364,6
+0.4,darurat,1012,SJF + Aging + Worst-Fit,0.5151515151515151,4
+0.4,darurat,1013,FCFS + First-Fit,0.9117647058823529,4
+0.4,darurat,1013,SJF + Worst-Fit,1.6764705882352942,11
+0.4,darurat,1013,SJF + Aging + Worst-Fit,1.911764705882353,7
+0.4,darurat,1014,FCFS + First-Fit,0.23529411764705882,2
+0.4,darurat,1014,SJF + Worst-Fit,0.4411764705882353,6
+0.4,darurat,1014,SJF + Aging + Worst-Fit,0.35294117647058826,3
+0.4,darurat,1015,FCFS + First-Fit,0.029411764705882353,1
+0.4,darurat,1015,SJF + Worst-Fit,0.029411764705882353,1
+0.4,darurat,1015,SJF + Aging + Worst-Fit,0.029411764705882353,1
+0.4,darurat,1016,FCFS + First-Fit,1.2424242424242424,3
+0.4,darurat,1016,SJF + Worst-Fit,0.42424242424242425,3
+0.4,darurat,1016,SJF + Aging + Worst-Fit,0.42424242424242425,3
+0.4,darurat,1017,FCFS + First-Fit,0.05714285714285714,1
+0.4,darurat,1017,SJF + Worst-Fit,0.17142857142857143,2
+0.4,darurat,1017,SJF + Aging + Worst-Fit,0.17142857142857143,2
+0.4,darurat,1018,FCFS + First-Fit,0.0,0
+0.4,darurat,1018,SJF + Worst-Fit,0.0,0
+0.4,darurat,1018,SJF + Aging + Worst-Fit,0.0,0
+0.4,darurat,1019,FCFS + First-Fit,0.23529411764705882,2
+0.4,darurat,1019,SJF + Worst-Fit,0.4117647058823529,2
+0.4,darurat,1019,SJF + Aging + Worst-Fit,0.4117647058823529,2
+0.4,darurat,1020,FCFS + First-Fit,0.22857142857142856,2
+0.4,darurat,1020,SJF + Worst-Fit,0.34285714285714286,3
+0.4,darurat,1020,SJF + Aging + Worst-Fit,0.37142857142857144,3
+0.4,darurat,1021,FCFS + First-Fit,1.1470588235294117,5
+0.4,darurat,1021,SJF + Worst-Fit,0.8823529411764706,9
+0.4,darurat,1021,SJF + Aging + Worst-Fit,1.1176470588235294,8
+0.4,darurat,1022,FCFS + First-Fit,0.09090909090909091,2
+0.4,darurat,1022,SJF + Worst-Fit,0.12121212121212122,2
+0.4,darurat,1022,SJF + Aging + Worst-Fit,0.12121212121212122,2
+0.4,darurat,1023,FCFS + First-Fit,0.47058823529411764,2
+0.4,darurat,1023,SJF + Worst-Fit,0.8529411764705882,6
+0.4,darurat,1023,SJF + Aging + Worst-Fit,1.3823529411764706,6
+0.4,darurat,1024,FCFS + First-Fit,0.29411764705882354,2
+0.4,darurat,1024,SJF + Worst-Fit,0.3235294117647059,3
+0.4,darurat,1024,SJF + Aging + Worst-Fit,0.3235294117647059,3
+0.4,darurat,1025,FCFS + First-Fit,0.7428571428571429,3
+0.4,darurat,1025,SJF + Worst-Fit,0.7428571428571429,4
+0.4,darurat,1025,SJF + Aging + Worst-Fit,0.7428571428571429,4
+0.4,darurat,1026,FCFS + First-Fit,0.06060606060606061,1
+0.4,darurat,1026,SJF + Worst-Fit,0.12121212121212122,1
+0.4,darurat,1026,SJF + Aging + Worst-Fit,0.12121212121212122,1
+0.4,darurat,1027,FCFS + First-Fit,0.6363636363636364,3
+0.4,darurat,1027,SJF + Worst-Fit,0.696969696969697,3
+0.4,darurat,1027,SJF + Aging + Worst-Fit,0.7272727272727273,3
+0.4,darurat,1028,FCFS + First-Fit,0.08571428571428572,1
+0.4,darurat,1028,SJF + Worst-Fit,0.11428571428571428,2
+0.4,darurat,1028,SJF + Aging + Worst-Fit,0.11428571428571428,2
+0.4,darurat,1029,FCFS + First-Fit,0.0,0
+0.4,darurat,1029,SJF + Worst-Fit,0.030303030303030304,1
+0.4,darurat,1029,SJF + Aging + Worst-Fit,0.030303030303030304,1
+0.4,darurat_padat,1000,FCFS + First-Fit,51.246153846153845,102
+0.4,darurat_padat,1000,SJF + Worst-Fit,40.89230769230769,118
+0.4,darurat_padat,1000,SJF + Aging + Worst-Fit,53.07692307692308,112
+0.4,darurat_padat,1001,FCFS + First-Fit,48.6,95
+0.4,darurat_padat,1001,SJF + Worst-Fit,35.52307692307692,101
+0.4,darurat_padat,1001,SJF + Aging + Worst-Fit,40.12307692307692,94
+0.4,darurat_padat,1002,FCFS + First-Fit,52.353846153846156,92
+0.4,darurat_padat,1002,SJF + Worst-Fit,37.95384615384615,113
+0.4,darurat_padat,1002,SJF + Aging + Worst-Fit,45.13846153846154,96
+0.4,darurat_padat,1003,FCFS + First-Fit,48.15384615384615,95
+0.4,darurat_padat,1003,SJF + Worst-Fit,39.01538461538462,106
+0.4,darurat_padat,1003,SJF + Aging + Worst-Fit,40.90769230769231,97
+0.4,darurat_padat,1004,FCFS + First-Fit,57.30769230769231,118
+0.4,darurat_padat,1004,SJF + Worst-Fit,48.50769230769231,126
+0.4,darurat_padat,1004,SJF + Aging + Worst-Fit,53.738461538461536,132
+0.4,darurat_padat,1005,FCFS + First-Fit,64.53846153846153,123
+0.4,darurat_padat,1005,SJF + Worst-Fit,50.10769230769231,143
+0.4,darurat_padat,1005,SJF + Aging + Worst-Fit,59.6,145
+0.4,darurat_padat,1006,FCFS + First-Fit,46.61538461538461,97
+0.4,darurat_padat,1006,SJF + Worst-Fit,38.215384615384615,112
+0.4,darurat_padat,1006,SJF + Aging + Worst-Fit,41.8,103
+0.4,darurat_padat,1007,FCFS + First-Fit,49.50769230769231,98
+0.4,darurat_padat,1007,SJF + Worst-Fit,38.63076923076923,112
+0.4,darurat_padat,1007,SJF + Aging + Worst-Fit,44.646153846153844,100
+0.4,darurat_padat,1008,FCFS + First-Fit,53.61538461538461,99
+0.4,darurat_padat,1008,SJF + Worst-Fit,38.86153846153846,109
+0.4,darurat_padat,1008,SJF + Aging + Worst-Fit,47.16923076923077,105
+0.4,darurat_padat,1009,FCFS + First-Fit,50.723076923076924,96
+0.4,darurat_padat,1009,SJF + Worst-Fit,45.4,114
+0.4,darurat_padat,1009,SJF + Aging + Worst-Fit,45.01538461538462,104
+0.4,darurat_padat,1010,FCFS + First-Fit,49.43076923076923,96
+0.4,darurat_padat,1010,SJF + Worst-Fit,40.07692307692308,117
+0.4,darurat_padat,1010,SJF + Aging + Worst-Fit,44.815384615384616,105
+0.4,darurat_padat,1011,FCFS + First-Fit,45.46153846153846,89
+0.4,darurat_padat,1011,SJF + Worst-Fit,35.69230769230769,96
+0.4,darurat_padat,1011,SJF + Aging + Worst-Fit,39.96923076923077,94
+0.4,darurat_padat,1012,FCFS + First-Fit,48.246153846153845,92
+0.4,darurat_padat,1012,SJF + Worst-Fit,43.323076923076925,108
+0.4,darurat_padat,1012,SJF + Aging + Worst-Fit,44.93846153846154,96
+0.4,darurat_padat,1013,FCFS + First-Fit,43.09230769230769,88
+0.4,darurat_padat,1013,SJF + Worst-Fit,34.66153846153846,105
+0.4,darurat_padat,1013,SJF + Aging + Worst-Fit,40.215384615384615,90
+0.4,darurat_padat,1014,FCFS + First-Fit,40.2,73
+0.4,darurat_padat,1014,SJF + Worst-Fit,31.29230769230769,84
+0.4,darurat_padat,1014,SJF + Aging + Worst-Fit,35.6,79
+0.4,darurat_padat,1015,FCFS + First-Fit,49.90769230769231,108
+0.4,darurat_padat,1015,SJF + Worst-Fit,43.23076923076923,113
+0.4,darurat_padat,1015,SJF + Aging + Worst-Fit,42.323076923076925,99
+0.4,darurat_padat,1016,FCFS + First-Fit,48.07692307692308,104
+0.4,darurat_padat,1016,SJF + Worst-Fit,38.323076923076925,115
+0.4,darurat_padat,1016,SJF + Aging + Worst-Fit,41.76923076923077,105
+0.4,darurat_padat,1017,FCFS + First-Fit,59.323076923076925,117
+0.4,darurat_padat,1017,SJF + Worst-Fit,57.03076923076923,137
+0.4,darurat_padat,1017,SJF + Aging + Worst-Fit,56.55384615384615,110
+0.4,darurat_padat,1018,FCFS + First-Fit,52.55384615384615,99
+0.4,darurat_padat,1018,SJF + Worst-Fit,41.95384615384615,101
+0.4,darurat_padat,1018,SJF + Aging + Worst-Fit,49.723076923076924,103
+0.4,darurat_padat,1019,FCFS + First-Fit,56.38461538461539,114
+0.4,darurat_padat,1019,SJF + Worst-Fit,47.43076923076923,131
+0.4,darurat_padat,1019,SJF + Aging + Worst-Fit,55.89230769230769,139
+0.4,darurat_padat,1020,FCFS + First-Fit,61.98461538461538,124
+0.4,darurat_padat,1020,SJF + Worst-Fit,52.4,132
+0.4,darurat_padat,1020,SJF + Aging + Worst-Fit,52.53846153846154,115
+0.4,darurat_padat,1021,FCFS + First-Fit,48.61538461538461,99
+0.4,darurat_padat,1021,SJF + Worst-Fit,34.89230769230769,108
+0.4,darurat_padat,1021,SJF + Aging + Worst-Fit,38.41538461538462,107
+0.4,darurat_padat,1022,FCFS + First-Fit,36.8,84
+0.4,darurat_padat,1022,SJF + Worst-Fit,34.90769230769231,97
+0.4,darurat_padat,1022,SJF + Aging + Worst-Fit,34.23076923076923,87
+0.4,darurat_padat,1023,FCFS + First-Fit,65.1076923076923,136
+0.4,darurat_padat,1023,SJF + Worst-Fit,60.95384615384615,155
+0.4,darurat_padat,1023,SJF + Aging + Worst-Fit,61.53846153846154,136
+0.4,darurat_padat,1024,FCFS + First-Fit,45.323076923076925,107
+0.4,darurat_padat,1024,SJF + Worst-Fit,45.49230769230769,120
+0.4,darurat_padat,1024,SJF + Aging + Worst-Fit,45.353846153846156,106
+0.4,darurat_padat,1025,FCFS + First-Fit,49.47692307692308,111
+0.4,darurat_padat,1025,SJF + Worst-Fit,43.246153846153845,126
+0.4,darurat_padat,1025,SJF + Aging + Worst-Fit,47.10769230769231,109
+0.4,darurat_padat,1026,FCFS + First-Fit,47.92307692307692,107
+0.4,darurat_padat,1026,SJF + Worst-Fit,41.69230769230769,115
+0.4,darurat_padat,1026,SJF + Aging + Worst-Fit,42.61538461538461,106
+0.4,darurat_padat,1027,FCFS + First-Fit,53.815384615384616,109
+0.4,darurat_padat,1027,SJF + Worst-Fit,47.92307692307692,129
+0.4,darurat_padat,1027,SJF + Aging + Worst-Fit,52.92307692307692,119
+0.4,darurat_padat,1028,FCFS + First-Fit,51.8,106
+0.4,darurat_padat,1028,SJF + Worst-Fit,46.76923076923077,116
+0.4,darurat_padat,1028,SJF + Aging + Worst-Fit,49.55384615384615,107
+0.4,darurat_padat,1029,FCFS + First-Fit,55.323076923076925,110
+0.4,darurat_padat,1029,SJF + Worst-Fit,46.36923076923077,130
+0.4,darurat_padat,1029,SJF + Aging + Worst-Fit,53.215384615384615,115
+0.4,ekstrem,1000,FCFS + First-Fit,48.4,100
+0.4,ekstrem,1000,SJF + Worst-Fit,41.15,114
+0.4,ekstrem,1000,SJF + Aging + Worst-Fit,43.916666666666664,121
+0.4,ekstrem,1001,FCFS + First-Fit,70.25,140
+0.4,ekstrem,1001,SJF + Worst-Fit,49.81666666666667,150
+0.4,ekstrem,1001,SJF + Aging + Worst-Fit,50.53333333333333,141
+0.4,ekstrem,1002,FCFS + First-Fit,60.21666666666667,134
+0.4,ekstrem,1002,SJF + Worst-Fit,46.766666666666666,142
+0.4,ekstrem,1002,SJF + Aging + Worst-Fit,50.45,135
+0.4,ekstrem,1003,FCFS + First-Fit,70.55,144
+0.4,ekstrem,1003,SJF + Worst-Fit,53.8,152
+0.4,ekstrem,1003,SJF + Aging + Worst-Fit,53.18333333333333,141
+0.4,ekstrem,1004,FCFS + First-Fit,41.31666666666667,111
+0.4,ekstrem,1004,SJF + Worst-Fit,33.13333333333333,104
+0.4,ekstrem,1004,SJF + Aging + Worst-Fit,35.96666666666667,114
+0.4,ekstrem,1005,FCFS + First-Fit,59.0,142
+0.4,ekstrem,1005,SJF + Worst-Fit,51.2,155
+0.4,ekstrem,1005,SJF + Aging + Worst-Fit,51.31666666666667,145
+0.4,ekstrem,1006,FCFS + First-Fit,55.083333333333336,114
+0.4,ekstrem,1006,SJF + Worst-Fit,36.583333333333336,112
+0.4,ekstrem,1006,SJF + Aging + Worst-Fit,39.983333333333334,122
+0.4,ekstrem,1007,FCFS + First-Fit,71.01666666666667,146
+0.4,ekstrem,1007,SJF + Worst-Fit,56.3,161
+0.4,ekstrem,1007,SJF + Aging + Worst-Fit,55.71666666666667,157
+0.4,ekstrem,1008,FCFS + First-Fit,53.95,115
+0.4,ekstrem,1008,SJF + Worst-Fit,42.583333333333336,132
+0.4,ekstrem,1008,SJF + Aging + Worst-Fit,42.78333333333333,126
+0.4,ekstrem,1009,FCFS + First-Fit,57.43333333333333,118
+0.4,ekstrem,1009,SJF + Worst-Fit,49.13333333333333,131
+0.4,ekstrem,1009,SJF + Aging + Worst-Fit,50.166666666666664,126
+0.4,ekstrem,1010,FCFS + First-Fit,67.65,142
+0.4,ekstrem,1010,SJF + Worst-Fit,53.81666666666667,149
+0.4,ekstrem,1010,SJF + Aging + Worst-Fit,54.7,151
+0.4,ekstrem,1011,FCFS + First-Fit,55.483333333333334,144
+0.4,ekstrem,1011,SJF + Worst-Fit,49.61666666666667,153
+0.4,ekstrem,1011,SJF + Aging + Worst-Fit,50.81666666666667,152
+0.4,ekstrem,1012,FCFS + First-Fit,44.3,116
+0.4,ekstrem,1012,SJF + Worst-Fit,39.9,135
+0.4,ekstrem,1012,SJF + Aging + Worst-Fit,38.71666666666667,124
+0.4,ekstrem,1013,FCFS + First-Fit,65.48333333333333,157
+0.4,ekstrem,1013,SJF + Worst-Fit,59.2,178
+0.4,ekstrem,1013,SJF + Aging + Worst-Fit,58.75,174
+0.4,ekstrem,1014,FCFS + First-Fit,58.93333333333333,117
+0.4,ekstrem,1014,SJF + Worst-Fit,42.36666666666667,120
+0.4,ekstrem,1014,SJF + Aging + Worst-Fit,48.03333333333333,125
+0.4,ekstrem,1015,FCFS + First-Fit,43.78333333333333,115
+0.4,ekstrem,1015,SJF + Worst-Fit,42.86666666666667,144
+0.4,ekstrem,1015,SJF + Aging + Worst-Fit,39.68333333333333,122
+0.4,ekstrem,1016,FCFS + First-Fit,80.46666666666667,176
+0.4,ekstrem,1016,SJF + Worst-Fit,61.8,168
+0.4,ekstrem,1016,SJF + Aging + Worst-Fit,59.5,156
+0.4,ekstrem,1017,FCFS + First-Fit,47.416666666666664,106
+0.4,ekstrem,1017,SJF + Worst-Fit,42.6,124
+0.4,ekstrem,1017,SJF + Aging + Worst-Fit,41.516666666666666,112
+0.4,ekstrem,1018,FCFS + First-Fit,72.21666666666667,169
+0.4,ekstrem,1018,SJF + Worst-Fit,63.583333333333336,177
+0.4,ekstrem,1018,SJF + Aging + Worst-Fit,71.93333333333334,194
+0.4,ekstrem,1019,FCFS + First-Fit,63.46666666666667,148
+0.4,ekstrem,1019,SJF + Worst-Fit,51.416666666666664,158
+0.4,ekstrem,1019,SJF + Aging + Worst-Fit,49.85,155
+0.4,ekstrem,1020,FCFS + First-Fit,73.56666666666666,156
+0.4,ekstrem,1020,SJF + Worst-Fit,59.65,173
+0.4,ekstrem,1020,SJF + Aging + Worst-Fit,57.516666666666666,154
+0.4,ekstrem,1021,FCFS + First-Fit,64.51666666666667,122
+0.4,ekstrem,1021,SJF + Worst-Fit,46.11666666666667,132
+0.4,ekstrem,1021,SJF + Aging + Worst-Fit,46.6,127
+0.4,ekstrem,1022,FCFS + First-Fit,58.78333333333333,138
+0.4,ekstrem,1022,SJF + Worst-Fit,51.21666666666667,139
+0.4,ekstrem,1022,SJF + Aging + Worst-Fit,47.56666666666667,129
+0.4,ekstrem,1023,FCFS + First-Fit,84.03333333333333,171
+0.4,ekstrem,1023,SJF + Worst-Fit,62.31666666666667,184
+0.4,ekstrem,1023,SJF + Aging + Worst-Fit,62.016666666666666,175
+0.4,ekstrem,1024,FCFS + First-Fit,53.75,118
+0.4,ekstrem,1024,SJF + Worst-Fit,41.5,119
+0.4,ekstrem,1024,SJF + Aging + Worst-Fit,47.63333333333333,123
+0.4,ekstrem,1025,FCFS + First-Fit,39.21666666666667,100
+0.4,ekstrem,1025,SJF + Worst-Fit,30.8,99
+0.4,ekstrem,1025,SJF + Aging + Worst-Fit,31.15,96
+0.4,ekstrem,1026,FCFS + First-Fit,64.48333333333333,132
+0.4,ekstrem,1026,SJF + Worst-Fit,45.666666666666664,147
+0.4,ekstrem,1026,SJF + Aging + Worst-Fit,46.63333333333333,146
+0.4,ekstrem,1027,FCFS + First-Fit,60.38333333333333,127
+0.4,ekstrem,1027,SJF + Worst-Fit,51.233333333333334,151
+0.4,ekstrem,1027,SJF + Aging + Worst-Fit,51.016666666666666,141
+0.4,ekstrem,1028,FCFS + First-Fit,58.666666666666664,135
+0.4,ekstrem,1028,SJF + Worst-Fit,52.983333333333334,155
+0.4,ekstrem,1028,SJF + Aging + Worst-Fit,51.53333333333333,135
+0.4,ekstrem,1029,FCFS + First-Fit,50.86666666666667,138
+0.4,ekstrem,1029,SJF + Worst-Fit,50.13333333333333,150
+0.4,ekstrem,1029,SJF + Aging + Worst-Fit,43.5,136

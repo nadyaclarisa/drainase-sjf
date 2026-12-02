@@ -6,7 +6,7 @@ Simulasi berbasis algoritma sistem operasi untuk pembersihan drainase kota:
 - **Alokasi armada:** Worst-Fit, dibandingkan dengan First-Fit.
 - **Anti-starvation:** SJF dengan aging (`prioritas = burst - k * lama_menunggu`) dan
   opsi prioritas job darurat.
-- **Konfigurasi yang dibandingkan** (9 skenario): FCFS + First-Fit, SJF + Worst-Fit,
+- **Konfigurasi utama yang dibandingkan:** FCFS + First-Fit, SJF + Worst-Fit,
   SJF + Aging + Worst-Fit, SJF + Aging + Darurat + Worst-Fit.
 
 Data bersifat **simulasi sintetis**, bukan data lapangan (lihat `docs/asumsi_dataset.md`).
@@ -14,7 +14,7 @@ Data bersifat **simulasi sintetis**, bukan data lapangan (lihat `docs/asumsi_dat
 ## Kebutuhan
 
 - Python 3.10 atau lebih baru
-- Library: pandas, matplotlib (`requirements.txt`)
+- Library: pandas, matplotlib, scipy (`requirements.txt`)
 
 ## Instalasi
 
@@ -33,12 +33,17 @@ python main.py                       # jalankan semua skenario
 python main.py --skenario ekstrem    # jalankan satu skenario
 python eksperimen.py                 # eksperimen 30 seed + uji statistik
 python eksperimen.py --seed 50       # jumlah seed bisa diubah
+python sensitivitas_k.py             # sensitivitas koefisien aging k (Tabel 4.7)
+python sensitivitas_abg.py          # sensitivitas koefisien alpha/beta/gamma
+python galat_estimasi.py             # ketahanan SJF terhadap galat estimasi durasi
+python perbandingan_best_fit.py      # perbandingan First-Fit, Worst-Fit, Best-Fit
 ```
 
 Keluaran ada di folder `hasil/`: `perbandingan.csv` dan grafik `.png` per metrik.
 `eksperimen.py` menghasilkan `eksperimen_mentah.csv`, `eksperimen_ringkasan.csv`,
 `eksperimen_uji.csv` (uji Wilcoxon dan t berpasangan, koreksi Holm), dan grafik
-`eks_*.png` dengan error bar.
+`eks_*.png` dengan error bar. Skrip analisis tambahan menghasilkan CSV
+`sensitivitas_*`, `galat_estimasi_*`, dan `best_fit_*` di folder `hasil/`.
 
 ## Menjalankan tes
 
@@ -60,6 +65,10 @@ isinya identik dengan sebelumnya.
 | `metrics.py` | Waiting, turnaround, utilisasi, fragmentasi, kapasitas cadangan |
 | `main.py` | Menjalankan semua skenario, menyimpan CSV dan grafik |
 | `eksperimen.py` | Banyak seed, ringkasan, uji statistik berpasangan, grafik error bar |
+| `sensitivitas_k.py` | Sensitivitas koefisien aging `k` |
+| `sensitivitas_abg.py` | Sensitivitas koefisien estimasi durasi `alpha,beta,gamma` |
+| `galat_estimasi.py` | Ketahanan SJF terhadap galat estimasi durasi |
+| `perbandingan_best_fit.py` | Perbandingan alokator First-Fit, Worst-Fit, Best-Fit |
 | `scripts/generate_dataset.py` | Pembuat dataset skenario (seed tetap) |
 | `data/` | Dataset contoh dan skenario |
 | `docs/` | Asumsi dataset dan hitung manual |

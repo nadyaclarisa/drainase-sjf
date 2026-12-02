@@ -1,0 +1,1621 @@
+skenario,seed,k,konfigurasi,avg_waiting,max_waiting,avg_waiting_darurat
+ringan,1000,,FCFS + First-Fit,0.0,0,
+ringan,1000,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1000,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1001,,FCFS + First-Fit,0.0,0,
+ringan,1001,2.0,SJF + Worst-Fit (k=0),0.3,2,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=0.1),0.3,2,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=0.25),0.3,2,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=0.5),0.3,2,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=0.75),0.3,2,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=1),0.1,1,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=1.5),0.1,1,
+ringan,1001,2.0,SJF + Aging + Worst-Fit (k=2),0.1,1,
+ringan,1002,,FCFS + First-Fit,0.0,0,
+ringan,1002,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1002,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1003,,FCFS + First-Fit,0.0,0,
+ringan,1003,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1003,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1004,,FCFS + First-Fit,0.0,0,
+ringan,1004,2.0,SJF + Worst-Fit (k=0),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=0.1),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=0.25),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=0.5),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=0.75),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=1),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=1.5),0.3,1,
+ringan,1004,2.0,SJF + Aging + Worst-Fit (k=2),0.3,1,
+ringan,1005,,FCFS + First-Fit,0.0,0,
+ringan,1005,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1005,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1006,,FCFS + First-Fit,0.1,1,
+ringan,1006,2.0,SJF + Worst-Fit (k=0),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=0.1),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=0.25),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=0.5),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=0.75),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=1),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=1.5),0.1,1,
+ringan,1006,2.0,SJF + Aging + Worst-Fit (k=2),0.1,1,
+ringan,1007,,FCFS + First-Fit,0.0,0,
+ringan,1007,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1007,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1008,,FCFS + First-Fit,0.2,2,
+ringan,1008,2.0,SJF + Worst-Fit (k=0),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=0.1),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=0.25),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=0.5),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=0.75),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=1),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=1.5),0.3,2,
+ringan,1008,2.0,SJF + Aging + Worst-Fit (k=2),0.3,2,
+ringan,1009,,FCFS + First-Fit,0.0,0,
+ringan,1009,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1009,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1010,,FCFS + First-Fit,0.0,0,
+ringan,1010,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1010,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1011,,FCFS + First-Fit,0.2,2,
+ringan,1011,2.0,SJF + Worst-Fit (k=0),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=0.1),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=0.25),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=0.5),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=0.75),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=1),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=1.5),0.3,2,
+ringan,1011,2.0,SJF + Aging + Worst-Fit (k=2),0.3,2,
+ringan,1012,,FCFS + First-Fit,0.0,0,
+ringan,1012,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1012,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1013,,FCFS + First-Fit,0.0,0,
+ringan,1013,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1013,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1014,,FCFS + First-Fit,0.0,0,
+ringan,1014,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1014,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1015,,FCFS + First-Fit,0.0,0,
+ringan,1015,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1015,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1016,,FCFS + First-Fit,0.6,2,
+ringan,1016,2.0,SJF + Worst-Fit (k=0),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=0.1),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=0.25),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=0.5),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=0.75),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=1),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=1.5),0.6,2,
+ringan,1016,2.0,SJF + Aging + Worst-Fit (k=2),0.6,2,
+ringan,1017,,FCFS + First-Fit,0.0,0,
+ringan,1017,2.0,SJF + Worst-Fit (k=0),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=0.1),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=0.25),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=0.5),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=0.75),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=1),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=1.5),0.4,1,
+ringan,1017,2.0,SJF + Aging + Worst-Fit (k=2),0.4,1,
+ringan,1018,,FCFS + First-Fit,0.0,0,
+ringan,1018,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1018,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1019,,FCFS + First-Fit,0.0,0,
+ringan,1019,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1019,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1020,,FCFS + First-Fit,0.0,0,
+ringan,1020,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1020,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1021,,FCFS + First-Fit,0.0,0,
+ringan,1021,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1021,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1022,,FCFS + First-Fit,0.0,0,
+ringan,1022,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1022,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1023,,FCFS + First-Fit,0.4,2,
+ringan,1023,2.0,SJF + Worst-Fit (k=0),0.9,4,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=0.1),0.9,4,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=0.25),0.9,4,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=0.5),0.9,4,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=0.75),0.9,4,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=1),0.7,2,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=1.5),0.7,2,
+ringan,1023,2.0,SJF + Aging + Worst-Fit (k=2),0.7,2,
+ringan,1024,,FCFS + First-Fit,0.0,0,
+ringan,1024,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1024,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1025,,FCFS + First-Fit,0.0,0,
+ringan,1025,2.0,SJF + Worst-Fit (k=0),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=0.1),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=0.25),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=0.5),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=0.75),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=1),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=1.5),0.4,2,
+ringan,1025,2.0,SJF + Aging + Worst-Fit (k=2),0.4,2,
+ringan,1026,,FCFS + First-Fit,0.0,0,
+ringan,1026,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1026,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1027,,FCFS + First-Fit,0.0,0,
+ringan,1027,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1027,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+ringan,1028,,FCFS + First-Fit,0.1,1,
+ringan,1028,2.0,SJF + Worst-Fit (k=0),0.2,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=0.1),0.2,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=0.25),0.2,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=0.5),0.2,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=0.75),0.2,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=1),0.3,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=1.5),0.3,2,
+ringan,1028,2.0,SJF + Aging + Worst-Fit (k=2),0.3,1,
+ringan,1029,,FCFS + First-Fit,0.0,0,
+ringan,1029,2.0,SJF + Worst-Fit (k=0),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,
+ringan,1029,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,
+berat,1000,,FCFS + First-Fit,10.38,19,
+berat,1000,2.0,SJF + Worst-Fit (k=0),10.59,62,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=0.1),10.29,58,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=0.25),11.01,35,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=0.5),12.33,25,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=0.75),12.28,27,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=1),11.45,22,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=1.5),9.91,19,
+berat,1000,2.0,SJF + Aging + Worst-Fit (k=2),12.13,21,
+berat,1001,,FCFS + First-Fit,0.0,0,
+berat,1001,2.0,SJF + Worst-Fit (k=0),0.05,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=0.1),0.05,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=0.25),0.05,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=0.5),0.05,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=0.75),0.05,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=1),0.06,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=1.5),0.06,2,
+berat,1001,2.0,SJF + Aging + Worst-Fit (k=2),0.06,2,
+berat,1002,,FCFS + First-Fit,0.2,3,
+berat,1002,2.0,SJF + Worst-Fit (k=0),0.17,4,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=0.1),0.17,4,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=0.25),0.17,4,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=0.5),0.17,4,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=0.75),0.16,3,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=1),0.15,3,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=1.5),0.13,3,
+berat,1002,2.0,SJF + Aging + Worst-Fit (k=2),0.16,3,
+berat,1003,,FCFS + First-Fit,0.13,2,
+berat,1003,2.0,SJF + Worst-Fit (k=0),0.41,5,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=0.1),0.41,5,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=0.25),0.41,5,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=0.5),0.37,3,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=0.75),0.37,3,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=1),0.54,5,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=1.5),0.52,3,
+berat,1003,2.0,SJF + Aging + Worst-Fit (k=2),0.3,3,
+berat,1004,,FCFS + First-Fit,0.7,4,
+berat,1004,2.0,SJF + Worst-Fit (k=0),1.17,9,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=0.1),1.17,9,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=0.25),1.53,10,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=0.5),1.34,7,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=0.75),1.35,6,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=1),1.55,5,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=1.5),1.71,7,
+berat,1004,2.0,SJF + Aging + Worst-Fit (k=2),1.17,4,
+berat,1005,,FCFS + First-Fit,0.13,3,
+berat,1005,2.0,SJF + Worst-Fit (k=0),0.26,5,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=0.1),0.26,5,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=0.25),0.26,5,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=0.5),0.27,5,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=0.75),0.25,4,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=1),0.27,4,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=1.5),0.27,4,
+berat,1005,2.0,SJF + Aging + Worst-Fit (k=2),0.37,5,
+berat,1006,,FCFS + First-Fit,0.05,2,
+berat,1006,2.0,SJF + Worst-Fit (k=0),0.31,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=0.1),0.31,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=0.25),0.31,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=0.5),0.33,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=0.75),0.33,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=1),0.42,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=1.5),0.31,3,
+berat,1006,2.0,SJF + Aging + Worst-Fit (k=2),0.45,3,
+berat,1007,,FCFS + First-Fit,0.33,4,
+berat,1007,2.0,SJF + Worst-Fit (k=0),0.83,7,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=0.1),0.83,7,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=0.25),0.83,7,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=0.5),0.69,5,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=0.75),0.64,5,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=1),0.61,5,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=1.5),0.62,4,
+berat,1007,2.0,SJF + Aging + Worst-Fit (k=2),0.55,4,
+berat,1008,,FCFS + First-Fit,0.01,1,
+berat,1008,2.0,SJF + Worst-Fit (k=0),0.06,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=0.1),0.06,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=0.25),0.06,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=0.5),0.06,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=0.75),0.06,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=1),0.07,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=1.5),0.07,2,
+berat,1008,2.0,SJF + Aging + Worst-Fit (k=2),0.07,2,
+berat,1009,,FCFS + First-Fit,0.61,3,
+berat,1009,2.0,SJF + Worst-Fit (k=0),0.87,11,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=0.1),0.87,11,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=0.25),1.11,9,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=0.5),1.15,9,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=0.75),1.68,9,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=1),1.11,8,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=1.5),0.9,6,
+berat,1009,2.0,SJF + Aging + Worst-Fit (k=2),0.88,4,
+berat,1010,,FCFS + First-Fit,0.19,2,
+berat,1010,2.0,SJF + Worst-Fit (k=0),0.26,2,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=0.1),0.26,2,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=0.25),0.26,2,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=0.5),0.26,2,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=0.75),0.26,2,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=1),0.14,2,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=1.5),0.31,3,
+berat,1010,2.0,SJF + Aging + Worst-Fit (k=2),0.26,3,
+berat,1011,,FCFS + First-Fit,0.59,4,
+berat,1011,2.0,SJF + Worst-Fit (k=0),1.26,17,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=0.1),1.26,17,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=0.25),1.43,16,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=0.5),1.22,10,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=0.75),1.05,6,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=1),1.09,7,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=1.5),1.03,6,
+berat,1011,2.0,SJF + Aging + Worst-Fit (k=2),1.29,7,
+berat,1012,,FCFS + First-Fit,0.53,4,
+berat,1012,2.0,SJF + Worst-Fit (k=0),0.56,6,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=0.1),0.56,6,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=0.25),0.56,6,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=0.5),0.61,5,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=0.75),0.6,5,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=1),0.51,4,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=1.5),0.56,4,
+berat,1012,2.0,SJF + Aging + Worst-Fit (k=2),0.49,3,
+berat,1013,,FCFS + First-Fit,1.88,9,
+berat,1013,2.0,SJF + Worst-Fit (k=0),2.06,22,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=0.1),2.12,19,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=0.25),1.8,15,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=0.5),2.11,13,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=0.75),2.47,13,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=1),2.27,11,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=1.5),2.04,10,
+berat,1013,2.0,SJF + Aging + Worst-Fit (k=2),2.47,11,
+berat,1014,,FCFS + First-Fit,0.0,0,
+berat,1014,2.0,SJF + Worst-Fit (k=0),0.15,4,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=0.1),0.15,4,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=0.25),0.15,4,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=0.5),0.15,4,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=0.75),0.13,4,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=1),0.14,3,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=1.5),0.14,3,
+berat,1014,2.0,SJF + Aging + Worst-Fit (k=2),0.13,3,
+berat,1015,,FCFS + First-Fit,0.5,4,
+berat,1015,2.0,SJF + Worst-Fit (k=0),0.84,6,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=0.1),0.84,6,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=0.25),0.88,6,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=0.5),1.03,7,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=0.75),0.99,6,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=1),0.77,6,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=1.5),0.86,6,
+berat,1015,2.0,SJF + Aging + Worst-Fit (k=2),0.61,5,
+berat,1016,,FCFS + First-Fit,0.81,4,
+berat,1016,2.0,SJF + Worst-Fit (k=0),1.32,10,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=0.1),1.53,10,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=0.25),1.1,7,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=0.5),1.09,6,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=0.75),1.19,6,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=1),1.04,5,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=1.5),1.71,7,
+berat,1016,2.0,SJF + Aging + Worst-Fit (k=2),1.35,5,
+berat,1017,,FCFS + First-Fit,0.01,1,
+berat,1017,2.0,SJF + Worst-Fit (k=0),0.18,4,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=0.1),0.18,4,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=0.25),0.18,4,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=0.5),0.19,4,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=0.75),0.19,4,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=1),0.26,3,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=1.5),0.19,2,
+berat,1017,2.0,SJF + Aging + Worst-Fit (k=2),0.19,2,
+berat,1018,,FCFS + First-Fit,0.38,3,
+berat,1018,2.0,SJF + Worst-Fit (k=0),0.83,9,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=0.1),0.83,9,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=0.25),0.84,9,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=0.5),0.71,6,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=0.75),0.69,6,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=1),0.95,6,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=1.5),0.63,5,
+berat,1018,2.0,SJF + Aging + Worst-Fit (k=2),1.29,6,
+berat,1019,,FCFS + First-Fit,0.0,0,
+berat,1019,2.0,SJF + Worst-Fit (k=0),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=0.1),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=0.25),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=0.5),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=0.75),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=1),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=1.5),0.21,4,
+berat,1019,2.0,SJF + Aging + Worst-Fit (k=2),0.18,4,
+berat,1020,,FCFS + First-Fit,1.17,4,
+berat,1020,2.0,SJF + Worst-Fit (k=0),1.55,34,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=0.1),1.54,30,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=0.25),2.77,25,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=0.5),3.29,14,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=0.75),2.49,10,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=1),2.68,8,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=1.5),1.96,7,
+berat,1020,2.0,SJF + Aging + Worst-Fit (k=2),3.74,8,
+berat,1021,,FCFS + First-Fit,1.07,5,
+berat,1021,2.0,SJF + Worst-Fit (k=0),1.81,26,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=0.1),1.91,25,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=0.25),1.83,17,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=0.5),2.11,16,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=0.75),2.74,10,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=1),2.22,8,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=1.5),1.65,6,
+berat,1021,2.0,SJF + Aging + Worst-Fit (k=2),1.98,6,
+berat,1022,,FCFS + First-Fit,4.4,9,
+berat,1022,2.0,SJF + Worst-Fit (k=0),4.58,33,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=0.1),4.7,27,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=0.25),4.35,19,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=0.5),4.48,12,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=0.75),4.8,11,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=1),5.12,11,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=1.5),5.25,11,
+berat,1022,2.0,SJF + Aging + Worst-Fit (k=2),5.75,12,
+berat,1023,,FCFS + First-Fit,0.36,4,
+berat,1023,2.0,SJF + Worst-Fit (k=0),0.4,5,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=0.1),0.4,5,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=0.25),0.4,5,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=0.5),0.48,6,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5,5,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=1),0.32,4,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=1.5),0.32,4,
+berat,1023,2.0,SJF + Aging + Worst-Fit (k=2),0.37,4,
+berat,1024,,FCFS + First-Fit,0.07,1,
+berat,1024,2.0,SJF + Worst-Fit (k=0),0.49,6,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=0.1),0.49,6,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=0.25),0.49,6,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=0.5),0.45,6,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=0.75),0.45,5,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=1),0.19,2,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=1.5),0.22,2,
+berat,1024,2.0,SJF + Aging + Worst-Fit (k=2),0.36,3,
+berat,1025,,FCFS + First-Fit,0.23,3,
+berat,1025,2.0,SJF + Worst-Fit (k=0),0.28,5,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=0.1),0.28,5,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=0.25),0.28,5,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=0.5),0.25,4,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=0.75),0.25,4,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=1),0.18,2,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=1.5),0.22,3,
+berat,1025,2.0,SJF + Aging + Worst-Fit (k=2),0.28,3,
+berat,1026,,FCFS + First-Fit,1.21,6,
+berat,1026,2.0,SJF + Worst-Fit (k=0),0.94,12,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=0.1),0.99,12,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=0.25),1.12,11,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=0.5),1.25,8,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=0.75),1.22,8,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=1),1.2,7,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=1.5),1.42,6,
+berat,1026,2.0,SJF + Aging + Worst-Fit (k=2),1.38,6,
+berat,1027,,FCFS + First-Fit,0.0,0,
+berat,1027,2.0,SJF + Worst-Fit (k=0),0.13,2,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=0.1),0.13,2,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=0.25),0.13,2,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=0.5),0.14,2,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=0.75),0.14,2,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=1),0.27,3,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=1.5),0.27,3,
+berat,1027,2.0,SJF + Aging + Worst-Fit (k=2),0.29,3,
+berat,1028,,FCFS + First-Fit,0.19,3,
+berat,1028,2.0,SJF + Worst-Fit (k=0),0.6,7,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=0.1),0.6,7,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=0.25),0.48,7,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=0.5),0.45,5,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=0.75),0.41,3,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=1),0.57,5,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=1.5),0.6,5,
+berat,1028,2.0,SJF + Aging + Worst-Fit (k=2),0.58,5,
+berat,1029,,FCFS + First-Fit,1.03,4,
+berat,1029,2.0,SJF + Worst-Fit (k=0),2.07,22,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=0.1),1.83,14,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=0.25),3.09,16,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=0.5),2.12,12,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=0.75),2.79,10,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=1),3.29,11,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=1.5),2.79,7,
+berat,1029,2.0,SJF + Aging + Worst-Fit (k=2),2.71,7,
+kapasitas_terbatas,1000,,FCFS + First-Fit,15.4,29,
+kapasitas_terbatas,1000,2.0,SJF + Worst-Fit (k=0),12.833333333333334,47,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=0.1),13.833333333333334,48,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=0.25),13.666666666666666,43,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=0.5),13.933333333333334,35,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=0.75),14.066666666666666,33,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=1),14.766666666666667,35,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=1.5),14.933333333333334,32,
+kapasitas_terbatas,1000,2.0,SJF + Aging + Worst-Fit (k=2),14.0,28,
+kapasitas_terbatas,1001,,FCFS + First-Fit,26.833333333333332,57,
+kapasitas_terbatas,1001,2.0,SJF + Worst-Fit (k=0),25.5,89,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=0.1),23.791666666666668,70,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=0.25),27.25,70,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=0.5),29.583333333333332,72,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=0.75),26.895833333333332,63,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=1),27.354166666666668,64,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=1.5),27.4375,61,
+kapasitas_terbatas,1001,2.0,SJF + Aging + Worst-Fit (k=2),28.770833333333332,65,
+kapasitas_terbatas,1002,,FCFS + First-Fit,41.875,76,
+kapasitas_terbatas,1002,2.0,SJF + Worst-Fit (k=0),31.833333333333332,87,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=0.1),32.354166666666664,86,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=0.25),36.041666666666664,84,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=0.5),40.25,80,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=0.75),39.020833333333336,78,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=1),40.3125,77,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=1.5),41.3125,78,
+kapasitas_terbatas,1002,2.0,SJF + Aging + Worst-Fit (k=2),42.229166666666664,78,
+kapasitas_terbatas,1003,,FCFS + First-Fit,49.093023255813954,97,
+kapasitas_terbatas,1003,2.0,SJF + Worst-Fit (k=0),42.81395348837209,103,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=0.1),43.627906976744185,99,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=0.25),47.348837209302324,100,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=0.5),48.93023255813954,101,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=0.75),44.53488372093023,93,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=1),43.83720930232558,93,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=1.5),43.651162790697676,92,
+kapasitas_terbatas,1003,2.0,SJF + Aging + Worst-Fit (k=2),51.0,104,
+kapasitas_terbatas,1004,,FCFS + First-Fit,46.5625,107,
+kapasitas_terbatas,1004,2.0,SJF + Worst-Fit (k=0),49.083333333333336,133,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=0.1),43.895833333333336,109,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=0.25),42.3125,102,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=0.5),42.333333333333336,108,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=0.75),42.25,104,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=1),43.0625,104,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=1.5),42.375,102,
+kapasitas_terbatas,1004,2.0,SJF + Aging + Worst-Fit (k=2),43.125,102,
+kapasitas_terbatas,1005,,FCFS + First-Fit,53.875,92,
+kapasitas_terbatas,1005,2.0,SJF + Worst-Fit (k=0),40.854166666666664,108,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=0.1),38.5625,92,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=0.25),42.479166666666664,90,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=0.5),44.4375,85,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=0.75),58.770833333333336,108,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=1),53.729166666666664,93,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=1.5),56.25,101,
+kapasitas_terbatas,1005,2.0,SJF + Aging + Worst-Fit (k=2),53.916666666666664,95,
+kapasitas_terbatas,1006,,FCFS + First-Fit,39.5,80,
+kapasitas_terbatas,1006,2.0,SJF + Worst-Fit (k=0),35.395833333333336,98,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=0.1),36.645833333333336,98,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=0.25),32.958333333333336,81,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=0.5),35.8125,84,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=0.75),34.270833333333336,74,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=1),35.041666666666664,74,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=1.5),37.416666666666664,80,
+kapasitas_terbatas,1006,2.0,SJF + Aging + Worst-Fit (k=2),39.604166666666664,84,
+kapasitas_terbatas,1007,,FCFS + First-Fit,24.270833333333332,50,
+kapasitas_terbatas,1007,2.0,SJF + Worst-Fit (k=0),22.3125,77,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=0.1),21.229166666666668,70,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=0.25),21.895833333333332,49,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=0.5),22.541666666666668,49,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=0.75),26.645833333333332,52,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=1),26.229166666666668,53,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=1.5),23.270833333333332,50,
+kapasitas_terbatas,1007,2.0,SJF + Aging + Worst-Fit (k=2),26.291666666666668,54,
+kapasitas_terbatas,1008,,FCFS + First-Fit,64.60416666666667,97,
+kapasitas_terbatas,1008,2.0,SJF + Worst-Fit (k=0),45.3125,120,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=0.1),54.208333333333336,124,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=0.25),61.25,117,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=0.5),64.10416666666667,111,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=0.75),61.9375,105,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=1),69.375,113,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=1.5),69.52083333333333,113,
+kapasitas_terbatas,1008,2.0,SJF + Aging + Worst-Fit (k=2),78.08333333333333,122,
+kapasitas_terbatas,1009,,FCFS + First-Fit,23.75,60,
+kapasitas_terbatas,1009,2.0,SJF + Worst-Fit (k=0),28.675,92,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=0.1),23.125,59,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=0.25),27.0,68,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=0.5),25.625,65,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=0.75),26.425,68,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=1),24.025,57,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=1.5),23.7,60,
+kapasitas_terbatas,1009,2.0,SJF + Aging + Worst-Fit (k=2),25.0,62,
+kapasitas_terbatas,1010,,FCFS + First-Fit,74.87234042553192,141,
+kapasitas_terbatas,1010,2.0,SJF + Worst-Fit (k=0),52.48936170212766,163,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=0.1),55.4468085106383,148,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=0.25),61.276595744680854,136,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=0.5),68.23404255319149,134,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=0.75),67.80851063829788,133,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=1),67.34042553191489,127,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=1.5),76.29787234042553,142,
+kapasitas_terbatas,1010,2.0,SJF + Aging + Worst-Fit (k=2),71.02127659574468,133,
+kapasitas_terbatas,1011,,FCFS + First-Fit,36.525,70,
+kapasitas_terbatas,1011,2.0,SJF + Worst-Fit (k=0),21.575,89,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=0.1),21.7,83,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=0.25),23.95,58,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=0.5),27.075,62,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=0.75),31.425,69,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=1),27.3,56,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=1.5),32.55,62,
+kapasitas_terbatas,1011,2.0,SJF + Aging + Worst-Fit (k=2),30.875,61,
+kapasitas_terbatas,1012,,FCFS + First-Fit,35.479166666666664,73,
+kapasitas_terbatas,1012,2.0,SJF + Worst-Fit (k=0),41.5,106,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=0.1),41.666666666666664,96,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=0.25),36.0,82,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=0.5),30.166666666666668,75,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=0.75),37.916666666666664,84,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=1),36.520833333333336,78,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=1.5),32.541666666666664,72,
+kapasitas_terbatas,1012,2.0,SJF + Aging + Worst-Fit (k=2),33.104166666666664,72,
+kapasitas_terbatas,1013,,FCFS + First-Fit,12.666666666666666,23,
+kapasitas_terbatas,1013,2.0,SJF + Worst-Fit (k=0),9.133333333333333,45,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=0.1),9.7,34,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=0.25),10.533333333333333,26,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=0.5),11.466666666666667,23,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=0.75),11.166666666666666,22,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=1),12.266666666666667,23,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=1.5),12.466666666666667,22,
+kapasitas_terbatas,1013,2.0,SJF + Aging + Worst-Fit (k=2),11.9,21,
+kapasitas_terbatas,1014,,FCFS + First-Fit,15.523809523809524,33,
+kapasitas_terbatas,1014,2.0,SJF + Worst-Fit (k=0),16.904761904761905,53,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=0.1),16.333333333333332,43,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=0.25),18.5,46,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=0.5),16.214285714285715,40,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=0.75),17.547619047619047,39,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=1),17.071428571428573,39,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=1.5),20.238095238095237,44,
+kapasitas_terbatas,1014,2.0,SJF + Aging + Worst-Fit (k=2),19.547619047619047,38,
+kapasitas_terbatas,1015,,FCFS + First-Fit,38.36842105263158,80,
+kapasitas_terbatas,1015,2.0,SJF + Worst-Fit (k=0),33.13157894736842,92,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=0.1),35.55263157894737,92,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=0.25),35.94736842105263,86,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=0.5),36.55263157894737,83,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=0.75),41.81578947368421,90,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=1),36.76315789473684,86,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=1.5),35.0,76,
+kapasitas_terbatas,1015,2.0,SJF + Aging + Worst-Fit (k=2),39.078947368421055,79,
+kapasitas_terbatas,1016,,FCFS + First-Fit,40.4054054054054,80,
+kapasitas_terbatas,1016,2.0,SJF + Worst-Fit (k=0),30.513513513513512,115,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=0.1),27.89189189189189,79,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=0.25),31.216216216216218,78,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=0.5),37.027027027027025,84,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=0.75),34.32432432432432,76,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=1),38.62162162162162,82,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=1.5),40.810810810810814,83,
+kapasitas_terbatas,1016,2.0,SJF + Aging + Worst-Fit (k=2),41.75675675675676,84,
+kapasitas_terbatas,1017,,FCFS + First-Fit,47.4468085106383,87,
+kapasitas_terbatas,1017,2.0,SJF + Worst-Fit (k=0),39.40425531914894,111,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=0.1),41.191489361702125,111,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=0.25),38.723404255319146,79,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=0.5),42.638297872340424,79,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=0.75),46.787234042553195,86,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=1),43.8936170212766,84,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=1.5),45.12765957446808,80,
+kapasitas_terbatas,1017,2.0,SJF + Aging + Worst-Fit (k=2),49.234042553191486,91,
+kapasitas_terbatas,1018,,FCFS + First-Fit,15.829787234042554,39,
+kapasitas_terbatas,1018,2.0,SJF + Worst-Fit (k=0),15.829787234042554,64,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=0.1),14.170212765957446,57,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=0.25),13.957446808510639,40,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=0.5),16.48936170212766,45,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=0.75),16.27659574468085,43,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=1),16.382978723404257,44,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=1.5),16.638297872340427,41,
+kapasitas_terbatas,1018,2.0,SJF + Aging + Worst-Fit (k=2),19.93617021276596,45,
+kapasitas_terbatas,1019,,FCFS + First-Fit,16.214285714285715,31,
+kapasitas_terbatas,1019,2.0,SJF + Worst-Fit (k=0),14.857142857142858,48,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=0.1),14.904761904761905,45,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=0.25),14.571428571428571,37,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=0.5),17.166666666666668,36,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=0.75),17.238095238095237,34,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=1),16.547619047619047,32,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=1.5),17.11904761904762,32,
+kapasitas_terbatas,1019,2.0,SJF + Aging + Worst-Fit (k=2),18.238095238095237,34,
+kapasitas_terbatas,1020,,FCFS + First-Fit,54.25,99,
+kapasitas_terbatas,1020,2.0,SJF + Worst-Fit (k=0),50.4375,118,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=0.1),53.833333333333336,112,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=0.25),51.645833333333336,100,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=0.5),47.604166666666664,85,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=0.75),47.458333333333336,85,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=1),48.1875,86,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=1.5),48.666666666666664,88,
+kapasitas_terbatas,1020,2.0,SJF + Aging + Worst-Fit (k=2),51.25,90,
+kapasitas_terbatas,1021,,FCFS + First-Fit,76.35416666666667,134,
+kapasitas_terbatas,1021,2.0,SJF + Worst-Fit (k=0),51.333333333333336,151,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=0.1),48.958333333333336,146,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=0.25),60.041666666666664,140,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=0.5),62.604166666666664,124,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=0.75),67.70833333333333,132,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=1),69.14583333333333,126,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=1.5),73.66666666666667,132,
+kapasitas_terbatas,1021,2.0,SJF + Aging + Worst-Fit (k=2),70.75,122,
+kapasitas_terbatas,1022,,FCFS + First-Fit,12.135135135135135,28,
+kapasitas_terbatas,1022,2.0,SJF + Worst-Fit (k=0),8.945945945945946,34,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=0.1),9.0,35,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=0.25),9.135135135135135,37,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=0.5),10.27027027027027,33,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=0.75),9.891891891891891,26,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=1),10.837837837837839,31,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=1.5),10.108108108108109,27,
+kapasitas_terbatas,1022,2.0,SJF + Aging + Worst-Fit (k=2),10.567567567567568,28,
+kapasitas_terbatas,1023,,FCFS + First-Fit,24.71875,52,
+kapasitas_terbatas,1023,2.0,SJF + Worst-Fit (k=0),21.75,61,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=0.1),20.4375,60,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=0.25),21.46875,56,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=0.5),24.28125,54,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=0.75),24.71875,53,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=1),24.46875,52,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=1.5),24.15625,50,
+kapasitas_terbatas,1023,2.0,SJF + Aging + Worst-Fit (k=2),24.96875,53,
+kapasitas_terbatas,1024,,FCFS + First-Fit,21.390243902439025,40,
+kapasitas_terbatas,1024,2.0,SJF + Worst-Fit (k=0),19.146341463414632,66,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=0.1),19.829268292682926,62,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=0.25),19.78048780487805,50,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=0.5),21.29268292682927,48,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=0.75),26.121951219512194,53,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=1),22.170731707317074,46,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=1.5),21.365853658536587,41,
+kapasitas_terbatas,1024,2.0,SJF + Aging + Worst-Fit (k=2),21.829268292682926,42,
+kapasitas_terbatas,1025,,FCFS + First-Fit,31.35,68,
+kapasitas_terbatas,1025,2.0,SJF + Worst-Fit (k=0),36.525,90,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=0.1),34.075,81,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=0.25),37.725,83,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=0.5),37.5,80,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=0.75),36.025,82,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=1),40.175,81,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=1.5),40.925,82,
+kapasitas_terbatas,1025,2.0,SJF + Aging + Worst-Fit (k=2),38.85,77,
+kapasitas_terbatas,1026,,FCFS + First-Fit,18.071428571428573,34,
+kapasitas_terbatas,1026,2.0,SJF + Worst-Fit (k=0),16.666666666666668,52,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=0.1),15.69047619047619,44,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=0.25),16.761904761904763,36,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=0.5),18.69047619047619,42,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=0.75),17.214285714285715,38,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=1),16.142857142857142,36,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=1.5),16.404761904761905,34,
+kapasitas_terbatas,1026,2.0,SJF + Aging + Worst-Fit (k=2),16.523809523809526,34,
+kapasitas_terbatas,1027,,FCFS + First-Fit,77.375,148,
+kapasitas_terbatas,1027,2.0,SJF + Worst-Fit (k=0),56.083333333333336,164,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=0.1),58.895833333333336,158,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=0.25),65.39583333333333,148,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=0.5),65.89583333333333,135,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=0.75),69.91666666666667,138,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=1),67.04166666666667,134,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=1.5),67.91666666666667,134,
+kapasitas_terbatas,1027,2.0,SJF + Aging + Worst-Fit (k=2),67.33333333333333,130,
+kapasitas_terbatas,1028,,FCFS + First-Fit,25.97872340425532,47,
+kapasitas_terbatas,1028,2.0,SJF + Worst-Fit (k=0),26.25531914893617,84,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=0.1),23.914893617021278,71,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=0.25),23.21276595744681,52,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=0.5),26.02127659574468,52,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=0.75),28.93617021276596,53,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=1),27.170212765957448,52,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=1.5),28.425531914893618,53,
+kapasitas_terbatas,1028,2.0,SJF + Aging + Worst-Fit (k=2),28.361702127659573,49,
+kapasitas_terbatas,1029,,FCFS + First-Fit,42.270833333333336,84,
+kapasitas_terbatas,1029,2.0,SJF + Worst-Fit (k=0),34.645833333333336,99,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=0.1),37.020833333333336,95,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=0.25),38.770833333333336,92,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=0.5),40.666666666666664,89,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=0.75),40.895833333333336,89,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=1),39.25,84,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=1.5),42.5625,85,
+kapasitas_terbatas,1029,2.0,SJF + Aging + Worst-Fit (k=2),41.854166666666664,82,
+darurat,1000,,FCFS + First-Fit,1.4,4,1.6
+darurat,1000,2.0,SJF + Worst-Fit (k=0),1.2857142857142858,10,2.2
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=0.1),1.2857142857142858,10,2.2
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=0.25),1.2857142857142858,8,1.8
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=0.5),1.3428571428571427,6,1.2
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=0.75),1.3714285714285714,6,1.2
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=1),1.7428571428571429,6,2.0
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=1.5),1.7428571428571429,6,2.0
+darurat,1000,2.0,SJF + Aging + Worst-Fit (k=2),2.5714285714285716,8,2.8
+darurat,1001,,FCFS + First-Fit,1.0909090909090908,4,0.3333333333333333
+darurat,1001,2.0,SJF + Worst-Fit (k=0),1.5757575757575757,12,0.3333333333333333
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=0.1),1.5151515151515151,10,0.3333333333333333
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=0.25),1.4848484848484849,7,1.0
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=0.5),1.3333333333333333,5,1.6666666666666667
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=0.75),1.3333333333333333,5,1.6666666666666667
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=1),1.5151515151515151,4,1.3333333333333333
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=1.5),1.5151515151515151,4,1.3333333333333333
+darurat,1001,2.0,SJF + Aging + Worst-Fit (k=2),2.090909090909091,4,2.6666666666666665
+darurat,1002,,FCFS + First-Fit,0.42857142857142855,2,0.6
+darurat,1002,2.0,SJF + Worst-Fit (k=0),0.5714285714285714,4,1.2
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=0.1),0.5714285714285714,4,1.2
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=0.25),0.5714285714285714,4,1.2
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=0.5),0.6571428571428571,3,1.4
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=0.75),0.6571428571428571,3,1.4
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=1),0.5714285714285714,2,1.0
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=1.5),0.5714285714285714,2,1.0
+darurat,1002,2.0,SJF + Aging + Worst-Fit (k=2),0.6857142857142857,2,1.0
+darurat,1003,,FCFS + First-Fit,0.18181818181818182,1,0.0
+darurat,1003,2.0,SJF + Worst-Fit (k=0),0.3939393939393939,6,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=0.1),0.3939393939393939,6,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=0.25),0.36363636363636365,5,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=0.5),0.5151515151515151,3,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5151515151515151,3,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=1),0.36363636363636365,2,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=1.5),0.36363636363636365,2,0.0
+darurat,1003,2.0,SJF + Aging + Worst-Fit (k=2),0.36363636363636365,2,0.0
+darurat,1004,,FCFS + First-Fit,0.029411764705882353,1,0.0
+darurat,1004,2.0,SJF + Worst-Fit (k=0),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=0.1),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=0.25),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=0.5),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=0.75),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=1),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=1.5),0.08823529411764706,1,0.0
+darurat,1004,2.0,SJF + Aging + Worst-Fit (k=2),0.08823529411764706,1,0.0
+darurat,1005,,FCFS + First-Fit,0.0,0,0.0
+darurat,1005,2.0,SJF + Worst-Fit (k=0),0.4411764705882353,5,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=0.1),0.4411764705882353,5,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=0.25),0.4411764705882353,5,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=0.5),0.4117647058823529,4,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=0.75),0.29411764705882354,3,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=1),0.17647058823529413,1,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=1.5),0.17647058823529413,1,0.0
+darurat,1005,2.0,SJF + Aging + Worst-Fit (k=2),0.17647058823529413,1,0.0
+darurat,1006,,FCFS + First-Fit,0.0,0,0.0
+darurat,1006,2.0,SJF + Worst-Fit (k=0),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,0.0
+darurat,1006,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,0.0
+darurat,1007,,FCFS + First-Fit,0.0,0,0.0
+darurat,1007,2.0,SJF + Worst-Fit (k=0),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=0.1),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=0.25),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=0.5),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=0.75),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=1),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=1.5),0.0,0,0.0
+darurat,1007,2.0,SJF + Aging + Worst-Fit (k=2),0.0,0,0.0
+darurat,1008,,FCFS + First-Fit,1.2,3,1.0
+darurat,1008,2.0,SJF + Worst-Fit (k=0),1.2571428571428571,5,2.0
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=0.1),1.2571428571428571,5,2.0
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=0.25),1.4285714285714286,7,2.4
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=0.5),2.3714285714285714,7,3.0
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=0.75),2.4857142857142858,7,3.0
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=1),1.0571428571428572,3,1.4
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=1.5),1.0,3,1.0
+darurat,1008,2.0,SJF + Aging + Worst-Fit (k=2),1.4285714285714286,4,1.8
+darurat,1009,,FCFS + First-Fit,0.3142857142857143,2,0.2
+darurat,1009,2.0,SJF + Worst-Fit (k=0),0.6571428571428571,4,0.2
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=0.1),0.6571428571428571,4,0.2
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=0.25),0.6285714285714286,4,0.0
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=0.5),0.6571428571428571,4,0.2
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=0.75),0.6571428571428571,4,0.2
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=1),0.8,3,0.2
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=1.5),0.8,3,0.2
+darurat,1009,2.0,SJF + Aging + Worst-Fit (k=2),0.7428571428571429,3,0.2
+darurat,1010,,FCFS + First-Fit,0.2727272727272727,3,0.0
+darurat,1010,2.0,SJF + Worst-Fit (k=0),0.48484848484848486,5,0.6666666666666666
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=0.1),0.48484848484848486,5,0.6666666666666666
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=0.25),0.45454545454545453,4,0.6666666666666666
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=0.5),0.48484848484848486,4,0.6666666666666666
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5454545454545454,5,0.6666666666666666
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=1),0.30303030303030304,2,0.3333333333333333
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=1.5),0.30303030303030304,2,0.3333333333333333
+darurat,1010,2.0,SJF + Aging + Worst-Fit (k=2),0.30303030303030304,2,0.3333333333333333
+darurat,1011,,FCFS + First-Fit,0.08823529411764706,2,0.0
+darurat,1011,2.0,SJF + Worst-Fit (k=0),0.20588235294117646,3,0.75
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=0.1),0.20588235294117646,3,0.75
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=0.25),0.20588235294117646,3,0.75
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=0.5),0.14705882352941177,2,0.5
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=0.75),0.14705882352941177,2,0.5
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=1),0.14705882352941177,2,0.5
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=1.5),0.14705882352941177,2,0.5
+darurat,1011,2.0,SJF + Aging + Worst-Fit (k=2),0.14705882352941177,2,0.5
+darurat,1012,,FCFS + First-Fit,0.21212121212121213,1,0.6666666666666666
+darurat,1012,2.0,SJF + Worst-Fit (k=0),0.42424242424242425,4,1.0
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=0.1),0.42424242424242425,4,1.0
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=0.25),0.42424242424242425,4,1.0
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=0.5),0.42424242424242425,2,1.0
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=0.75),0.42424242424242425,2,1.0
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=1),0.48484848484848486,3,0.6666666666666666
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=1.5),0.48484848484848486,3,0.6666666666666666
+darurat,1012,2.0,SJF + Aging + Worst-Fit (k=2),0.48484848484848486,3,0.6666666666666666
+darurat,1013,,FCFS + First-Fit,0.9117647058823529,4,1.0
+darurat,1013,2.0,SJF + Worst-Fit (k=0),1.9705882352941178,12,5.5
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=0.1),2.0,12,5.5
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=0.25),1.911764705882353,7,4.0
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=0.5),1.7941176470588236,5,2.75
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=0.75),2.0,5,3.0
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=1),1.7058823529411764,5,1.75
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=1.5),1.7058823529411764,5,1.75
+darurat,1013,2.0,SJF + Aging + Worst-Fit (k=2),1.7352941176470589,5,2.0
+darurat,1014,,FCFS + First-Fit,0.23529411764705882,2,0.0
+darurat,1014,2.0,SJF + Worst-Fit (k=0),0.29411764705882354,3,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=0.1),0.29411764705882354,3,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=0.25),0.29411764705882354,3,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=0.5),0.3235294117647059,3,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=0.75),0.3235294117647059,3,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=1),0.2647058823529412,2,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=1.5),0.2647058823529412,2,0.0
+darurat,1014,2.0,SJF + Aging + Worst-Fit (k=2),0.2647058823529412,2,0.0
+darurat,1015,,FCFS + First-Fit,0.029411764705882353,1,0.0
+darurat,1015,2.0,SJF + Worst-Fit (k=0),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=0.1),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=0.25),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=0.5),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=0.75),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=1),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=1.5),0.058823529411764705,1,0.0
+darurat,1015,2.0,SJF + Aging + Worst-Fit (k=2),0.058823529411764705,1,0.0
+darurat,1016,,FCFS + First-Fit,1.2424242424242424,3,1.0
+darurat,1016,2.0,SJF + Worst-Fit (k=0),0.36363636363636365,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=0.1),0.36363636363636365,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=0.25),0.36363636363636365,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=0.5),0.36363636363636365,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=0.75),0.36363636363636365,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=1),0.3333333333333333,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=1.5),0.3333333333333333,2,0.3333333333333333
+darurat,1016,2.0,SJF + Aging + Worst-Fit (k=2),0.21212121212121213,1,0.0
+darurat,1017,,FCFS + First-Fit,0.05714285714285714,1,0.0
+darurat,1017,2.0,SJF + Worst-Fit (k=0),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=0.1),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=0.25),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=0.5),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=0.75),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=1),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=1.5),0.17142857142857143,2,0.0
+darurat,1017,2.0,SJF + Aging + Worst-Fit (k=2),0.17142857142857143,2,0.0
+darurat,1018,,FCFS + First-Fit,0.0,0,0.0
+darurat,1018,2.0,SJF + Worst-Fit (k=0),0.06060606060606061,2,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=0.1),0.06060606060606061,2,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=0.25),0.06060606060606061,2,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=0.5),0.06060606060606061,2,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=0.75),0.06060606060606061,2,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=1),0.06060606060606061,1,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=1.5),0.06060606060606061,1,0.0
+darurat,1018,2.0,SJF + Aging + Worst-Fit (k=2),0.06060606060606061,1,0.0
+darurat,1019,,FCFS + First-Fit,0.23529411764705882,2,0.0
+darurat,1019,2.0,SJF + Worst-Fit (k=0),0.47058823529411764,4,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=0.1),0.47058823529411764,4,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=0.25),0.47058823529411764,4,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=0.5),0.5294117647058824,4,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5294117647058824,4,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=1),0.6176470588235294,3,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=1.5),0.6176470588235294,3,0.0
+darurat,1019,2.0,SJF + Aging + Worst-Fit (k=2),0.6176470588235294,3,0.0
+darurat,1020,,FCFS + First-Fit,0.22857142857142856,2,0.4
+darurat,1020,2.0,SJF + Worst-Fit (k=0),0.5428571428571428,5,1.4
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=0.1),0.5428571428571428,5,1.4
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=0.25),0.5428571428571428,5,1.4
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=0.5),0.6571428571428571,5,1.4
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=0.75),0.9714285714285714,6,1.6
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=1),1.0571428571428572,4,2.2
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=1.5),1.0571428571428572,4,2.2
+darurat,1020,2.0,SJF + Aging + Worst-Fit (k=2),0.9142857142857143,4,2.0
+darurat,1021,,FCFS + First-Fit,1.1470588235294117,5,0.0
+darurat,1021,2.0,SJF + Worst-Fit (k=0),1.1176470588235294,9,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=0.1),1.1176470588235294,9,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=0.25),1.2058823529411764,7,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=0.5),1.2647058823529411,6,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=0.75),1.2058823529411764,5,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=1),1.3235294117647058,4,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=1.5),1.3235294117647058,4,0.5
+darurat,1021,2.0,SJF + Aging + Worst-Fit (k=2),1.2941176470588236,4,0.5
+darurat,1022,,FCFS + First-Fit,0.09090909090909091,2,0.0
+darurat,1022,2.0,SJF + Worst-Fit (k=0),0.06060606060606061,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=0.1),0.06060606060606061,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=0.25),0.06060606060606061,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=0.5),0.09090909090909091,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=0.75),0.09090909090909091,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=1),0.09090909090909091,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=1.5),0.09090909090909091,2,0.0
+darurat,1022,2.0,SJF + Aging + Worst-Fit (k=2),0.09090909090909091,2,0.0
+darurat,1023,,FCFS + First-Fit,0.47058823529411764,2,0.25
+darurat,1023,2.0,SJF + Worst-Fit (k=0),0.7941176470588235,6,0.75
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=0.1),0.7941176470588235,6,0.75
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=0.25),0.7941176470588235,6,0.75
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=0.5),0.7352941176470589,4,0.75
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=0.75),0.7058823529411765,4,0.75
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=1),0.9705882352941176,3,1.0
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=1.5),0.9705882352941176,3,1.0
+darurat,1023,2.0,SJF + Aging + Worst-Fit (k=2),1.0588235294117647,3,1.25
+darurat,1024,,FCFS + First-Fit,0.29411764705882354,2,0.25
+darurat,1024,2.0,SJF + Worst-Fit (k=0),0.4411764705882353,4,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=0.1),0.4411764705882353,4,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=0.25),0.4411764705882353,4,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=0.5),0.5294117647058824,3,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5294117647058824,3,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=1),0.5588235294117647,2,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=1.5),0.5588235294117647,2,0.0
+darurat,1024,2.0,SJF + Aging + Worst-Fit (k=2),0.5294117647058824,2,0.25
+darurat,1025,,FCFS + First-Fit,0.7428571428571429,3,0.4
+darurat,1025,2.0,SJF + Worst-Fit (k=0),0.5142857142857142,4,0.4
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=0.1),0.5142857142857142,4,0.4
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=0.25),0.5142857142857142,4,0.4
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=0.5),0.5142857142857142,4,0.4
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5428571428571428,3,0.6
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=1),0.6285714285714286,3,0.6
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=1.5),0.6571428571428571,3,0.6
+darurat,1025,2.0,SJF + Aging + Worst-Fit (k=2),0.17142857142857143,1,0.0
+darurat,1026,,FCFS + First-Fit,0.06060606060606061,1,0.0
+darurat,1026,2.0,SJF + Worst-Fit (k=0),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=0.1),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=0.25),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=0.5),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=0.75),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=1),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=1.5),0.15151515151515152,1,0.0
+darurat,1026,2.0,SJF + Aging + Worst-Fit (k=2),0.15151515151515152,1,0.0
+darurat,1027,,FCFS + First-Fit,0.6363636363636364,3,0.0
+darurat,1027,2.0,SJF + Worst-Fit (k=0),0.6060606060606061,4,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=0.1),0.6060606060606061,4,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=0.25),0.6060606060606061,4,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=0.5),0.5757575757575758,3,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=0.75),0.5757575757575758,3,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=1),0.5757575757575758,2,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=1.5),0.5757575757575758,2,0.0
+darurat,1027,2.0,SJF + Aging + Worst-Fit (k=2),0.6060606060606061,2,0.3333333333333333
+darurat,1028,,FCFS + First-Fit,0.08571428571428572,1,0.0
+darurat,1028,2.0,SJF + Worst-Fit (k=0),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=0.1),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=0.25),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=0.5),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=0.75),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=1),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=1.5),0.11428571428571428,2,0.0
+darurat,1028,2.0,SJF + Aging + Worst-Fit (k=2),0.11428571428571428,2,0.0
+darurat,1029,,FCFS + First-Fit,0.0,0,0.0
+darurat,1029,2.0,SJF + Worst-Fit (k=0),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=0.1),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=0.25),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=0.5),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=0.75),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=1),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=1.5),0.030303030303030304,1,0.0
+darurat,1029,2.0,SJF + Aging + Worst-Fit (k=2),0.030303030303030304,1,0.0
+darurat_padat,1000,,FCFS + First-Fit,51.246153846153845,102,70.2
+darurat_padat,1000,2.0,SJF + Worst-Fit (k=0),40.6,114,0.6
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=0.1),41.8,111,0.6
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=0.25),43.95384615384615,104,6.6
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=0.5),50.96923076923077,114,33.4
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=0.75),47.261538461538464,105,40.2
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=1),46.86153846153846,99,49.4
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=1.5),45.89230769230769,95,50.8
+darurat_padat,1000,2.0,SJF + Aging + Worst-Fit (k=2),46.707692307692305,98,54.2
+darurat_padat,1001,,FCFS + First-Fit,48.6,95,62.2
+darurat_padat,1001,2.0,SJF + Worst-Fit (k=0),32.04615384615385,98,3.0
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=0.1),31.861538461538462,91,3.0
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=0.25),35.98461538461538,92,13.0
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=0.5),38.4,88,33.8
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=0.75),40.98461538461538,92,37.2
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=1),44.03076923076923,95,42.0
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=1.5),46.56923076923077,95,49.0
+darurat_padat,1001,2.0,SJF + Aging + Worst-Fit (k=2),42.53846153846154,90,46.8
+darurat_padat,1002,,FCFS + First-Fit,52.353846153846156,92,63.8
+darurat_padat,1002,2.0,SJF + Worst-Fit (k=0),36.738461538461536,120,1.2
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=0.1),35.353846153846156,107,1.2
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=0.25),40.215384615384615,93,12.0
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=0.5),44.215384615384615,93,27.8
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=0.75),47.09230769230769,94,41.0
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=1),49.63076923076923,93,51.4
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=1.5),50.16923076923077,95,54.6
+darurat_padat,1002,2.0,SJF + Aging + Worst-Fit (k=2),51.89230769230769,95,55.4
+darurat_padat,1003,,FCFS + First-Fit,48.15384615384615,95,52.8
+darurat_padat,1003,2.0,SJF + Worst-Fit (k=0),39.815384615384616,116,1.0
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=0.1),42.07692307692308,114,1.0
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=0.25),37.84615384615385,95,4.2
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=0.5),43.09230769230769,97,13.6
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=0.75),42.38461538461539,91,23.4
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=1),46.09230769230769,98,35.4
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=1.5),48.246153846153845,101,45.0
+darurat_padat,1003,2.0,SJF + Aging + Worst-Fit (k=2),47.10769230769231,97,48.6
+darurat_padat,1004,,FCFS + First-Fit,57.30769230769231,118,61.2
+darurat_padat,1004,2.0,SJF + Worst-Fit (k=0),46.07692307692308,135,0.0
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=0.1),45.12307692307692,129,0.0
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=0.25),46.353846153846156,124,2.6
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=0.5),48.92307692307692,122,20.0
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=0.75),50.90769230769231,115,33.4
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=1),58.06153846153846,128,45.8
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=1.5),59.15384615384615,129,50.8
+darurat_padat,1004,2.0,SJF + Aging + Worst-Fit (k=2),56.784615384615385,121,50.4
+darurat_padat,1005,,FCFS + First-Fit,64.53846153846153,123,72.2
+darurat_padat,1005,2.0,SJF + Worst-Fit (k=0),51.86153846153846,139,3.6
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=0.1),52.36923076923077,150,4.6
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=0.25),59.0,150,11.4
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=0.5),60.01538461538462,128,29.0
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=0.75),59.07692307692308,132,39.0
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=1),61.353846153846156,127,50.2
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=1.5),66.92307692307692,136,63.8
+darurat_padat,1005,2.0,SJF + Aging + Worst-Fit (k=2),68.61538461538461,135,68.0
+darurat_padat,1006,,FCFS + First-Fit,46.61538461538461,97,59.2
+darurat_padat,1006,2.0,SJF + Worst-Fit (k=0),35.323076923076925,95,0.4
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=0.1),37.50769230769231,102,0.4
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=0.25),38.0,90,5.6
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=0.5),44.07692307692308,100,29.6
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=0.75),42.784615384615385,97,38.8
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=1),43.676923076923075,95,48.6
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=1.5),45.92307692307692,95,55.4
+darurat_padat,1006,2.0,SJF + Aging + Worst-Fit (k=2),48.43076923076923,100,58.8
+darurat_padat,1007,,FCFS + First-Fit,49.50769230769231,98,52.6
+darurat_padat,1007,2.0,SJF + Worst-Fit (k=0),39.83076923076923,102,3.6
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=0.1),40.33846153846154,102,5.2
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=0.25),45.69230769230769,100,19.2
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=0.5),48.03076923076923,102,35.4
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=0.75),52.92307692307692,109,43.6
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=1),48.58461538461538,100,44.4
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=1.5),48.50769230769231,100,47.8
+darurat_padat,1007,2.0,SJF + Aging + Worst-Fit (k=2),48.92307692307692,99,49.4
+darurat_padat,1008,,FCFS + First-Fit,53.61538461538461,99,76.2
+darurat_padat,1008,2.0,SJF + Worst-Fit (k=0),33.723076923076924,113,1.2
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=0.1),35.6,105,2.0
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=0.25),37.55384615384615,99,14.4
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=0.5),44.43076923076923,101,46.2
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=0.75),44.63076923076923,99,54.8
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=1),49.707692307692305,106,63.8
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=1.5),51.87692307692308,104,68.8
+darurat_padat,1008,2.0,SJF + Aging + Worst-Fit (k=2),51.56923076923077,103,70.0
+darurat_padat,1009,,FCFS + First-Fit,50.723076923076924,96,53.0
+darurat_padat,1009,2.0,SJF + Worst-Fit (k=0),34.63076923076923,103,2.2
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=0.1),34.06153846153846,106,2.2
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=0.25),36.63076923076923,93,5.2
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=0.5),44.0,96,16.0
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=0.75),45.83076923076923,98,22.2
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=1),48.353846153846156,100,33.8
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=1.5),48.90769230769231,99,43.8
+darurat_padat,1009,2.0,SJF + Aging + Worst-Fit (k=2),53.50769230769231,106,54.6
+darurat_padat,1010,,FCFS + First-Fit,49.43076923076923,96,55.8
+darurat_padat,1010,2.0,SJF + Worst-Fit (k=0),35.76923076923077,99,1.2
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=0.1),36.07692307692308,101,1.2
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=0.25),41.06153846153846,102,1.0
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=0.5),42.03076923076923,94,8.6
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=0.75),46.43076923076923,97,25.6
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=1),49.784615384615385,97,43.6
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=1.5),49.03076923076923,99,46.8
+darurat_padat,1010,2.0,SJF + Aging + Worst-Fit (k=2),51.8,99,56.0
+darurat_padat,1011,,FCFS + First-Fit,45.46153846153846,89,49.2
+darurat_padat,1011,2.0,SJF + Worst-Fit (k=0),32.46153846153846,92,3.4
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=0.1),32.55384615384615,90,5.2
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=0.25),34.76923076923077,87,10.0
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=0.5),39.723076923076924,91,21.8
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=0.75),37.41538461538462,83,26.4
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=1),43.61538461538461,93,39.8
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=1.5),43.55384615384615,91,42.6
+darurat_padat,1011,2.0,SJF + Aging + Worst-Fit (k=2),39.53846153846154,86,40.6
+darurat_padat,1012,,FCFS + First-Fit,48.246153846153845,92,61.0
+darurat_padat,1012,2.0,SJF + Worst-Fit (k=0),41.261538461538464,114,2.6
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=0.1),42.33846153846154,109,6.0
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=0.25),39.676923076923075,94,13.2
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=0.5),45.215384615384615,99,33.2
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=0.75),46.30769230769231,99,40.6
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=1),50.44615384615385,102,51.6
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=1.5),47.12307692307692,96,51.0
+darurat_padat,1012,2.0,SJF + Aging + Worst-Fit (k=2),48.96923076923077,97,59.0
+darurat_padat,1013,,FCFS + First-Fit,43.09230769230769,88,38.6
+darurat_padat,1013,2.0,SJF + Worst-Fit (k=0),32.723076923076924,101,1.6
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=0.1),32.292307692307695,94,1.6
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=0.25),33.43076923076923,92,1.8
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=0.5),39.323076923076925,91,2.0
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=0.75),40.98461538461538,93,8.6
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=1),40.12307692307692,85,16.0
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=1.5),40.61538461538461,82,26.0
+darurat_padat,1013,2.0,SJF + Aging + Worst-Fit (k=2),44.76923076923077,91,34.0
+darurat_padat,1014,,FCFS + First-Fit,40.2,73,40.2
+darurat_padat,1014,2.0,SJF + Worst-Fit (k=0),30.646153846153847,92,2.8
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=0.1),30.553846153846155,87,2.8
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=0.25),32.03076923076923,77,5.4
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=0.5),35.95384615384615,75,14.4
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=0.75),37.646153846153844,75,23.6
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=1),42.98461538461538,80,36.2
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=1.5),42.10769230769231,79,39.0
+darurat_padat,1014,2.0,SJF + Aging + Worst-Fit (k=2),43.61538461538461,80,41.6
+darurat_padat,1015,,FCFS + First-Fit,49.90769230769231,108,46.0
+darurat_padat,1015,2.0,SJF + Worst-Fit (k=0),36.92307692307692,109,0.0
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=0.1),35.76923076923077,109,0.0
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=0.25),38.276923076923076,105,6.6
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=0.5),42.87692307692308,105,20.6
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=0.75),46.07692307692308,106,30.6
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=1),44.76923076923077,100,31.2
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=1.5),47.6,105,34.8
+darurat_padat,1015,2.0,SJF + Aging + Worst-Fit (k=2),50.246153846153845,107,43.4
+darurat_padat,1016,,FCFS + First-Fit,48.07692307692308,104,52.8
+darurat_padat,1016,2.0,SJF + Worst-Fit (k=0),37.53846153846154,117,3.2
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=0.1),35.815384615384616,109,3.2
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=0.25),40.46153846153846,104,2.6
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=0.5),44.89230769230769,107,8.0
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=0.75),45.07692307692308,105,19.0
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=1),46.04615384615385,100,30.8
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=1.5),48.95384615384615,106,38.8
+darurat_padat,1016,2.0,SJF + Aging + Worst-Fit (k=2),47.55384615384615,100,42.8
+darurat_padat,1017,,FCFS + First-Fit,59.323076923076925,117,64.6
+darurat_padat,1017,2.0,SJF + Worst-Fit (k=0),47.58461538461538,128,1.4
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=0.1),49.16923076923077,126,1.4
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=0.25),51.84615384615385,122,9.0
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=0.5),57.89230769230769,124,34.4
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=0.75),54.43076923076923,114,38.2
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=1),58.43076923076923,115,52.6
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=1.5),60.95384615384615,118,60.4
+darurat_padat,1017,2.0,SJF + Aging + Worst-Fit (k=2),66.29230769230769,122,70.4
+darurat_padat,1018,,FCFS + First-Fit,52.55384615384615,99,59.8
+darurat_padat,1018,2.0,SJF + Worst-Fit (k=0),42.07692307692308,119,4.6
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=0.1),41.50769230769231,110,4.4
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=0.25),42.753846153846155,102,10.0
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=0.5),47.13846153846154,100,27.0
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=0.75),46.69230769230769,96,37.2
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=1),49.83076923076923,101,47.6
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=1.5),47.723076923076924,97,50.0
+darurat_padat,1018,2.0,SJF + Aging + Worst-Fit (k=2),49.738461538461536,99,55.8
+darurat_padat,1019,,FCFS + First-Fit,56.38461538461539,114,62.4
+darurat_padat,1019,2.0,SJF + Worst-Fit (k=0),46.50769230769231,125,1.2
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=0.1),50.184615384615384,132,1.2
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=0.25),51.12307692307692,132,5.0
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=0.5),51.92307692307692,122,17.6
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=0.75),53.04615384615385,119,28.4
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=1),53.44615384615385,118,38.4
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=1.5),55.30769230769231,119,47.0
+darurat_padat,1019,2.0,SJF + Aging + Worst-Fit (k=2),54.58461538461538,115,50.8
+darurat_padat,1020,,FCFS + First-Fit,61.98461538461538,124,74.6
+darurat_padat,1020,2.0,SJF + Worst-Fit (k=0),51.44615384615385,134,4.6
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=0.1),50.676923076923075,128,5.0
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=0.25),52.98461538461538,118,11.8
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=0.5),56.03076923076923,123,30.6
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=0.75),58.38461538461539,126,47.6
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=1),60.676923076923075,126,61.6
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=1.5),60.353846153846156,121,66.0
+darurat_padat,1020,2.0,SJF + Aging + Worst-Fit (k=2),63.646153846153844,130,70.2
+darurat_padat,1021,,FCFS + First-Fit,48.61538461538461,99,41.4
+darurat_padat,1021,2.0,SJF + Worst-Fit (k=0),33.58461538461538,103,4.4
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=0.1),35.61538461538461,109,6.0
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=0.25),33.13846153846154,98,6.6
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=0.5),42.38461538461539,103,15.8
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=0.75),41.06153846153846,96,18.0
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=1),42.63076923076923,96,26.2
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=1.5),46.261538461538464,102,31.2
+darurat_padat,1021,2.0,SJF + Aging + Worst-Fit (k=2),47.33846153846154,101,33.0
+darurat_padat,1022,,FCFS + First-Fit,36.8,84,31.2
+darurat_padat,1022,2.0,SJF + Worst-Fit (k=0),30.138461538461538,91,1.4
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=0.1),29.861538461538462,86,2.6
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=0.25),33.215384615384615,87,8.0
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=0.5),36.246153846153845,91,23.2
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=0.75),36.2,88,26.0
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=1),37.09230769230769,83,29.6
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=1.5),38.33846153846154,87,32.2
+darurat_padat,1022,2.0,SJF + Aging + Worst-Fit (k=2),36.12307692307692,84,30.6
+darurat_padat,1023,,FCFS + First-Fit,65.1076923076923,136,73.6
+darurat_padat,1023,2.0,SJF + Worst-Fit (k=0),55.6,148,5.2
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=0.1),56.0,145,5.0
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=0.25),61.12307692307692,146,14.4
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=0.5),59.90769230769231,134,27.4
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=0.75),59.95384615384615,137,40.2
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=1),64.81538461538462,142,58.2
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=1.5),66.16923076923077,140,64.8
+darurat_padat,1023,2.0,SJF + Aging + Worst-Fit (k=2),64.64615384615385,136,67.6
+darurat_padat,1024,,FCFS + First-Fit,45.323076923076925,107,58.0
+darurat_padat,1024,2.0,SJF + Worst-Fit (k=0),45.47692307692308,128,4.4
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=0.1),39.707692307692305,107,4.4
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=0.25),42.61538461538461,110,13.2
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=0.5),43.83076923076923,110,31.4
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=0.75),49.46153846153846,118,49.0
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=1),51.89230769230769,113,58.4
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=1.5),49.49230769230769,112,56.2
+darurat_padat,1024,2.0,SJF + Aging + Worst-Fit (k=2),51.06153846153846,115,59.8
+darurat_padat,1025,,FCFS + First-Fit,49.47692307692308,111,55.4
+darurat_padat,1025,2.0,SJF + Worst-Fit (k=0),43.89230769230769,124,4.4
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=0.1),44.2,117,4.8
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=0.25),44.69230769230769,107,11.6
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=0.5),46.63076923076923,108,26.2
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=0.75),49.87692307692308,109,37.6
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=1),51.98461538461538,109,47.8
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=1.5),49.01538461538462,102,48.2
+darurat_padat,1025,2.0,SJF + Aging + Worst-Fit (k=2),53.49230769230769,118,54.4
+darurat_padat,1026,,FCFS + First-Fit,47.92307692307692,107,56.6
+darurat_padat,1026,2.0,SJF + Worst-Fit (k=0),40.09230769230769,112,2.8
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=0.1),39.96923076923077,111,2.8
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=0.25),37.738461538461536,102,6.2
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=0.5),40.87692307692308,104,16.4
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=0.75),41.50769230769231,106,25.2
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=1),40.96923076923077,97,33.6
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=1.5),41.23076923076923,96,38.8
+darurat_padat,1026,2.0,SJF + Aging + Worst-Fit (k=2),43.36923076923077,100,44.4
+darurat_padat,1027,,FCFS + First-Fit,53.815384615384616,109,57.2
+darurat_padat,1027,2.0,SJF + Worst-Fit (k=0),40.93846153846154,119,4.6
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=0.1),42.07692307692308,113,5.8
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=0.25),46.95384615384615,117,12.8
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=0.5),50.93846153846154,113,33.8
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=0.75),49.61538461538461,106,41.4
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=1),52.07692307692308,109,49.6
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=1.5),54.33846153846154,111,51.8
+darurat_padat,1027,2.0,SJF + Aging + Worst-Fit (k=2),58.55384615384615,119,58.8
+darurat_padat,1028,,FCFS + First-Fit,51.8,106,65.0
+darurat_padat,1028,2.0,SJF + Worst-Fit (k=0),46.92307692307692,126,2.8
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=0.1),46.215384615384615,119,2.8
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=0.25),47.23076923076923,110,9.4
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=0.5),49.2,109,30.6
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=0.75),52.12307692307692,110,43.6
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=1),57.69230769230769,116,58.2
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=1.5),60.215384615384615,120,65.4
+darurat_padat,1028,2.0,SJF + Aging + Worst-Fit (k=2),59.06153846153846,117,70.0
+darurat_padat,1029,,FCFS + First-Fit,55.323076923076925,110,56.0
+darurat_padat,1029,2.0,SJF + Worst-Fit (k=0),44.69230769230769,121,3.2
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=0.1),47.01538461538462,125,3.2
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=0.25),47.89230769230769,112,7.2
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=0.5),53.6,117,27.0
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=0.75),54.646153846153844,111,44.4
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=1),56.44615384615385,113,51.0
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=1.5),56.58461538461538,115,50.2
+darurat_padat,1029,2.0,SJF + Aging + Worst-Fit (k=2),53.6,109,51.6
+ekstrem,1000,,FCFS + First-Fit,48.4,100,
+ekstrem,1000,2.0,SJF + Worst-Fit (k=0),38.15,117,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=0.1),37.43333333333333,125,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=0.25),38.11666666666667,120,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=0.5),42.71666666666667,119,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=0.75),40.03333333333333,109,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=1),38.81666666666667,114,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=1.5),41.016666666666666,108,
+ekstrem,1000,2.0,SJF + Aging + Worst-Fit (k=2),40.35,113,
+ekstrem,1001,,FCFS + First-Fit,70.25,140,
+ekstrem,1001,2.0,SJF + Worst-Fit (k=0),49.416666666666664,151,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=0.1),48.13333333333333,150,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=0.25),51.45,147,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=0.5),51.8,143,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=0.75),50.983333333333334,130,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=1),56.8,142,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=1.5),54.333333333333336,140,
+ekstrem,1001,2.0,SJF + Aging + Worst-Fit (k=2),55.21666666666667,139,
+ekstrem,1002,,FCFS + First-Fit,60.21666666666667,134,
+ekstrem,1002,2.0,SJF + Worst-Fit (k=0),37.13333333333333,124,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=0.1),44.9,145,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=0.25),41.31666666666667,123,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=0.5),45.06666666666667,136,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=0.75),46.75,139,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=1),44.21666666666667,117,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=1.5),46.28333333333333,122,
+ekstrem,1002,2.0,SJF + Aging + Worst-Fit (k=2),46.833333333333336,115,
+ekstrem,1003,,FCFS + First-Fit,70.55,144,
+ekstrem,1003,2.0,SJF + Worst-Fit (k=0),49.05,147,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=0.1),54.36666666666667,147,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=0.25),50.05,144,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=0.5),48.583333333333336,143,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=0.75),53.11666666666667,143,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=1),56.733333333333334,140,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=1.5),56.766666666666666,143,
+ekstrem,1003,2.0,SJF + Aging + Worst-Fit (k=2),51.95,137,
+ekstrem,1004,,FCFS + First-Fit,41.31666666666667,111,
+ekstrem,1004,2.0,SJF + Worst-Fit (k=0),37.516666666666666,120,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=0.1),35.7,114,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=0.25),34.61666666666667,98,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=0.5),36.6,110,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=0.75),37.916666666666664,113,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=1),35.2,114,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=1.5),34.78333333333333,115,
+ekstrem,1004,2.0,SJF + Aging + Worst-Fit (k=2),32.63333333333333,96,
+ekstrem,1005,,FCFS + First-Fit,59.0,142,
+ekstrem,1005,2.0,SJF + Worst-Fit (k=0),50.4,152,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=0.1),52.333333333333336,165,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=0.25),46.3,145,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=0.5),48.43333333333333,146,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=0.75),50.85,145,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=1),51.86666666666667,149,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=1.5),50.71666666666667,144,
+ekstrem,1005,2.0,SJF + Aging + Worst-Fit (k=2),51.31666666666667,144,
+ekstrem,1006,,FCFS + First-Fit,55.083333333333336,114,
+ekstrem,1006,2.0,SJF + Worst-Fit (k=0),38.8,125,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=0.1),37.4,122,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=0.25),37.46666666666667,111,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=0.5),35.63333333333333,91,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=0.75),39.85,113,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=1),40.78333333333333,111,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=1.5),40.31666666666667,108,
+ekstrem,1006,2.0,SJF + Aging + Worst-Fit (k=2),39.0,108,
+ekstrem,1007,,FCFS + First-Fit,71.01666666666667,146,
+ekstrem,1007,2.0,SJF + Worst-Fit (k=0),51.833333333333336,159,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=0.1),51.31666666666667,156,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=0.25),59.75,166,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=0.5),60.03333333333333,160,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=0.75),61.266666666666666,162,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=1),62.1,164,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=1.5),59.1,150,
+ekstrem,1007,2.0,SJF + Aging + Worst-Fit (k=2),59.766666666666666,151,
+ekstrem,1008,,FCFS + First-Fit,53.95,115,
+ekstrem,1008,2.0,SJF + Worst-Fit (k=0),44.3,122,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=0.1),43.916666666666664,120,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=0.25),45.7,122,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=0.5),42.61666666666667,114,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=0.75),43.95,120,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=1),40.63333333333333,113,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=1.5),40.46666666666667,112,
+ekstrem,1008,2.0,SJF + Aging + Worst-Fit (k=2),47.733333333333334,130,
+ekstrem,1009,,FCFS + First-Fit,57.43333333333333,118,
+ekstrem,1009,2.0,SJF + Worst-Fit (k=0),49.95,128,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=0.1),51.483333333333334,129,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=0.25),48.56666666666667,126,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=0.5),53.416666666666664,127,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=0.75),51.8,125,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=1),46.35,119,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=1.5),49.46666666666667,122,
+ekstrem,1009,2.0,SJF + Aging + Worst-Fit (k=2),53.45,135,
+ekstrem,1010,,FCFS + First-Fit,67.65,142,
+ekstrem,1010,2.0,SJF + Worst-Fit (k=0),45.56666666666667,160,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=0.1),46.21666666666667,147,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=0.25),47.5,142,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=0.5),51.5,143,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=0.75),53.35,147,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=1),54.36666666666667,146,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=1.5),52.05,143,
+ekstrem,1010,2.0,SJF + Aging + Worst-Fit (k=2),62.266666666666666,151,
+ekstrem,1011,,FCFS + First-Fit,55.483333333333334,144,
+ekstrem,1011,2.0,SJF + Worst-Fit (k=0),54.71666666666667,151,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=0.1),55.083333333333336,148,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=0.25),55.65,145,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=0.5),54.8,143,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=0.75),55.233333333333334,156,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=1),54.9,142,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=1.5),54.733333333333334,152,
+ekstrem,1011,2.0,SJF + Aging + Worst-Fit (k=2),53.81666666666667,143,
+ekstrem,1012,,FCFS + First-Fit,44.3,116,
+ekstrem,1012,2.0,SJF + Worst-Fit (k=0),38.35,121,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=0.1),38.93333333333333,122,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=0.25),38.766666666666666,125,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=0.5),38.56666666666667,119,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=0.75),38.166666666666664,120,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=1),38.63333333333333,115,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=1.5),42.65,120,
+ekstrem,1012,2.0,SJF + Aging + Worst-Fit (k=2),43.28333333333333,136,
+ekstrem,1013,,FCFS + First-Fit,65.48333333333333,157,
+ekstrem,1013,2.0,SJF + Worst-Fit (k=0),53.53333333333333,184,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=0.1),50.416666666666664,155,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=0.25),55.21666666666667,167,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=0.5),54.2,169,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=0.75),53.03333333333333,168,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=1),54.3,156,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=1.5),58.45,166,
+ekstrem,1013,2.0,SJF + Aging + Worst-Fit (k=2),55.2,155,
+ekstrem,1014,,FCFS + First-Fit,58.93333333333333,117,
+ekstrem,1014,2.0,SJF + Worst-Fit (k=0),41.86666666666667,118,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=0.1),43.21666666666667,122,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=0.25),44.483333333333334,121,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=0.5),43.483333333333334,116,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=0.75),45.56666666666667,117,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=1),45.03333333333333,121,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=1.5),44.983333333333334,116,
+ekstrem,1014,2.0,SJF + Aging + Worst-Fit (k=2),46.36666666666667,119,
+ekstrem,1015,,FCFS + First-Fit,43.78333333333333,115,
+ekstrem,1015,2.0,SJF + Worst-Fit (k=0),41.5,144,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=0.1),40.9,143,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=0.25),44.233333333333334,140,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=0.5),39.53333333333333,121,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=0.75),37.766666666666666,113,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=1),43.15,134,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=1.5),41.31666666666667,119,
+ekstrem,1015,2.0,SJF + Aging + Worst-Fit (k=2),41.766666666666666,117,
+ekstrem,1016,,FCFS + First-Fit,80.46666666666667,176,
+ekstrem,1016,2.0,SJF + Worst-Fit (k=0),58.5,187,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=0.1),57.78333333333333,161,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=0.25),57.85,155,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=0.5),66.21666666666667,175,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=0.75),67.2,176,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=1),65.56666666666666,173,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=1.5),69.18333333333334,178,
+ekstrem,1016,2.0,SJF + Aging + Worst-Fit (k=2),68.23333333333333,166,
+ekstrem,1017,,FCFS + First-Fit,47.416666666666664,106,
+ekstrem,1017,2.0,SJF + Worst-Fit (k=0),40.4,132,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=0.1),41.3,130,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=0.25),41.666666666666664,115,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=0.5),39.86666666666667,109,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=0.75),40.1,109,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=1),38.78333333333333,107,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=1.5),41.016666666666666,112,
+ekstrem,1017,2.0,SJF + Aging + Worst-Fit (k=2),42.9,111,
+ekstrem,1018,,FCFS + First-Fit,72.21666666666667,169,
+ekstrem,1018,2.0,SJF + Worst-Fit (k=0),66.68333333333334,204,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=0.1),67.11666666666666,191,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=0.25),59.516666666666666,170,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=0.5),62.38333333333333,180,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=0.75),61.583333333333336,168,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=1),61.86666666666667,171,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=1.5),69.73333333333333,189,
+ekstrem,1018,2.0,SJF + Aging + Worst-Fit (k=2),68.61666666666666,190,
+ekstrem,1019,,FCFS + First-Fit,63.46666666666667,148,
+ekstrem,1019,2.0,SJF + Worst-Fit (k=0),50.4,150,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=0.1),49.6,143,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=0.25),47.61666666666667,142,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=0.5),49.85,143,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=0.75),45.93333333333333,141,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=1),50.766666666666666,162,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=1.5),46.9,145,
+ekstrem,1019,2.0,SJF + Aging + Worst-Fit (k=2),49.85,143,
+ekstrem,1020,,FCFS + First-Fit,73.56666666666666,156,
+ekstrem,1020,2.0,SJF + Worst-Fit (k=0),61.166666666666664,154,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=0.1),61.85,152,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=0.25),67.28333333333333,155,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=0.5),65.48333333333333,145,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=0.75),61.6,148,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=1),59.483333333333334,138,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=1.5),59.2,138,
+ekstrem,1020,2.0,SJF + Aging + Worst-Fit (k=2),61.233333333333334,155,
+ekstrem,1021,,FCFS + First-Fit,64.51666666666667,122,
+ekstrem,1021,2.0,SJF + Worst-Fit (k=0),42.0,133,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=0.1),45.766666666666666,151,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=0.25),45.28333333333333,127,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=0.5),45.483333333333334,117,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=0.75),46.6,118,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=1),47.75,116,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=1.5),46.03333333333333,117,
+ekstrem,1021,2.0,SJF + Aging + Worst-Fit (k=2),52.45,120,
+ekstrem,1022,,FCFS + First-Fit,58.78333333333333,138,
+ekstrem,1022,2.0,SJF + Worst-Fit (k=0),57.0,150,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=0.1),60.03333333333333,149,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=0.25),57.6,142,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=0.5),64.66666666666667,156,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=0.75),59.56666666666667,146,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=1),56.5,141,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=1.5),55.88333333333333,134,
+ekstrem,1022,2.0,SJF + Aging + Worst-Fit (k=2),60.88333333333333,141,
+ekstrem,1023,,FCFS + First-Fit,84.03333333333333,171,
+ekstrem,1023,2.0,SJF + Worst-Fit (k=0),59.78333333333333,170,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=0.1),58.81666666666667,145,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=0.25),67.25,169,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=0.5),62.13333333333333,166,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=0.75),63.03333333333333,166,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=1),62.7,146,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=1.5),67.85,166,
+ekstrem,1023,2.0,SJF + Aging + Worst-Fit (k=2),65.36666666666666,162,
+ekstrem,1024,,FCFS + First-Fit,53.75,118,
+ekstrem,1024,2.0,SJF + Worst-Fit (k=0),38.416666666666664,133,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=0.1),40.18333333333333,129,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=0.25),39.46666666666667,120,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=0.5),39.86666666666667,119,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=0.75),40.166666666666664,116,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=1),40.88333333333333,118,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=1.5),41.21666666666667,119,
+ekstrem,1024,2.0,SJF + Aging + Worst-Fit (k=2),41.03333333333333,117,
+ekstrem,1025,,FCFS + First-Fit,39.21666666666667,100,
+ekstrem,1025,2.0,SJF + Worst-Fit (k=0),29.583333333333332,100,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=0.1),30.65,99,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=0.25),30.15,99,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=0.5),30.25,98,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=0.75),29.5,91,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=1),29.566666666666666,91,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=1.5),33.166666666666664,95,
+ekstrem,1025,2.0,SJF + Aging + Worst-Fit (k=2),33.28333333333333,93,
+ekstrem,1026,,FCFS + First-Fit,64.48333333333333,132,
+ekstrem,1026,2.0,SJF + Worst-Fit (k=0),39.3,124,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=0.1),41.56666666666667,124,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=0.25),43.55,137,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=0.5),43.3,134,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=0.75),44.03333333333333,128,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=1),45.28333333333333,139,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=1.5),46.81666666666667,138,
+ekstrem,1026,2.0,SJF + Aging + Worst-Fit (k=2),49.21666666666667,132,
+ekstrem,1027,,FCFS + First-Fit,60.38333333333333,127,
+ekstrem,1027,2.0,SJF + Worst-Fit (k=0),43.016666666666666,141,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=0.1),43.25,140,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=0.25),42.11666666666667,123,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=0.5),49.1,139,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=0.75),49.53333333333333,144,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=1),50.4,139,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=1.5),45.71666666666667,136,
+ekstrem,1027,2.0,SJF + Aging + Worst-Fit (k=2),47.11666666666667,136,
+ekstrem,1028,,FCFS + First-Fit,58.666666666666664,135,
+ekstrem,1028,2.0,SJF + Worst-Fit (k=0),56.86666666666667,150,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=0.1),50.78333333333333,150,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=0.25),52.28333333333333,137,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=0.5),55.2,142,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=0.75),52.96666666666667,134,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=1),55.05,140,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=1.5),52.78333333333333,135,
+ekstrem,1028,2.0,SJF + Aging + Worst-Fit (k=2),53.53333333333333,142,
+ekstrem,1029,,FCFS + First-Fit,50.86666666666667,138,
+ekstrem,1029,2.0,SJF + Worst-Fit (k=0),53.483333333333334,166,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=0.1),54.016666666666666,166,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=0.25),47.766666666666666,148,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=0.5),43.85,143,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=0.75),44.083333333333336,149,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=1),46.68333333333333,160,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=1.5),48.916666666666664,160,
+ekstrem,1029,2.0,SJF + Aging + Worst-Fit (k=2),45.583333333333336,141,
